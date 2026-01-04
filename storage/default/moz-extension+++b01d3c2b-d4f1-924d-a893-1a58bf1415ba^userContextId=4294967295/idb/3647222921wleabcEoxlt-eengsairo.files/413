@@ -1,0 +1,89 @@
+// ==UserScript==
+// @name         My NEW Simple Reddit Video Downloader [redditsave.com] (Improved)
+// @version      1.2
+// @license      MIT
+// @description  Lets you download reddit videos with sound using Redditsave.com. More efficient and robust.
+// @icon         https://www.reddit.com/favicon.ico
+// @author       NotJ3st3r (Improved by AI)
+// @namespace    https://greasyfork.org/en/scripts/441755-simple-reddit-video-downloader-redditsave-com
+// @require      https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js
+// @match        https://www.reddit.com/*
+// @exclude      https://www.reddit.com/message/compose/*
+// @noframes
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    // --- Helper function to avoid code duplication ---
+    function createDownloadButton(saveButton, url) {
+        if (!saveButton.length) return; // Exit if the save button wasn't found
+
+        // Clone the save button to create our download button
+        const downloadButton = saveButton.clone().addClass("downloadVid");
+
+        // Modify the icon and text
+        downloadButton.find('i.icon').removeClass("icon-save").addClass("icon-downvote");
+        downloadButton.find('span').last().text('Download');
+
+        // Add the click event to open redditsave.com
+        downloadButton.on('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const cleanUrl = url.split("#")[0].split("?")[0];
+            window.open(`https://redditsave.com/info?url=${encodeURIComponent(cleanUrl)}`, "_blank");
+        });
+
+        // Add the new button next to the original save button
+        saveButton.after(downloadButton);
+    }
+
+    function processPosts() {
+        // --- Process posts on the main feed/browse page ---
+        // Find post containers that have a video but haven't had a button added yet
+        $('div[data-testid="post-container"]:has(video):not(.download-button-added)').each(function() {
+            const post = $(this);
+            const saveButton = post.find('button i.icon-save').closest('button');
+            const videoLink = post.find('a[data-click-id="body"]').attr('href');
+
+            if (saveButton.length && videoLink) {
+                const fullUrl = `https://www.reddit.com${videoLink}`;
+                createDownloadButton(saveButton, fullUrl);
+                post.addClass('download-button-added'); // Mark as processed
+            }
+        });
+
+        // --- Process the main video on a comments page ---
+        // Find the post content area that has a video but hasn't had a button added yet
+        const commentsPagePost = $("div[data-test-id='post-content']:has(video):not(.download-button-added)");
+        if (commentsPagePost.length) {
+            const saveButton = commentsPagePost.find('button i.icon-save').closest('button');
+            if (saveButton.length) {
+                createDownloadButton(saveButton, window.location.href);
+                commentsPagePost.addClass('download-button-added'); // Mark as processed
+            }
+        }
+    }
+
+    // --- Use MutationObserver for performance ---
+    // This is much more efficient than setInterval. It waits for changes to the page.
+    const observer = new MutationObserver(function(mutations) {
+        // A simple check to see if new nodes were added. If so, run our function.
+        if (mutations.some(mutation => mutation.addedNodes.length > 0)) {
+            processPosts();
+        }
+    });
+
+    // Start observing the main content area of the page for changes
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+
+    // Run once on page load to catch initial content
+    $(function() {
+        processPosts();
+    });
+
+})();

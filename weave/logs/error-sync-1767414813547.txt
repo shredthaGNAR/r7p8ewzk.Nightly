@@ -1,0 +1,62 @@
+1767414812406	Sync.LogManager	DEBUG	Flushing file log
+1767414812408	Sync.SyncScheduler	WARN	Resync attempt 232 exceeded maximum 1
+1767414812408	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)
+1767414812410	Sync.LogManager	DEBUG	Log cleanup threshold time: 1766550812410
+1767414812434	Sync.LogManager	DEBUG	Done deleting files.
+1767414812505	Sync.SyncScheduler	DEBUG	Global Score threshold hit, triggering sync.
+1767414812505	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20260102212001.desktop
+1767414812505	Sync.Service	INFO	Starting sync at 2026-01-02 20:33:32 in browser session FRdUwGWpoUPS
+1767414812505	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1767414812509	Sync.Status	INFO	Resetting Status.
+1767414812509	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1767414812509	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767414812596	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/collections
+1767414812596	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767414812596	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767414812675	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767414812675	Sync.Service	DEBUG	Fetching global metadata record
+1767414812675	Sync.Service	DEBUG	Weave Version: 1.150.0 Local Storage: 5 Remote Storage: 5
+1767414812675	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1767414812675	Sync.Service	INFO	Testing info/collections: {"addresses":1766901544.26,"extension-storage":1767413568.8,"history":1767414801.33,"addons":1767413393.21,"crypto":1762097964.7,"tabs":1767414810.92,"creditcards":1766901544.98,"bookmarks":1767412269.92,"prefs":1767413575.62,"clients":1767404629.52,"forms":1767409982.99,"meta":1762098214.29,"passwords":1767335210.44}
+1767414812675	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1762097964.7
+1767414812675	Sync.Synchronizer	DEBUG	Refreshing client list.
+1767414812675	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1767414812678	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767414813541	Sync.Collection	DEBUG	GET fail 503 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/clients?full=1&limit=1000
+1767414813541	Sync.Collection	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/clients?full=1&limit=1000 failed with status 503
+1767414813541	Sync.Status	DEBUG	Status for engine clients: error.engine.reason.record_download_fail
+1767414813541	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed_partial
+1767414813541	Sync.Collection	WARN	Got exception parsing response body: SyntaxError: JSON.parse: unexpected character at line 1 column 1 of the JSON data(resource://services-sync/resource.sys.mjs:220:21) JS Stack trace: _processResponse/<@resource.sys.mjs:220:21
+format@Log.sys.mjs:639:19
+formatText@Log.sys.mjs:568:44
+format@Log.sys.mjs:586:12
+append@Log.sys.mjs:679:37
+append@LogManager.sys.mjs:174:44
+log@Log.sys.mjs:376:16
+debug@Log.sys.mjs:396:10
+observe@policies.sys.mjs:877:21
+observe@observers.sys.mjs:131:21
+notify@observers.sys.mjs:83:18
+notify@util.sys.mjs:184:19
+WrappedNotify@util.sys.mjs:194:17
+1767414813541	Sync.Collection	DEBUG	Parse fail: Response body starts: <html>
+<head><title>503 Service Unavailable</title></head>
+<body bgcolor="white">
+<center><h1>503 Se
+1767414813541	Sync.ErrorHandler	DEBUG	clients failed: ({data:"<html>\n<head><title>503 Service Unavailable</title></head>\n<body bgcolor=\"white\">\n<center><h1>503 Service Cloudy: Try again later. </h1></center>\n</body>\n</html>\n", url:"https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/clients?full=1&limit=1000", status:503, success:false, headers:{'accept-ranges':"bytes", 'content-length':"162", 'content-type':"text/html", date:"Sat, 03 Jan 2026 04:33:33 GMT", etag:"\"695378a6-a2\"", server:"nginx/1.22.0", via:"1.1 google, 1.1 varnish, 1.1 varnish", 'x-cache':"MISS, MISS", 'x-cache-hits':"0, 0", 'x-firefox-spdy':"h2", 'x-served-by':"cache-lax-kwhp1940037-LAX, cache-lax-kwhp1940037-LAX", 'x-timer':"S1767414813.704178,VS0,VE840"}, get obj() {
+    [native code]
+}, failureCode:"error.engine.reason.record_download_fail"})
+1767414813541	Sync.Synchronizer	INFO	Updating enabled engines: 2 clients.
+1767414813542	Sync.Synchronizer	INFO	Syncing all enabled engines.
+1767414813542	Sync.Engine.Prefs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1767414813542	Sync.Engine.Prefs	INFO	Uploading 0 outgoing records
+1767414813542	Sync.Synchronizer	INFO	Aborting sync for failure in prefs
+1767414813542	Sync.Doctor	INFO	Skipping validation: no engines qualify
+1767414813544	Sync.Synchronizer	INFO	Sync completed at 2026-01-02 20:33:33 after 1.03 secs.
+1767414813544	Sync.Declined	DEBUG	Handling remote declined: []
+1767414813544	Sync.Declined	DEBUG	Handling local declined: []
+1767414813545	Sync.Declined	DEBUG	Declined changed? false
+1767414813545	Sync.Service	INFO	No change to declined engines. Not reuploading meta/global.
+1767414813545	Sync.ErrorHandler	ERROR	Some engines did not sync correctly.
+1767414813545	Sync.SyncScheduler	DEBUG	Starting client-initiated backoff. Next sync in 1014298 ms.
+1767414813545	Sync.SyncScheduler	DEBUG	Next sync in 1014298 ms. (why=client-backoff-schedule)

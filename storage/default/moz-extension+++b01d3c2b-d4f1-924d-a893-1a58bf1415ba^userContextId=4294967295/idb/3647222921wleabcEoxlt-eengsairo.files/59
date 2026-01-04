@@ -1,0 +1,52 @@
+// ==UserScript==
+// @name ph Downloader
+// @description Adblock can block the download page so disble it temporaly
+// @author TheGeogeo
+// @namespace    https://www.youtube.com/watch?v=ia6MnXKM8oE
+// @grant        none
+// @version 1
+// @icon https://www.oiml.org/en/ressources/icons/download-button.jpg
+// @match *://*.pornhub.com/*
+// ==/UserScript==
+
+window.addEventListener('load', function () {
+
+    var url = encodeURIComponent(location.href);
+
+    var chatButton = document.getElementsByClassName("subscribeButton");
+
+    (function () {
+
+        ButtonDL();
+
+
+        function ButtonDL() {
+            var buttonDiv = document.createElement("span");
+            buttonDiv.id = "TheGeogeo";
+            buttonDiv.style.width = "100%";
+            buttonDiv.style.marginTop = "3px";
+            buttonDiv.style.padding = "10px 0";
+            var addButton = document.createElement("a");
+            addButton.appendChild(document.createTextNode("DOWNLOAD"));
+            addButton.style.width = "100%";
+            addButton.style.cursor = "pointer";
+            addButton.style.height = "inherit";
+            addButton.style.backgroundColor = "#FDFDC7";
+            addButton.style.color = "#000000";
+            addButton.style.fontWeight = "bold";
+            addButton.style.padding = "10px 22px";
+            addButton.style.margin = "0px 0px";
+            addButton.style.border = "0";
+            addButton.style.borderRadius = "2px";
+            addButton.style.fontSize = "1.4rem";
+            addButton.style.fontFamily = "inherit";
+            addButton.style.textAlign = "center";
+            addButton.style.textDecoration = "none";
+            addButton.href = "https://www.ezpornhub.com/view_video.php?viewkey=" + url.split("viewkey%3D")[1];
+            addButton.target = "_blank";
+            buttonDiv.appendChild(addButton);
+
+            chatButton[0].appendChild(buttonDiv);
+        }
+    })();
+}, false);

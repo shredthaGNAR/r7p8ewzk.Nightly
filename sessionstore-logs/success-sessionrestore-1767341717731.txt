@@ -1,0 +1,42 @@
+1767341718450	SessionStore	DEBUG	Successful file read of clean file
+1767341718450	SessionStore	DEBUG	Completed SessionFile.read() with result.origin: clean
+1767341718450	SessionStore	DEBUG	isAutomaticRestoreEnabled: true
+1767341718450	SessionStore	DEBUG	Previous shutdown ok? false, reason: N/A
+1767341718771	SessionStore	DEBUG	initSession willRestore: true, SessionStartup.sessionType: 2
+1767341718771	SessionStore	DEBUG	initSession, will autorestore
+1767341718771	SessionStore	DEBUG	Restored 4 closed windows
+1767341718771	SessionStore	DEBUG	restoreWindows will restore 1 windows
+1767341718771	SessionStore	DEBUG	Moving window to workspace: 860
+1767341718772	SessionStore	DEBUG	restoreWindow, will restore 6 tabs and 0 tab groups, restoreTabsLazily: true
+1767341718773	SessionStore	DEBUG	restoreWindow, createTabsForSessionRestore returned 6 tabs
+1767341718829	SessionStore	DEBUG	sessionstore-windows-restored
+1767341718832	SessionStore	DEBUG	All 1 windows restored
+1767341719155	SessionStore	DEBUG	initialState contains 0 pinned tabs
+1767341719156	SessionStore.LogManager	DEBUG	Flushing file log
+1767341719157	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766477719157
+1767341719188	SessionStore.LogManager	DEBUG	Done deleting files.
+1767341778860	SessionStore	DEBUG	SessionWriter.write wrote 130216 bytes in 3ms
+1767341838942	SessionStore	DEBUG	SessionWriter.write wrote 130235 bytes in 5ms
+1767347962832	SessionStore	DEBUG	SessionWriter.write wrote 129930 bytes in 3ms
+1767347962832	SessionStore.LogManager	DEBUG	Flushing file log
+1767347962833	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766483962833
+1767347962836	SessionStore.LogManager	DEBUG	Done deleting files.
+1767349742975	SessionStore	DEBUG	SessionWriter.write wrote 197918 bytes in 5ms
+1767352196898	SessionStore	DEBUG	SessionWriter.write wrote 197930 bytes in 3ms
+1767352196899	SessionStore.LogManager	DEBUG	Flushing file log
+1767352196900	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766488196900
+1767352196902	SessionStore.LogManager	DEBUG	Done deleting files.
+1767352257007	SessionStore	DEBUG	SessionWriter.write wrote 195706 bytes in 3ms
+1767352396887	SessionStore	DEBUG	SessionWriter.write wrote 195750 bytes in 2ms
+1767352456908	SessionStore	DEBUG	SessionWriter.write wrote 195751 bytes in 4ms
+1767352516971	SessionStore	DEBUG	SessionWriter.write wrote 207470 bytes in 3ms
+1767352577747	SessionStore	DEBUG	SessionWriter.write wrote 772769 bytes in 13ms
+1767352637851	SessionStore	DEBUG	SessionWriter.write wrote 772868 bytes in 5ms
+1767354897524	SessionStore	DEBUG	SessionWriter.write wrote 772872 bytes in 7ms
+1767354899718	SessionStore	DEBUG	onQuitApplicationGranted, shutdown of 1 windows will be sync? false
+1767354899718	SessionStore	DEBUG	Last session save attempt: 2194ms ago
+1767354899822	SessionStore	DEBUG	SessionSave run called during shutdown
+1767354899822	SessionStore	DEBUG	SessionSaver writing state during shutdown
+1767354899864	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767354899940	SessionStore	DEBUG	SessionWriter.write wrote 776476 bytes in 117ms
+1767354899940	SessionStore	DEBUG	SessionSaver sessionstore-state-write-complete during shutdown

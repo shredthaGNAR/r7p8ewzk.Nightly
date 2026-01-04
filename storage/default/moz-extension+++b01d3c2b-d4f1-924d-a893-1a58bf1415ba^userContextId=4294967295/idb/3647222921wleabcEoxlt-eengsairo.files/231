@@ -1,0 +1,19 @@
+// ==UserScript==
+// @name        FREEdirector
+// @author      Schimon Jehudah, Adv.
+// @homepageURL https://openuserjs.org/scripts/sjehuda/Proxy_Redirect
+// @supportURL  https://openuserjs.org/scripts/sjehuda/Proxy_Redirect/issues
+// @updateURL   https://openuserjs.org/meta/sjehuda/FREEdirector.meta.js
+// @downloadURL https://openuserjs.org/install/sjehuda/Proxy_Redirect.user.js
+// @copyright   2023, Schimon Jehudah (http://schimon.i2p)
+// @license     AGPL-3.0-only; https://www.gnu.org/licenses/agpl-3.0.en.html
+// @namespace   org.openuserjs.sjehuda.FREEdirector
+// @description FREEdirector is now known as Proxy Redirect
+// @run-at      document-start
+// @include     *
+// @version     33
+// @grant       none
+// @icon        data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB5PSIuOWVtIiBmb250LXNpemU9IjkwIj7wn5SAPC90ZXh0Pjwvc3ZnPgo=
+// ==/UserScript==
+
+location.href = 'https://openuserjs.org/scripts/sjehuda/FREEdirector#freedirector-is-now-known-as-proxy-redirect'

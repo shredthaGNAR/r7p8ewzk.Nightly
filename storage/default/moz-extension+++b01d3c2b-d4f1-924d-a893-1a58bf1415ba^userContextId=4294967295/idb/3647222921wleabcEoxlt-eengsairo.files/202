@@ -1,0 +1,12 @@
+// ==UserScript==
+// @name        12ft.io
+// @match       *://medium.com/*
+// @run-at      document-start
+// @grant       none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    window.location.replace('https://12ft.io/' + window.location.href);
+})();

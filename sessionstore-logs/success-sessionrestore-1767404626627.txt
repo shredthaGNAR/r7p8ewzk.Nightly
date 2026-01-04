@@ -1,0 +1,134 @@
+1767404627317	SessionStore	DEBUG	Successful file read of clean file
+1767404627317	SessionStore	DEBUG	Completed SessionFile.read() with result.origin: clean
+1767404627318	SessionStore	DEBUG	isAutomaticRestoreEnabled: true
+1767404627318	SessionStore	DEBUG	Previous shutdown ok? false, reason: N/A
+1767404627568	SessionStore	DEBUG	initialState contains 1 pinned tabs
+1767404627872	SessionStore	DEBUG	initSession willRestore: true, SessionStartup.sessionType: 2
+1767404627872	SessionStore	DEBUG	initSession, will autorestore
+1767404627873	SessionStore	DEBUG	Restored 4 closed windows
+1767404627873	SessionStore	DEBUG	restoreWindows will restore 1 windows
+1767404627873	SessionStore	DEBUG	Moving window to workspace: 6
+1767404627873	SessionStore	DEBUG	restoreWindow, will restore 18 tabs and 0 tab groups, restoreTabsLazily: true
+1767404627899	SessionStore	DEBUG	restoreWindow, createTabsForSessionRestore returned 18 tabs
+1767404627933	SessionStore	DEBUG	sessionstore-windows-restored
+1767404627940	SessionStore	DEBUG	All 1 windows restored
+1767404628312	SessionStore.LogManager	DEBUG	Flushing file log
+1767404628314	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766540628314
+1767404628338	SessionStore.LogManager	DEBUG	Done deleting files.
+1767404687908	SessionStore	DEBUG	SessionWriter.write wrote 1396127 bytes in 4ms
+1767404747932	SessionStore	DEBUG	SessionWriter.write wrote 1395277 bytes in 2ms
+1767404807959	SessionStore	DEBUG	SessionWriter.write wrote 1422234 bytes in 8ms
+1767404868072	SessionStore	DEBUG	SessionWriter.write wrote 1422784 bytes in 8ms
+1767409443706	SessionStore	DEBUG	SessionWriter.write wrote 1422789 bytes in 4ms
+1767409443709	SessionStore.LogManager	DEBUG	Flushing file log
+1767409443710	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766545443710
+1767409443711	SessionStore.LogManager	DEBUG	Done deleting files.
+1767409503880	SessionStore	DEBUG	SessionWriter.write wrote 1423704 bytes in 4ms
+1767409563911	SessionStore	DEBUG	SessionWriter.write wrote 1423683 bytes in 7ms
+1767409789927	SessionStore	DEBUG	SessionWriter.write wrote 1424080 bytes in 6ms
+1767409849947	SessionStore	DEBUG	SessionWriter.write wrote 298387 bytes in 4ms
+1767409910021	SessionStore	DEBUG	SessionWriter.write wrote 299563 bytes in 4ms
+1767409970030	SessionStore	DEBUG	SessionWriter.write wrote 300162 bytes in 2ms
+1767410030094	SessionStore	DEBUG	SessionWriter.write wrote 300652 bytes in 2ms
+1767410090178	SessionStore	DEBUG	SessionWriter.write wrote 301134 bytes in 2ms
+1767410150205	SessionStore	DEBUG	SessionWriter.write wrote 301451 bytes in 2ms
+1767410210218	SessionStore	DEBUG	SessionWriter.write wrote 301847 bytes in 3ms
+1767410270286	SessionStore	DEBUG	SessionWriter.write wrote 301970 bytes in 4ms
+1767410330351	SessionStore	DEBUG	SessionWriter.write wrote 302771 bytes in 4ms
+1767410390360	SessionStore	DEBUG	SessionWriter.write wrote 302902 bytes in 2ms
+1767410450487	SessionStore	DEBUG	SessionWriter.write wrote 303360 bytes in 4ms
+1767410510616	SessionStore	DEBUG	SessionWriter.write wrote 303727 bytes in 2ms
+1767410570646	SessionStore	DEBUG	SessionWriter.write wrote 303780 bytes in 4ms
+1767410630657	SessionStore	DEBUG	SessionWriter.write wrote 303936 bytes in 2ms
+1767410690687	SessionStore	DEBUG	SessionWriter.write wrote 303932 bytes in 5ms
+1767410750705	SessionStore	DEBUG	SessionWriter.write wrote 303036 bytes in 5ms
+1767410810779	SessionStore	DEBUG	SessionWriter.write wrote 303050 bytes in 5ms
+1767410870969	SessionStore	DEBUG	SessionWriter.write wrote 303053 bytes in 2ms
+1767410931097	SessionStore	DEBUG	SessionWriter.write wrote 298628 bytes in 4ms
+1767410991165	SessionStore	DEBUG	SessionWriter.write wrote 298687 bytes in 2ms
+1767411469090	SessionStore	DEBUG	SessionWriter.write wrote 298752 bytes in 4ms
+1767411529111	SessionStore	DEBUG	SessionWriter.write wrote 327703 bytes in 6ms
+1767411589147	SessionStore	DEBUG	SessionWriter.write wrote 327037 bytes in 2ms
+1767411903371	SessionStore	DEBUG	SessionWriter.write wrote 327027 bytes in 5ms
+1767412135198	SessionStore	DEBUG	SessionWriter.write wrote 327332 bytes in 5ms
+1767412195215	SessionStore	DEBUG	SessionWriter.write wrote 337970 bytes in 6ms
+1767412255257	SessionStore	DEBUG	SessionWriter.write wrote 338365 bytes in 5ms
+1767412315547	SessionStore	DEBUG	SessionWriter.write wrote 338324 bytes in 4ms
+1767412375556	SessionStore	DEBUG	SessionWriter.write wrote 340749 bytes in 3ms
+1767412435655	SessionStore	DEBUG	SessionWriter.write wrote 342085 bytes in 4ms
+1767412495664	SessionStore	DEBUG	SessionWriter.write wrote 340367 bytes in 2ms
+1767412555678	SessionStore	DEBUG	SessionWriter.write wrote 340358 bytes in 2ms
+1767412615695	SessionStore	DEBUG	SessionWriter.write wrote 340354 bytes in 8ms
+1767412675746	SessionStore	DEBUG	SessionWriter.write wrote 340362 bytes in 5ms
+1767412735761	SessionStore	DEBUG	SessionWriter.write wrote 340459 bytes in 5ms
+1767412795779	SessionStore	DEBUG	SessionWriter.write wrote 340407 bytes in 3ms
+1767412855861	SessionStore	DEBUG	SessionWriter.write wrote 340571 bytes in 5ms
+1767412915903	SessionStore	DEBUG	SessionWriter.write wrote 341229 bytes in 6ms
+1767412975919	SessionStore	DEBUG	SessionWriter.write wrote 340993 bytes in 2ms
+1767413039025	SessionStore	DEBUG	SessionWriter.write wrote 340992 bytes in 6ms
+1767413099035	SessionStore	DEBUG	SessionWriter.write wrote 346758 bytes in 2ms
+1767413099035	SessionStore.LogManager	DEBUG	Flushing file log
+1767413099036	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766549099036
+1767413099037	SessionStore.LogManager	DEBUG	Done deleting files.
+1767413159052	SessionStore	DEBUG	SessionWriter.write wrote 346791 bytes in 6ms
+1767413219059	SessionStore	DEBUG	SessionWriter.write wrote 345621 bytes in 3ms
+1767413279170	SessionStore	DEBUG	SessionWriter.write wrote 345882 bytes in 6ms
+1767413339221	SessionStore	DEBUG	SessionWriter.write wrote 349817 bytes in 5ms
+1767413399286	SessionStore	DEBUG	SessionWriter.write wrote 349729 bytes in 3ms
+1767413459306	SessionStore	DEBUG	SessionWriter.write wrote 356538 bytes in 4ms
+1767413519424	SessionStore	DEBUG	SessionWriter.write wrote 354883 bytes in 2ms
+1767413579478	SessionStore	DEBUG	SessionWriter.write wrote 352824 bytes in 2ms
+1767413639485	SessionStore	DEBUG	SessionWriter.write wrote 352824 bytes in 2ms
+1767413699599	SessionStore	DEBUG	SessionWriter.write wrote 353496 bytes in 3ms
+1767413759695	SessionStore	DEBUG	SessionWriter.write wrote 353506 bytes in 2ms
+1767413819753	SessionStore	DEBUG	SessionWriter.write wrote 850441 bytes in 6ms
+1767413879798	SessionStore	DEBUG	SessionWriter.write wrote 850445 bytes in 5ms
+1767413940001	SessionStore	DEBUG	SessionWriter.write wrote 1014817 bytes in 7ms
+1767414000051	SessionStore	DEBUG	SessionWriter.write wrote 850562 bytes in 4ms
+1767414060117	SessionStore	DEBUG	SessionWriter.write wrote 850562 bytes in 4ms
+1767414120230	SessionStore	DEBUG	SessionWriter.write wrote 715186 bytes in 4ms
+1767414180244	SessionStore	DEBUG	SessionWriter.write wrote 716722 bytes in 5ms
+1767414240279	SessionStore	DEBUG	SessionWriter.write wrote 716294 bytes in 3ms
+1767414300424	SessionStore	DEBUG	SessionWriter.write wrote 716311 bytes in 5ms
+1767414360439	SessionStore	DEBUG	SessionWriter.write wrote 716435 bytes in 3ms
+1767414420560	SessionStore	DEBUG	SessionWriter.write wrote 717466 bytes in 4ms
+1767414480630	SessionStore	DEBUG	SessionWriter.write wrote 718637 bytes in 3ms
+1767414540643	SessionStore	DEBUG	SessionWriter.write wrote 718745 bytes in 9ms
+1767414600653	SessionStore	DEBUG	SessionWriter.write wrote 718808 bytes in 4ms
+1767414660665	SessionStore	DEBUG	SessionWriter.write wrote 718807 bytes in 3ms
+1767414720735	SessionStore	DEBUG	SessionWriter.write wrote 717698 bytes in 4ms
+1767414780749	SessionStore	DEBUG	SessionWriter.write wrote 742919 bytes in 3ms
+1767414840783	SessionStore	DEBUG	SessionWriter.write wrote 748082 bytes in 6ms
+1767414900888	SessionStore	DEBUG	SessionWriter.write wrote 749756 bytes in 4ms
+1767414960909	SessionStore	DEBUG	SessionWriter.write wrote 742267 bytes in 5ms
+1767415020923	SessionStore	DEBUG	SessionWriter.write wrote 742458 bytes in 9ms
+1767415080946	SessionStore	DEBUG	SessionWriter.write wrote 742669 bytes in 6ms
+1767415141062	SessionStore	DEBUG	SessionWriter.write wrote 738265 bytes in 4ms
+1767415201075	SessionStore	DEBUG	SessionWriter.write wrote 738890 bytes in 9ms
+1767415261090	SessionStore	DEBUG	SessionWriter.write wrote 739307 bytes in 8ms
+1767415321138	SessionStore	DEBUG	SessionWriter.write wrote 739308 bytes in 4ms
+1767415381180	SessionStore	DEBUG	SessionWriter.write wrote 750002 bytes in 3ms
+1767415441269	SessionStore	DEBUG	SessionWriter.write wrote 746071 bytes in 4ms
+1767415501279	SessionStore	DEBUG	SessionWriter.write wrote 744834 bytes in 3ms
+1767415561336	SessionStore	DEBUG	SessionWriter.write wrote 739363 bytes in 3ms
+1767415621342	SessionStore	DEBUG	SessionWriter.write wrote 739460 bytes in 3ms
+1767415681372	SessionStore	DEBUG	SessionWriter.write wrote 739737 bytes in 3ms
+1767415741452	SessionStore	DEBUG	SessionWriter.write wrote 741078 bytes in 4ms
+1767415801544	SessionStore	DEBUG	SessionWriter.write wrote 741919 bytes in 5ms
+1767415861598	SessionStore	DEBUG	SessionWriter.write wrote 742889 bytes in 4ms
+1767415921753	SessionStore	DEBUG	SessionWriter.write wrote 715511 bytes in 5ms
+1767415981776	SessionStore	DEBUG	SessionWriter.write wrote 716296 bytes in 4ms
+1767416041797	SessionStore	DEBUG	SessionWriter.write wrote 740299 bytes in 4ms
+1767416101815	SessionStore	DEBUG	SessionWriter.write wrote 741021 bytes in 7ms
+1767416161921	SessionStore	DEBUG	SessionWriter.write wrote 742432 bytes in 4ms
+1767416221995	SessionStore	DEBUG	SessionWriter.write wrote 743797 bytes in 9ms
+1767416282059	SessionStore	DEBUG	SessionWriter.write wrote 764487 bytes in 7ms
+1767416342065	SessionStore	DEBUG	SessionWriter.write wrote 145457 bytes in 1ms
+1767416352856	SessionStore	DEBUG	onQuitApplicationGranted, shutdown of 1 windows will be sync? false
+1767416352856	SessionStore	DEBUG	Last session save attempt: 10791ms ago
+1767416352870	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767416352928	SessionStore	DEBUG	SessionSave run called during shutdown
+1767416352928	SessionStore	DEBUG	SessionSaver writing state during shutdown
+1767416352987	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767416353011	SessionStore	DEBUG	SessionWriter.write wrote 145505 bytes in 81ms
+1767416353011	SessionStore	DEBUG	SessionSaver sessionstore-state-write-complete during shutdown

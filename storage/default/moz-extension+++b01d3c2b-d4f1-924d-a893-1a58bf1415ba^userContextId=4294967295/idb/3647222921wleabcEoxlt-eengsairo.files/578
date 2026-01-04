@@ -1,0 +1,64 @@
+// ==UserScript==
+// @name         NEW Reddit New Comment Highlighting
+// @description  A free Gold feature my fixes
+// @version      1.0.1
+// @namespace    skeeto
+// @license      Public Domain
+// @include      http*://*.reddit.com/*
+// @grant        none
+// @downloadURL  https://update.greasyfork.org/scripts/1522/Reddit%20New%20Comment%20Highlighting.user.js
+// @updateURL    https://update.greasyfork.org/scripts/1522/Reddit%20New%20Comment%20Highlighting.meta.js
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    const HLN = {};
+
+    HLN.highlight = function(cutoff) {
+        const items = document.getElementsByClassName('entry');
+        Array.from(items).forEach(function(element) {
+            const timeElement = element.querySelector('time'); // Use querySelector for safety
+            if (timeElement) { // Check if the time element exists
+                const date = new Date(timeElement.getAttribute('datetime')).getTime();
+                if (date > cutoff) {
+                    element.classList.add('new-comment');
+                } else {
+                    element.classList.remove('new-comment');
+                }
+            }
+        });
+    };
+
+    HLN.subreddit = function() {
+        const match = /\/comments\/([a-z0-9]{6,})/.exec(window.location.pathname);
+        return match ? match[1] : null;
+    };
+
+    HLN.lastvisit = function() {
+        const subredditId = HLN.subreddit();
+        if (subredditId) {
+            const last = window.localStorage.getItem(subredditId + '-lastvisit');
+            return last ? parseFloat(last) : null;
+        }
+        return null;
+    };
+
+    HLN.mark = function(time) {
+        const subredditId = HLN.subreddit();
+        if (subredditId) {
+            window.localStorage.setItem(subredditId + '-lastvisit', time || Date.now());
+        }
+    };
+
+    HLN.run = function() {
+        const last = HLN.lastvisit();
+        if (last) {
+            HLN.highlight(last);
+        }
+        HLN.mark();
+    };
+
+    HLN.run();
+
+})();

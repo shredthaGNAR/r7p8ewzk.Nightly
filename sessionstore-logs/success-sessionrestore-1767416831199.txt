@@ -1,0 +1,43 @@
+1767416831886	SessionStore	DEBUG	Successful file read of clean file
+1767416831886	SessionStore	DEBUG	Completed SessionFile.read() with result.origin: clean
+1767416831886	SessionStore	DEBUG	isAutomaticRestoreEnabled: true
+1767416831886	SessionStore	DEBUG	Previous shutdown ok? false, reason: N/A
+1767416832349	SessionStore	DEBUG	initialState contains 5 pinned tabs
+1767416832443	SessionStore	DEBUG	initSession willRestore: true, SessionStartup.sessionType: 2
+1767416832443	SessionStore	DEBUG	initSession, will autorestore
+1767416832444	SessionStore	DEBUG	Restored 4 closed windows
+1767416832444	SessionStore	DEBUG	restoreWindows will restore 2 windows
+1767416832444	SessionStore	DEBUG	Opening window:undefined with features: chrome,suppressanimation,all,non-private,dialog=0,width=1512,height=899,screenX=0,screenY=34, argString: .
+1767416832607	SessionStore	DEBUG	onBeforeBrowserWindowShown, session already initialized, initializing window
+1767416832607	SessionStore	DEBUG	Moving window to workspace: 6
+1767416832607	SessionStore	DEBUG	restoreWindow, will restore 2 tabs and 0 tab groups, restoreTabsLazily: true
+1767416855331	SessionStore	DEBUG	onBeforeBrowserWindowShown, session already initialized, initializing window
+1767416892541	SessionStore	DEBUG	SessionWriter.write wrote 225160 bytes in 2ms
+1767416952596	SessionStore	DEBUG	SessionWriter.write wrote 226007 bytes in 2ms
+1767417012613	SessionStore	DEBUG	SessionWriter.write wrote 225026 bytes in 3ms
+1767417072721	SessionStore	DEBUG	SessionWriter.write wrote 225039 bytes in 2ms
+1767417132893	SessionStore	DEBUG	SessionWriter.write wrote 225027 bytes in 78ms
+1767417192914	SessionStore	DEBUG	SessionWriter.write wrote 225026 bytes in 2ms
+1767417253022	SessionStore	DEBUG	SessionWriter.write wrote 225040 bytes in 3ms
+1767417313209	SessionStore	DEBUG	SessionWriter.write wrote 225040 bytes in 1ms
+1767417327902	SessionStore	DEBUG	onClose, closing window isLastRegularWindow? false
+1767417327902	SessionStore	WARN	Discarding window:undefined with 0 saveable tabs and 1 closed tabs
+1767417327923	SessionStore	WARN	Discarding window:undefined with 0 saveable tabs and 1 closed tabs
+1767417338523	SessionStore	DEBUG	onClose, closing window isLastRegularWindow? false
+1767417338523	SessionStore	WARN	Discarding window:undefined with 0 saveable tabs and 10 closed tabs
+1767417338543	SessionStore	WARN	Discarding window:undefined with 0 saveable tabs and 10 closed tabs
+1767417373295	SessionStore	DEBUG	SessionWriter.write wrote 99325 bytes in 3ms
+1767417433398	SessionStore	DEBUG	SessionWriter.write wrote 158064 bytes in 3ms
+1767417493423	SessionStore	DEBUG	SessionWriter.write wrote 163729 bytes in 1ms
+1767417510539	SessionStore	DEBUG	onBeforeBrowserWindowShown, session already initialized, initializing window
+1767417553526	SessionStore	DEBUG	SessionWriter.write wrote 209376 bytes in 4ms
+1767417613554	SessionStore	DEBUG	SessionWriter.write wrote 211497 bytes in 2ms
+1767417673591	SessionStore	DEBUG	SessionWriter.write wrote 211694 bytes in 7ms
+1767417675345	SessionStore	DEBUG	onQuitApplicationGranted, shutdown of 2 windows will be sync? false
+1767417675345	SessionStore	DEBUG	Last session save attempt: 1754ms ago
+1767417675352	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767417675525	SessionStore	DEBUG	SessionSave run called during shutdown
+1767417675525	SessionStore	DEBUG	SessionSaver writing state during shutdown
+1767417675579	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767417675758	SessionStore	DEBUG	SessionWriter.write wrote 211644 bytes in 231ms
+1767417675758	SessionStore	DEBUG	SessionSaver sessionstore-state-write-complete during shutdown

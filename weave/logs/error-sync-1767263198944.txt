@@ -1,0 +1,2203 @@
+1767262980501	FirefoxAccounts	TRACE	initializing new storage manager
+1767262980501	FirefoxAccounts	TRACE	starting fetch of json user data
+1767262980508	FirefoxAccounts	TRACE	initializing of new storage manager done
+1767262980703	FirefoxAccounts	DEBUG	FxAccountsWebChannel registered: account_updates with origin https://accounts.firefox.com
+1767262988237	Sync.RemoteTabs	DEBUG	Sync isn't yet ready; assuming tab engine is enabled
+1767262988243	Sync.Status	INFO	Resetting Status.
+1767262988243	Sync.Status	DEBUG	Status.service: undefined => success.status_ok
+1767262988244	Sync.SyncScheduler	TRACE	Setting SyncScheduler policy values to defaults.
+1767262988244	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1767262988244	Sync.Status	DEBUG	Status.login: success.login => error.login.reason.no_username
+1767262988244	Sync.Status	DEBUG	Status.service: success.status_ok => service.client_not_configured
+1767262988244	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1767262988244	Sync.Service	INFO	Loading Weave 1.150.0
+1767262988244	Sync.Engine.Clients	DEBUG	Engine constructed
+1767262988244	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1767262988245	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1767262988245	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1767262988245	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1767262988245	Sync.RemoteTabs	INFO	Sync client is not configured, so not attempting a tab sync
+1767262988245	Sync.RemoteTabs	INFO	Generating tab list with filter
+1767262988245	Sync.RemoteTabs	DEBUG	Sync isn't yet ready, so returning an empty tab list
+1767262988246	Sync.Engine.Addons	DEBUG	Engine constructed
+1767262988298	Sync.Engine.Addons	DEBUG	SyncEngine initialized: addons
+1767262988342	Sync.AddonsReconciler	DEBUG	No data seen in loaded file: addonsreconciler
+1767262988343	Sync.Engine.Passwords	DEBUG	Engine constructed
+1767262988344	Sync.Engine.Passwords	DEBUG	SyncEngine initialized: passwords
+1767262988344	Sync.Engine.Prefs	DEBUG	Engine constructed
+1767262988347	Sync.Engine.Prefs	DEBUG	SyncEngine initialized: prefs
+1767262988348	Sync.Engine.Bookmarks	DEBUG	Engine constructed
+1767262988348	Sync.Engine.Bookmarks	DEBUG	SyncEngine initialized: bookmarks
+1767262988349	Sync.Engine.Forms	DEBUG	Engine constructed
+1767262988349	Sync.Engine.Forms	DEBUG	SyncEngine initialized: forms
+1767262988349	Sync.Engine.History	DEBUG	Engine constructed
+1767262988350	Sync.Engine.History	DEBUG	SyncEngine initialized: history
+1767262988350	Sync.Engine.Tabs	DEBUG	Engine constructed
+1767262988351	Sync.Engine.Tabs	DEBUG	SyncEngine initialized: tabs
+1767262988353	Sync.Engine.Tabs	INFO	Got a bridged engine!
+1767262988353	Sync.Engine.Addresses	DEBUG	Engine constructed
+1767262988354	Sync.Engine.Addresses	DEBUG	SyncEngine initialized: addresses
+1767262988354	Sync.Engine.CreditCards	DEBUG	Engine constructed
+1767262988354	Sync.Engine.CreditCards	DEBUG	SyncEngine initialized: creditcards
+1767262988354	Sync.Engine.Extension-Storage	DEBUG	Engine constructed
+1767262988354	Sync.Engine.Extension-Storage	DEBUG	SyncEngine initialized: extension-storage
+1767262988355	Sync.Engine.Tabs	DEBUG	webext storage db: opening database
+1767262988356	Sync.Engine.Tabs	DEBUG	webext storage db: checking if initialization is necessary
+1767262988356	Sync.Engine.Tabs	DEBUG	webext storage db: preparing
+1767262988356	Sync.Engine.Tabs	DEBUG	webext storage db: initializing new database
+1767262988356	Sync.Engine.Extension-Storage	DEBUG	Creating schema
+1767262988357	Sync.Engine.Tabs	DEBUG	webext storage db: finishing writable database open
+1767262988357	Sync.Engine.Tabs	DEBUG	webext storage db: database open successful
+1767262988357	Sync.Engine.Extension-Storage	INFO	Got a bridged engine!
+1767262988357	Sync.Service	INFO	Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:148.0) Gecko/20100101 Firefox/148.0
+1767262988357	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1767262988357	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1767262988357	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1767262991914	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1767262991914	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1767262991914	FirefoxAccounts	DEBUG	fxa_status received
+1767262991914	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth_webchannel_v1, pairing=false
+1767262991937	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1767262991937	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1767262991937	FirefoxAccounts	DEBUG	fxa_status received
+1767262991937	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1767262991941	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1767262991941	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1767262991941	FirefoxAccounts	DEBUG	fxa_status received
+1767262991941	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth, pairing=false
+1767263037475	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:can_link_account
+1767263037475	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:can_link_account
+1767263038846	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.245583ms
+1767263159607	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:login
+1767263159607	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:login
+1767263159607	FirefoxAccounts	DEBUG	Webchannel is logging new a user in.
+1767263159607	FirefoxAccounts	DEBUG	storing info for services sync
+1767263159608	FirefoxAccounts	DEBUG	setSignedInUser - aborting any existing flows
+1767263159608	FirefoxAccounts	DEBUG	removing account data
+1767263159608	FirefoxAccounts	TRACE	starting write of json user data: null
+1767263159609	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1767263159609	FirefoxAccounts	TRACE	storage set finished clearing account data
+1767263159609	FirefoxAccounts	DEBUG	account data reset
+1767263159609	FirefoxAccounts	TRACE	StorageManager finalizing
+1767263159609	FirefoxAccounts	TRACE	StorageManager finalized
+1767263159609	FirefoxAccounts	TRACE	initializing new storage manager
+1767263159609	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices"]
+1767263159609	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices"]
+1767263159610	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1767263159610	FirefoxAccounts	DEBUG	writing secure storage: []
+1767263159610	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263159613	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263159613	FirefoxAccounts	TRACE	initializing of new storage manager done
+1767263159613	FirefoxAccounts	DEBUG	Notifying observers of fxaccounts:onlogin
+1767263159613	Sync.SyncAuthManager	DEBUG	observed fxaccounts:onlogin
+1767263159613	Sync.SyncAuthManager	INFO	Sync is not configured, so ignoring the notification
+1767263159613	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Initialized
+1767263159614	FirefoxAccounts	DEBUG	FxAccountsPush loading service
+1767263159614	FirefoxAccounts	DEBUG	FxAccountsPush initialized
+1767263159614	FirefoxAccounts	TRACE	FxAccountsPush registerPushEndpoint
+1767263159614	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1767263159614	FirefoxAccounts	DEBUG	getOAuthToken enter
+1767263159615	FirefoxAccounts	INFO	fetching updated device list
+1767263159617	Sync.Engine.Tabs	DEBUG	Transaction commited after 719.834µs
+1767263159618	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1767263159619	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1765448759615
+1767263159620	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/token
+1767263159620	Services.Common.RESTRequest	DEBUG	POST Length: 81
+1767263159688	FirefoxAccounts	DEBUG	FxAccountsPush got subscription
+1767263159690	FirefoxAccounts	TRACE	Command queue observer created
+1767263159690	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263159690	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1767263159690	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1767263159690	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263159690	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1767263159690	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1767263159690	FirefoxAccounts	INFO	registering with available commands: []
+1767263159690	FirefoxAccounts	DEBUG	registering new device details
+1767263159691	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/account/device
+1767263159691	Services.Common.RESTRequest	DEBUG	POST Length: 439
+1767263159809	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/account/device 200
+1767263159809	Hawk	DEBUG	(Response) /account/device: code: 200 - Status text: 
+1767263159809	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -809
+1767263159809	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1767263159809	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices","device"]
+1767263159809	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices","device"]
+1767263159809	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263159810	FirefoxAccounts	DEBUG	Webchannel finished logging a user in.
+1767263159810	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1767263159810	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1767263159810	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263159810	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1767263159810	FirefoxAccounts	INFO	Can't fetch keys, so unable to determine command keys
+1767263159810	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1767263159810	FirefoxAccounts	DEBUG	writing secure storage: []
+1767263159810	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263159815	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263159815	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1765448759615 200
+1767263159816	Hawk	DEBUG	(Response) /account/devices?filterIdleDevicesTimestamp=1765448759615: code: 200 - Status text: 
+1767263159816	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -816
+1767263159816	FirefoxAccounts	INFO	Got new device list: 0519fd7ca8840fa6f286f9c16eb8e640, d175ec342107cf495436926003de15ac
+1767263159816	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.156666ms
+1767263159816	FirefoxAccounts	TRACE	Our push subscription looks OK
+1767263159816	FirefoxAccounts	INFO	updating the cache
+1767263159847	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/token 200
+1767263159847	Hawk	DEBUG	(Response) /oauth/token: code: 200 - Status text: 
+1767263159847	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -847
+1767263159847	FirefoxAccounts	DEBUG	_updateAccountData with items: ["oauthTokens"]
+1767263159847	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices","device","oauthTokens"]
+1767263159847	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices","device","oauthTokens"]
+1767263159847	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1767263159848	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1767263159848	FirefoxAccounts	DEBUG	writing secure storage: []
+1767263159848	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263159852	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263159852	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.189083ms
+1767263160002	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 200
+1767263160003	FirefoxAccounts	DEBUG	_updateAccountData with items: ["profileCache"]
+1767263160003	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices","device","oauthTokens","profileCache"]
+1767263160003	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices","device","oauthTokens","profileCache"]
+1767263160003	FirefoxAccounts	DEBUG	notifying profile changed for user bd9dadf3a5d2437ba013615353305a08
+1767263160003	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160004	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160005	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1767263160005	FirefoxAccounts	TRACE	finished write of json user data - took: 2
+1767263160006	FirefoxAccounts	DEBUG	writing secure storage: []
+1767263160006	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160010	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160010	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.420916ms
+1767263160095	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1767263160095	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1767263160095	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -95
+1767263160144	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1767263160144	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1767263160144	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -144
+1767263160351	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:oauth_login
+1767263160351	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:oauth_login
+1767263160352	FirefoxAccounts	DEBUG	Webchannel is completing the oauth flow
+1767263160352	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/token
+1767263160352	Services.Common.RESTRequest	DEBUG	POST Length: 202
+1767263160546	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/token 200
+1767263160546	Hawk	DEBUG	(Response) /oauth/token: code: 200 - Status text: 
+1767263160546	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -546
+1767263160552	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/destroy
+1767263160552	Services.Common.RESTRequest	DEBUG	POST Length: 107
+1767263160644	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/destroy 200
+1767263160644	Hawk	DEBUG	(Response) /oauth/destroy: code: 200 - Status text: 
+1767263160644	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -644
+1767263160645	FirefoxAccounts	DEBUG	_updateAccountData with items: ["scopedKeys"]
+1767263160645	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","requestedServices","device","oauthTokens","profileCache"]
+1767263160645	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","requestedServices","device","oauthTokens","profileCache"]
+1767263160645	FirefoxAccounts	DEBUG	services requested are sync
+1767263160645	FirefoxAccounts	DEBUG	Did not receive any engine selection information
+1767263160645	FirefoxAccounts	DEBUG	Webchannel is enabling sync
+1767263160645	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160645	Sync.Service	INFO	Configuring sync with current FxA user
+1767263160646	Sync.SyncAuthManager	DEBUG	observed weave:connected
+1767263160647	Sync.SyncAuthManager	INFO	Sync has been connected to a logged in user
+1767263160647	FirefoxAccounts	DEBUG	updateUserAccountData called with fields: ["uid","requestedServices"]
+1767263160647	FirefoxAccounts	DEBUG	_updateAccountData with items: ["requestedServices"]
+1767263160647	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160647	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160648	Sync.SyncAuthManager	INFO	The user became verified
+1767263160648	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => success.login
+1767263160648	Sync.Status	DEBUG	Status.service: service.client_not_configured => success.status_ok
+1767263160648	Sync.SyncAuthManager	INFO	Doing initial sync actions
+1767263160648	Sync.AddonsReconciler	INFO	Registering as Add-on Manager listener.
+1767263160648	Sync.AddonsReconciler	DEBUG	Adding change listener.
+1767263160648	Sync.Engine.History.Tracker	INFO	Adding Places observer.
+1767263160649	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20251231225543.desktop
+1767263160649	Sync.Service	INFO	Starting sync at 2026-01-01 02:26:00 in browser session IDoZo1uHLlzv
+1767263160649	Sync.Service	DEBUG	In sync: should login.
+1767263160649	Sync.Service	INFO	User logged in successfully - verifying login.
+1767263160650	FirefoxAccounts	DEBUG	Notifying observers of fxaccounts:onverified
+1767263160664	Sync.SyncAuthManager	DEBUG	observed fxaccounts:onverified
+1767263160664	Sync.SyncAuthManager	INFO	The user became verified
+1767263160664	Sync.Status	DEBUG	Status.login: success.login => success.login
+1767263160664	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1767263160664	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20251231225543.desktop
+1767263160664	Sync.Service	INFO	Starting sync at 2026-01-01 02:26:00 in browser session IDoZo1uHLlzv
+1767263160664	Sync.Service	DEBUG	In sync: should login.
+1767263160665	FirefoxAccounts	DEBUG	Webchannel completed oauth flows
+1767263160665	Sync.Service	DEBUG	Exception calling WrappedLock: LockException: Could not acquire lock. Label: "service.js: login".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+WrappedCatch@util.sys.mjs:113:27
+login@service.sys.mjs:1072:66
+sync/<@service.sys.mjs:1359:26
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1367:7
+1767263160665	Sync.Service	INFO	Cannot start sync: already syncing?
+1767263160665	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263160665	Sync.Service	DEBUG	Not syncing: login returned false.
+1767263160665	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160665	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160665	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1767263160665	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState already has (or can fetch) sync keys
+1767263160665	Sync.Status	DEBUG	Status.login: success.login => success.status_ok
+1767263160665	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1767263160665	Sync.Service	DEBUG	Fetching unlocked auth state returned success.status_ok
+1767263160666	FirefoxAccounts	INFO	Could not find command keys, generating them
+1767263160666	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160666	Sync.SyncAuthManager	INFO	Getting sync key
+1767263160666	FirefoxAccounts	DEBUG	getOAuthToken enter
+1767263160673	FirefoxAccounts	TRACE	finished write of json user data - took: 28
+1767263160673	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160673	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160675	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160675	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache"]
+1767263160675	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache"]
+1767263160676	FirefoxAccounts	TRACE	writing to sendTabKeys for command https://identity.mozilla.com/cmd/open-uri
+1767263160676	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1767263160676	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for undefined
+1767263160676	Sync.Engine.Tabs	DEBUG	Transaction commited after 583.667µs
+1767263160677	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/oauth/token
+1767263160677	Services.Common.RESTRequest	DEBUG	POST Length: 127
+1767263160677	FirefoxAccounts	DEBUG	_updateAccountData with items: ["encryptedSendTabKeys"]
+1767263160677	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263160677	FirefoxAccounts	INFO	Generating and persisting encrypted key (false, false)
+1767263160677	FirefoxAccounts	INFO	Could not find command keys, generating them
+1767263160678	FirefoxAccounts	TRACE	finished write of json user data - took: 3
+1767263160678	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160678	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160679	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160679	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys"]
+1767263160679	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys"]
+1767263160682	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1767263160684	Sync.Engine.Tabs	DEBUG	Transaction commited after 549.958µs
+1767263160686	FirefoxAccounts	TRACE	writing to closeTabKeys for command https://identity.mozilla.com/cmd/close-uri/v1
+1767263160686	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1767263160686	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for undefined
+1767263160686	FirefoxAccounts	TRACE	finished write of json user data - took: 7
+1767263160686	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160686	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160688	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160688	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys"]
+1767263160688	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys"]
+1767263160690	Sync.Engine.Tabs	DEBUG	Transaction commited after 619.167µs
+1767263160690	FirefoxAccounts	DEBUG	_updateAccountData with items: ["encryptedCloseTabKeys"]
+1767263160690	FirefoxAccounts	TRACE	FxAccountsPush registerPushEndpoint
+1767263160690	FirefoxAccounts	TRACE	finished write of json user data - took: 2
+1767263160690	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160690	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160692	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160692	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160692	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160692	Sync.Engine.Tabs	DEBUG	Transaction commited after 537.042µs
+1767263160692	FirefoxAccounts	DEBUG	FxAccountsPush got subscription
+1767263160692	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263160692	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263160692	FirefoxAccounts	INFO	registering with available commands: ["https://identity.mozilla.com/cmd/close-uri/v1","https://identity.mozilla.com/cmd/open-uri"]
+1767263160692	FirefoxAccounts	DEBUG	updating existing device details
+1767263160692	FirefoxAccounts	TRACE	finished write of json user data - took: 0
+1767263160692	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160693	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160694	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160694	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160694	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160694	Sync.Engine.Tabs	DEBUG	Transaction commited after 462µs
+1767263160695	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/account/device
+1767263160695	Services.Common.RESTRequest	DEBUG	POST Length: 1303
+1767263160695	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1767263160695	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160695	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160697	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160697	Sync.Engine.Tabs	DEBUG	Transaction commited after 508.667µs
+1767263160785	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/oauth/token 200
+1767263160785	Hawk	DEBUG	(Response) /oauth/token: code: 200 - Status text: 
+1767263160785	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -785
+1767263160785	FirefoxAccounts	DEBUG	_updateAccountData with items: ["oauthTokens"]
+1767263160785	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160785	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160785	Sync.SyncAuthManager	INFO	Getting a sync token from: https://token.services.mozilla.com/1.0/sync/1.5
+1767263160785	Sync.SyncAuthManager	DEBUG	Getting a token using OAuth
+1767263160785	Services.Common.TokenServerClient	DEBUG	Beginning OAuth token exchange: https://token.services.mozilla.com/1.0/sync/1.5
+1767263160785	Services.Common.RESTRequest	DEBUG	GET request to https://token.services.mozilla.com/1.0/sync/1.5
+1767263160786	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1767263160786	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160786	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160788	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160788	Sync.Engine.Tabs	DEBUG	Transaction commited after 587.375µs
+1767263160890	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/account/device 200
+1767263160890	Hawk	DEBUG	(Response) /account/device: code: 200 - Status text: 
+1767263160890	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -890
+1767263160890	FirefoxAccounts	DEBUG	_updateAccountData with items: ["device"]
+1767263160890	FirefoxAccounts	DEBUG	writing plain storage: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160890	FirefoxAccounts	TRACE	starting write of json user data: ["email","sessionToken","uid","verified","device","oauthTokens","profileCache","encryptedSendTabKeys","encryptedCloseTabKeys"]
+1767263160891	FirefoxAccounts	TRACE	finished write of json user data - took: 1
+1767263160891	FirefoxAccounts	DEBUG	writing secure storage: ["scopedKeys"]
+1767263160891	FirefoxAccounts	TRACE	starting write of user data to the login manager
+1767263160893	FirefoxAccounts	TRACE	finished write of user data to the login manager
+1767263160893	Sync.Engine.Tabs	DEBUG	Transaction commited after 586.792µs
+1767263160951	Services.Common.RESTRequest	DEBUG	GET https://token.services.mozilla.com/1.0/sync/1.5 200
+1767263160951	Services.Common.TokenServerClient	DEBUG	Got token response: 200
+1767263160951	Services.Common.TokenServerClient	DEBUG	Successful token response
+1767263160951	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for undefined
+1767263160951	Sync.Status	DEBUG	Status.login: success.status_ok => success.login
+1767263160951	Sync.Status	DEBUG	Status.service: error.login.failed => success.status_ok
+1767263160951	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263160951	Sync.SyncAuthManager	DEBUG	_findCluster returning https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263160951	Sync.SyncAuthManager	DEBUG	Cluster value = https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263160951	Sync.SyncAuthManager	DEBUG	Setting cluster to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263160951	Sync.Service	DEBUG	Caching URLs under storage user base: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263160951	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263160951	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263160951	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161144	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/collections
+1767263161144	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263161144	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161223	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263161223	Sync.Service	DEBUG	Fetching global metadata record
+1767263161223	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161302	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/meta/global
+1767263161303	Sync.Service	DEBUG	Clearing cached meta record. metaModified is undefined, setting to 1762098214.29
+1767263161303	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161355	FirefoxAccounts	DEBUG	FxAccountsWebChannel message received: fxaccounts:fxa_status
+1767263161355	FirefoxAccounts	TRACE	_receiveMessage for command fxaccounts:fxa_status
+1767263161355	FirefoxAccounts	DEBUG	fxa_status received
+1767263161355	FirefoxAccounts	DEBUG	fxa status ok=true - private=false, service=sync, context=oauth_webchannel_v1, pairing=true
+1767263161364	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1767263161378	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/meta/global
+1767263161378	Sync.Service	DEBUG	Weave Version: 1.150.0 Local Storage: 5 Remote Storage: 5
+1767263161378	Sync.Service	INFO	Sync IDs differ. Local is RQmEf4GV-AyZ, remote is xI08YCYiQuj-
+1767263161378	Sync.Service	INFO	Service reset.
+1767263161379	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1767263161379	Sync.Engine.Addons	DEBUG	Resetting addons last sync time
+1767263161379	Sync.Engine.Passwords	DEBUG	Resetting passwords last sync time
+1767263161379	Sync.Engine.Prefs	DEBUG	Resetting prefs last sync time
+1767263161379	Sync.Engine.Bookmarks	DEBUG	Resetting bookmarks last sync time
+1767263161388	Sync.Engine.Forms	DEBUG	Resetting forms last sync time
+1767263161389	Sync.Engine.History	DEBUG	Resetting history last sync time
+1767263161389	Sync.Engine.Tabs	DEBUG	Resetting tabs last sync time
+1767263161389	Sync.Engine.Tabs	DEBUG	Updating last sync to 0
+1767263161389	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1767263161389	Sync.Engine.Tabs	DEBUG	tabs storage db: checking if initialization is necessary
+1767263161389	Sync.Engine.Tabs	DEBUG	tabs storage db: preparing
+1767263161390	Sync.Engine.Tabs	DEBUG	tabs storage db: initializing new database
+1767263161390	Sync.Engine.Tabs	DEBUG	Creating schemas
+1767263161390	Sync.Engine.Tabs	DEBUG	tabs storage db: finishing writable database open
+1767263161390	Sync.Engine.Tabs	DEBUG	tabs storage db: database open successful
+1767263161390	Sync.Engine.Tabs	INFO	tabs storage is creating a database connection
+1767263161390	Sync.Engine.Tabs	DEBUG	Updating last sync to 0
+1767263161391	Sync.Engine.Addresses	DEBUG	Resetting addresses last sync time
+1767263161391	Sync.Engine.CreditCards	DEBUG	Resetting creditcards last sync time
+1767263161391	Sync.Engine.Extension-Storage	DEBUG	Resetting extension-storage last sync time
+1767263161391	Sync.CollectionKeyManager	INFO	Clearing collection keys...
+1767263161391	Sync.Service	DEBUG	Clear cached values and take syncId: xI08YCYiQuj-
+1767263161391	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1767263161391	Sync.Service	INFO	Testing info/collections: {"tabs":1767262903.38,"forms":1767038128.61,"crypto":1762097964.7,"addons":1767262608.06,"passwords":1766901291.1,"meta":1762098214.29,"history":1767262494.79,"prefs":1767255235.29,"addresses":1766901544.26,"extension-storage":1767043649.82,"creditcards":1766901544.98,"bookmarks":1767027022.13,"clients":1767262492.9}
+1767263161391	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 0
+1767263161391	Sync.Service	INFO	collection keys reports that a key update is needed.
+1767263161391	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161495	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/crypto/keys
+1767263161495	Sync.CollectionKeyManager	INFO	Updating collection keys...
+1767263161495	Sync.CollectionKeyManager	INFO	Setting collection keys contents. Our last modified: 0, input modified: 1762097964.7.
+1767263161495	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for [default]
+1767263161495	Sync.CollectionKeyManager	INFO	Processing downloaded per-collection keys.
+1767263161495	Sync.CollectionKeyManager	INFO	Clearing collection keys...
+1767263161495	Sync.CollectionKeyManager	INFO	Saving downloaded keys.
+1767263161495	Sync.CollectionKeyManager	INFO	Bumping last modified to 1762097964.7
+1767263161495	Sync.CollectionKeyManager	INFO	Collection keys updated.
+1767263161495	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161495	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState already has (or can fetch) sync keys
+1767263161495	Sync.Status	DEBUG	Status.login: success.login => success.status_ok
+1767263161495	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1767263161495	Sync.Service	DEBUG	Fetching unlocked auth state returned success.status_ok
+1767263161495	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161585	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/collections
+1767263161585	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263161585	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161663	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263161663	Sync.Service	DEBUG	Fetching global metadata record
+1767263161663	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161743	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/meta/global
+1767263161744	Sync.Service	DEBUG	Weave Version: 1.150.0 Local Storage: 5 Remote Storage: 5
+1767263161744	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1767263161744	Sync.Service	INFO	Testing info/collections: {"tabs":1767262903.38,"prefs":1767255235.29,"meta":1762098214.29,"history":1767262494.79,"bookmarks":1767027022.13,"passwords":1766901291.1,"extension-storage":1767043649.82,"forms":1767038128.61,"addons":1767262608.06,"clients":1767262492.9,"creditcards":1766901544.98,"crypto":1762097964.7,"addresses":1766901544.26}
+1767263161744	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1762097964.7
+1767263161744	Sync.Status	DEBUG	Status.login: success.status_ok => success.login
+1767263161744	Sync.Status	DEBUG	Status.service: error.login.failed => success.status_ok
+1767263161744	Sync.Status	DEBUG	Status.login: success.login => success.login
+1767263161744	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1767263161744	Sync.Service	DEBUG	Caching URLs under storage user base: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263161744	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1767263161745	Sync.Status	INFO	Resetting Status.
+1767263161745	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1767263161746	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161821	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/collections?v=1.150.0
+1767263161821	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263161821	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161899	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263161899	Sync.Service	DEBUG	Fetching global metadata record
+1767263161899	Sync.Service	DEBUG	Weave Version: 1.150.0 Local Storage: 5 Remote Storage: 5
+1767263161899	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1767263161899	Sync.Service	INFO	Testing info/collections: {"creditcards":1766901544.98,"prefs":1767255235.29,"tabs":1767262903.38,"addons":1767262608.06,"clients":1767262492.9,"meta":1762098214.29,"forms":1767038128.61,"passwords":1766901291.1,"history":1767262494.79,"bookmarks":1767027022.13,"addresses":1766901544.26,"crypto":1762097964.7,"extension-storage":1767043649.82}
+1767263161899	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1762097964.7
+1767263161899	Sync.Synchronizer	DEBUG	Refreshing client list.
+1767263161900	Sync.Engine.Clients	DEBUG	Engine syncIDs differ (old="", new="wHEyIeZrTie3") - resetting the engine
+1767263161900	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1767263161900	Sync.Engine.Clients	DEBUG	First sync, uploading all items
+1767263161900	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1767263161900	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161989	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/clients?full=1&limit=1000
+1767263161991	Sync.Engine.Clients	INFO	Records: 5 applied, 5 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1767263161991	FirefoxAccounts	INFO	Device list cache is fresh, re-using it
+1767263161991	Sync.Engine.Clients	DEBUG	Refreshing the known stale clients list
+1767263161991	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263161991	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263161991	Sync.Engine.Clients	INFO	Hiding stale client QttiMNyb4E8x - in known stale clients list
+1767263161991	Sync.Engine.Clients	INFO	Hiding stale client ct9q33Dq-kxE - in known stale clients list
+1767263161992	Sync.Engine.Clients	INFO	Hiding stale client qpRnZmNOPSiA - in known stale clients list
+1767263161992	Sync.Engine.Clients	INFO	Uploading 1 outgoing records
+1767263161992	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263161992	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263161993	Sync.Engine.Clients	INFO	Posting 1 records of 550 bytes with batch=true
+1767263161993	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263161993	Sync.Collection	DEBUG	POST Length: 550
+1767263162109	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/clients?batch=true&commit=true
+1767263162109	Sync.Engine.Clients	INFO	Uploaded our client record for the first time, notifying other clients.
+1767263162109	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263162110	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263162111	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=clients, subject=null
+1767263162111	Sync.SyncScheduler	DEBUG	Client count: 0 -> 3
+1767263162111	Sync.Engine.Prefs	DEBUG	Resetting prefs last sync time
+1767263162111	Sync.Engine.Passwords	DEBUG	Resetting passwords last sync time
+1767263162112	Sync.Engine.Tabs	DEBUG	Resetting tabs last sync time
+1767263162112	Sync.Engine.Tabs	DEBUG	Updating last sync to 0
+1767263162112	Services.Common.RESTRequest	DEBUG	POST request to https://api.accounts.firefox.com/v1/account/devices/notify
+1767263162112	Services.Common.RESTRequest	DEBUG	POST Length: 184
+1767263162113	Sync.Engine.Tabs	DEBUG	Updating last sync to 0
+1767263162113	Sync.Engine.Bookmarks	DEBUG	Resetting bookmarks last sync time
+1767263162117	Sync.Engine.Addons	DEBUG	Resetting addons last sync time
+1767263162117	Sync.Engine.Forms	DEBUG	Resetting forms last sync time
+1767263162117	Sync.Engine.History	DEBUG	Resetting history last sync time
+1767263162117	Sync.Engine.Extension-Storage	DEBUG	Resetting extension-storage last sync time
+1767263162118	Sync.Synchronizer	INFO	Updating enabled engines: 3 clients.
+1767263162119	Sync.Synchronizer	INFO	Syncing all enabled engines.
+1767263162119	Sync.Engine.Prefs	DEBUG	Engine syncIDs differ (old="", new="ERHNSeYZi7LB") - resetting the engine
+1767263162119	Sync.Engine.Prefs	DEBUG	Resetting prefs last sync time
+1767263162119	Sync.Engine.Prefs	DEBUG	First sync, uploading all items
+1767263162119	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263162197	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/prefs?full=1&limit=1000
+1767263162201	Sync.Engine.Prefs	WARN	DATA LOSS: Both local and remote changes to record: e2VjODAzMGY3LWMyMGEtNDY0Zi05YjBlLTEzYTNhOWU5NzM4NH0=
+1767263162201	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "signon.rememberSignons" to the incoming value
+1767263162202	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.startup.page" to the incoming value
+1767263162203	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "dom.security.https_only_mode_ever_enabled" to the incoming value
+1767263162203	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "layout.spellcheckDefault" to the incoming value
+1767263162203	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "accessibility.browsewithcaret" to the incoming value
+1767263162204	Sync.Engine.Prefs.Store	DEBUG	Clearing existing local preference "privacy.clearOnShutdown_v2.formdata"
+1767263162204	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "privacy.trackingprotection.enabled" to the incoming value
+1767263162207	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.newtabpage.activity-stream.asrouter.userprefs.cfr.features" to the incoming value
+1767263162207	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "privacy.globalprivacycontrol.enabled" to the incoming value
+1767263162207	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.urlbar.suggest.engines" to the incoming value
+1767263162207	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "dom.security.https_only_mode" to the incoming value
+1767263162208	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.newtabpage.pinned" to the incoming value
+1767263162208	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.search.update" to the incoming value
+1767263162208	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.newtabpage.activity-stream.showSponsoredTopSites" to the incoming value
+1767263162208	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.ctrlTab.sortByRecentlyUsed" to the incoming value
+1767263162208	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "app.shield.optoutstudies.enabled" to the incoming value
+1767263162215	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.tabs.loadInBackground" to the incoming value
+1767263162215	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.newtabpage.activity-stream.asrouter.userprefs.cfr.addons" to the incoming value
+1767263162216	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.newtabpage.activity-stream.feeds.section.topstories" to the incoming value
+1767263162216	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.contentblocking.category" to the incoming value
+1767263162220	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "general.autoScroll" to the incoming value
+1767263162220	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.newtabpage.activity-stream.topSitesRows" to the incoming value
+1767263162221	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.menu.showViewImageInfo" to the incoming value
+1767263162221	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "browser.newtabpage.activity-stream.showSponsored" to the incoming value
+1767263162221	Sync.Engine.Prefs.Store	DEBUG	Adjusting preference "signon.management.page.breach-alerts.enabled" to the incoming value
+1767263162222	Sync.Engine.Prefs	INFO	Records: 1 applied, 1 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1767263162222	Sync.Engine.Prefs	INFO	Uploading 1 outgoing records
+1767263162224	Sync.Engine.Prefs.Store	DEBUG	Incoming pref 'extensions.activeThemeID' refused to stick?
+1767263162228	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263162236	Sync.Engine.Prefs	INFO	Posting 1 records of 21291 bytes with batch=true
+1767263162236	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263162238	Sync.Collection	DEBUG	POST Length: 21291
+1767263162326	Sync.SyncScheduler	DEBUG	Global Score threshold hit, triggering sync.
+1767263162326	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20251231225543.desktop
+1767263162326	Sync.Service	INFO	Starting sync at 2026-01-01 02:26:02 in browser session IDoZo1uHLlzv
+1767263162326	Sync.Service	DEBUG	Exception calling anonymous function: LockException: Could not acquire lock. Label: "service.js: sync".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+_lockedSync@service.sys.mjs:1392:6
+sync/<@service.sys.mjs:1366:18
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1367:7
+1767263162326	Sync.Service	INFO	Cannot start sync: already syncing?
+1767263162374	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/prefs?batch=true&commit=true
+1767263162375	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=prefs, subject=null
+1767263162375	Sync.Engine.Passwords	DEBUG	First sync, uploading all items
+1767263162376	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263162412	Services.Common.RESTRequest	DEBUG	POST https://api.accounts.firefox.com/v1/account/devices/notify 200
+1767263162412	Hawk	DEBUG	(Response) /account/devices/notify: code: 200 - Status text: 
+1767263162412	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -412
+1767263162549	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/passwords?full=1&limit=1000
+1767263162553	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263162777	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/passwords?full=1&limit=1000&offset=1000
+1767263162817	Sync.Engine.Passwords	DEBUG	Switching local ID to incoming: {553e98c3-e4e9-4934-bd11-353cb48aea26} -> {1ffa9988-6ec4-0943-a5e0-6202e3b47f29}
+1767263162820	Sync.Engine.Passwords	DEBUG	Local item after duplication: age=123.97699999809265; modified=true; exists=true
+1767263162820	Sync.Engine.Passwords	WARN	DATA LOSS: Both local and remote changes to record: {1ffa9988-6ec4-0943-a5e0-6202e3b47f29}
+1767263162820	Sync.Engine.Tabs	DEBUG	Transaction commited after 762.166µs
+1767263162920	Sync.SyncScheduler	DEBUG	Global Score threshold hit, triggering sync.
+1767263162920	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20251231225543.desktop
+1767263162920	Sync.Service	INFO	Starting sync at 2026-01-01 02:26:02 in browser session IDoZo1uHLlzv
+1767263162920	Sync.Service	DEBUG	Exception calling anonymous function: LockException: Could not acquire lock. Label: "service.js: sync".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+_lockedSync@service.sys.mjs:1392:6
+sync/<@service.sys.mjs:1366:18
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1367:7
+1767263162920	Sync.Service	INFO	Cannot start sync: already syncing?
+1767263163011	Sync.Engine.Tabs	DEBUG	Transaction commited after 726.5µs
+1767263163012	Sync.Engine.Tabs	DEBUG	Transaction commited after 641.5µs
+1767263163014	Sync.Engine.Tabs	DEBUG	Transaction commited after 558.833µs
+1767263163015	Sync.Engine.Tabs	DEBUG	Transaction commited after 560.584µs
+1767263163017	Sync.Engine.Tabs	DEBUG	Transaction commited after 759.541µs
+1767263163018	Sync.Engine.Tabs	DEBUG	Transaction commited after 429.5µs
+1767263163019	Sync.Engine.Tabs	DEBUG	Transaction commited after 571.584µs
+1767263163021	Sync.Engine.Tabs	DEBUG	Transaction commited after 406.292µs
+1767263163022	Sync.Engine.Tabs	DEBUG	Transaction commited after 392.708µs
+1767263163023	Sync.Engine.Tabs	DEBUG	Transaction commited after 501.417µs
+1767263163024	Sync.Engine.Tabs	DEBUG	Transaction commited after 449.5µs
+1767263163025	Sync.Engine.Tabs	DEBUG	Transaction commited after 475.875µs
+1767263163027	Sync.Engine.Tabs	DEBUG	Transaction commited after 622.625µs
+1767263163028	Sync.Engine.Tabs	DEBUG	Transaction commited after 500.417µs
+1767263163030	Sync.Engine.Tabs	DEBUG	Transaction commited after 816.333µs
+1767263163031	Sync.Engine.Tabs	DEBUG	Transaction commited after 537.458µs
+1767263163033	Sync.Engine.Tabs	DEBUG	Transaction commited after 550.208µs
+1767263163034	Sync.Engine.Tabs	DEBUG	Transaction commited after 473.334µs
+1767263163035	Sync.Engine.Tabs	DEBUG	Transaction commited after 782.958µs
+1767263163036	Sync.Engine.Tabs	DEBUG	Transaction commited after 401.375µs
+1767263163038	Sync.Engine.Tabs	DEBUG	Transaction commited after 506.292µs
+1767263163039	Sync.Engine.Tabs	DEBUG	Transaction commited after 676.916µs
+1767263163040	Sync.Engine.Tabs	DEBUG	Transaction commited after 430.5µs
+1767263163041	Sync.Engine.Tabs	DEBUG	Transaction commited after 475.167µs
+1767263163043	Sync.Engine.Tabs	DEBUG	Transaction commited after 541.666µs
+1767263163044	Sync.Engine.Tabs	DEBUG	Transaction commited after 456.25µs
+1767263163045	Sync.Engine.Tabs	DEBUG	Transaction commited after 455.833µs
+1767263163046	Sync.Engine.Tabs	DEBUG	Transaction commited after 400.333µs
+1767263163047	Sync.Engine.Tabs	DEBUG	Transaction commited after 539.208µs
+1767263163048	Sync.Engine.Tabs	DEBUG	Transaction commited after 407.917µs
+1767263163050	Sync.Engine.Tabs	DEBUG	Transaction commited after 458.834µs
+1767263163051	Sync.Engine.Tabs	DEBUG	Transaction commited after 475µs
+1767263163052	Sync.Engine.Tabs	DEBUG	Transaction commited after 365.833µs
+1767263163053	Sync.Engine.Tabs	DEBUG	Transaction commited after 492.708µs
+1767263163055	Sync.Engine.Tabs	DEBUG	Transaction commited after 487.584µs
+1767263163055	Sync.Engine.Tabs	DEBUG	Transaction commited after 388.125µs
+1767263163056	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.667µs
+1767263163058	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.042µs
+1767263163060	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.917µs
+1767263163061	Sync.Engine.Tabs	DEBUG	Transaction commited after 520.459µs
+1767263163063	Sync.Engine.Tabs	DEBUG	Transaction commited after 617.875µs
+1767263163064	Sync.Engine.Tabs	DEBUG	Transaction commited after 591.875µs
+1767263163066	Sync.Engine.Tabs	DEBUG	Transaction commited after 414.25µs
+1767263163067	Sync.Engine.Tabs	DEBUG	Transaction commited after 477.292µs
+1767263163068	Sync.Engine.Tabs	DEBUG	Transaction commited after 428.416µs
+1767263163069	Sync.Engine.Tabs	DEBUG	Transaction commited after 388µs
+1767263163070	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.875µs
+1767263163071	Sync.Engine.Tabs	DEBUG	Transaction commited after 374.083µs
+1767263163072	Sync.Engine.Tabs	DEBUG	Transaction commited after 494.791µs
+1767263163073	Sync.Engine.Tabs	DEBUG	Transaction commited after 439.167µs
+1767263163074	Sync.Engine.Tabs	DEBUG	Transaction commited after 408.416µs
+1767263163075	Sync.Engine.Tabs	DEBUG	Transaction commited after 478.083µs
+1767263163076	Sync.Engine.Tabs	DEBUG	Transaction commited after 474.959µs
+1767263163077	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.625µs
+1767263163078	Sync.Engine.Tabs	DEBUG	Transaction commited after 420.375µs
+1767263163079	Sync.Engine.Tabs	DEBUG	Transaction commited after 377.834µs
+1767263163080	Sync.Engine.Tabs	DEBUG	Transaction commited after 389.333µs
+1767263163081	Sync.Engine.Tabs	DEBUG	Transaction commited after 394.417µs
+1767263163082	Sync.Engine.Tabs	DEBUG	Transaction commited after 407.167µs
+1767263163084	Sync.Engine.Tabs	DEBUG	Transaction commited after 424.875µs
+1767263163085	Sync.Engine.Tabs	DEBUG	Transaction commited after 435.041µs
+1767263163086	Sync.Engine.Tabs	DEBUG	Transaction commited after 364.333µs
+1767263163087	Sync.Engine.Tabs	DEBUG	Transaction commited after 595.708µs
+1767263163092	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.242375ms
+1767263163094	Sync.Engine.Tabs	DEBUG	Transaction commited after 502.959µs
+1767263163095	Sync.Engine.Tabs	DEBUG	Transaction commited after 466.542µs
+1767263163100	Sync.Engine.Tabs	DEBUG	Transaction commited after 964.667µs
+1767263163101	Sync.Engine.Tabs	DEBUG	Transaction commited after 521.875µs
+1767263163103	Sync.Engine.Tabs	DEBUG	Transaction commited after 609.833µs
+1767263163104	Sync.Engine.Tabs	DEBUG	Transaction commited after 447.542µs
+1767263163105	Sync.Engine.Tabs	DEBUG	Transaction commited after 374.083µs
+1767263163106	Sync.Engine.Tabs	DEBUG	Transaction commited after 452.458µs
+1767263163107	Sync.Engine.Tabs	DEBUG	Transaction commited after 433.459µs
+1767263163109	Sync.Engine.Tabs	DEBUG	Transaction commited after 641.708µs
+1767263163110	Sync.Engine.Tabs	DEBUG	Transaction commited after 477.708µs
+1767263163111	Sync.Engine.Tabs	DEBUG	Transaction commited after 448.375µs
+1767263163112	Sync.Engine.Tabs	DEBUG	Transaction commited after 448.416µs
+1767263163113	Sync.Engine.Tabs	DEBUG	Transaction commited after 477.917µs
+1767263163114	Sync.Engine.Tabs	DEBUG	Transaction commited after 513.5µs
+1767263163116	Sync.Engine.Tabs	DEBUG	Transaction commited after 522.167µs
+1767263163117	Sync.Engine.Tabs	DEBUG	Transaction commited after 377.916µs
+1767263163118	Sync.Engine.Tabs	DEBUG	Transaction commited after 450.958µs
+1767263163119	Sync.Engine.Tabs	DEBUG	Transaction commited after 415.209µs
+1767263163120	Sync.Engine.Tabs	DEBUG	Transaction commited after 385.042µs
+1767263163121	Sync.Engine.Tabs	DEBUG	Transaction commited after 551.584µs
+1767263163122	Sync.Engine.Tabs	DEBUG	Transaction commited after 471.916µs
+1767263163123	Sync.Engine.Tabs	DEBUG	Transaction commited after 384.458µs
+1767263163126	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.001583ms
+1767263163127	Sync.Engine.Tabs	DEBUG	Transaction commited after 465.167µs
+1767263163128	Sync.Engine.Tabs	DEBUG	Transaction commited after 472.5µs
+1767263163129	Sync.Engine.Tabs	DEBUG	Transaction commited after 426.083µs
+1767263163132	Sync.Engine.Tabs	DEBUG	Transaction commited after 673.834µs
+1767263163134	Sync.Engine.Tabs	DEBUG	Transaction commited after 429.541µs
+1767263163135	Sync.Engine.Tabs	DEBUG	Transaction commited after 400.792µs
+1767263163138	Sync.Engine.Tabs	DEBUG	Transaction commited after 793.041µs
+1767263163139	Sync.Engine.Tabs	DEBUG	Transaction commited after 500.417µs
+1767263163140	Sync.Engine.Tabs	DEBUG	Transaction commited after 500.208µs
+1767263163142	Sync.Engine.Tabs	DEBUG	Transaction commited after 471.5µs
+1767263163143	Sync.Engine.Tabs	DEBUG	Transaction commited after 456.708µs
+1767263163144	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.708µs
+1767263163145	Sync.Engine.Tabs	DEBUG	Transaction commited after 397.417µs
+1767263163148	Sync.Engine.Tabs	DEBUG	Transaction commited after 819.75µs
+1767263163149	Sync.Engine.Tabs	DEBUG	Transaction commited after 447.125µs
+1767263163151	Sync.Engine.Tabs	DEBUG	Transaction commited after 480.916µs
+1767263163151	Sync.Engine.Tabs	DEBUG	Transaction commited after 428.375µs
+1767263163153	Sync.Engine.Tabs	DEBUG	Transaction commited after 574.209µs
+1767263163154	Sync.Engine.Tabs	DEBUG	Transaction commited after 429.042µs
+1767263163155	Sync.Engine.Tabs	DEBUG	Transaction commited after 389.5µs
+1767263163156	Sync.Engine.Tabs	DEBUG	Transaction commited after 359.417µs
+1767263163157	Sync.Engine.Tabs	DEBUG	Transaction commited after 645.833µs
+1767263163158	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.042µs
+1767263163159	Sync.Engine.Tabs	DEBUG	Transaction commited after 505.834µs
+1767263163160	Sync.Engine.Tabs	DEBUG	Transaction commited after 509.792µs
+1767263163161	Sync.Engine.Tabs	DEBUG	Transaction commited after 380.042µs
+1767263163166	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.78025ms
+1767263163168	Sync.Engine.Tabs	DEBUG	Transaction commited after 646.333µs
+1767263163170	Sync.Engine.Tabs	DEBUG	Transaction commited after 468.708µs
+1767263163171	Sync.Engine.Tabs	DEBUG	Transaction commited after 606.542µs
+1767263163173	Sync.Engine.Tabs	DEBUG	Transaction commited after 645.208µs
+1767263163174	Sync.Engine.Tabs	DEBUG	Transaction commited after 553.542µs
+1767263163176	Sync.Engine.Tabs	DEBUG	Transaction commited after 503.25µs
+1767263163177	Sync.Engine.Tabs	DEBUG	Transaction commited after 405.709µs
+1767263163179	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.053084ms
+1767263163180	Sync.Engine.Tabs	DEBUG	Transaction commited after 436.708µs
+1767263163182	Sync.Engine.Tabs	DEBUG	Transaction commited after 508.958µs
+1767263163183	Sync.Engine.Tabs	DEBUG	Transaction commited after 439.541µs
+1767263163184	Sync.Engine.Tabs	DEBUG	Transaction commited after 430.5µs
+1767263163185	Sync.Engine.Tabs	DEBUG	Transaction commited after 404.291µs
+1767263163186	Sync.Engine.Tabs	DEBUG	Transaction commited after 461.042µs
+1767263163187	Sync.Engine.Tabs	DEBUG	Transaction commited after 439.083µs
+1767263163188	Sync.Engine.Tabs	DEBUG	Transaction commited after 851.834µs
+1767263163190	Sync.Engine.Tabs	DEBUG	Transaction commited after 478.459µs
+1767263163191	Sync.Engine.Tabs	DEBUG	Transaction commited after 452.5µs
+1767263163192	Sync.Engine.Tabs	DEBUG	Transaction commited after 392.125µs
+1767263163193	Sync.Engine.Tabs	DEBUG	Transaction commited after 691.125µs
+1767263163195	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.209µs
+1767263163196	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.834µs
+1767263163200	Sync.Engine.Tabs	DEBUG	Transaction commited after 945.791µs
+1767263163201	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.625µs
+1767263163202	Sync.Engine.Tabs	DEBUG	Transaction commited after 405.375µs
+1767263163205	Sync.Engine.Tabs	DEBUG	Transaction commited after 654.292µs
+1767263163207	Sync.Engine.Tabs	DEBUG	Transaction commited after 567.292µs
+1767263163208	Sync.Engine.Tabs	DEBUG	Transaction commited after 637.708µs
+1767263163210	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.458µs
+1767263163211	Sync.Engine.Tabs	DEBUG	Transaction commited after 492.167µs
+1767263163212	Sync.Engine.Tabs	DEBUG	Transaction commited after 497.833µs
+1767263163221	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.629542ms
+1767263163222	Sync.Engine.Tabs	DEBUG	Transaction commited after 420.25µs
+1767263163224	Sync.Engine.Tabs	DEBUG	Transaction commited after 493.25µs
+1767263163225	Sync.Engine.Tabs	DEBUG	Transaction commited after 492.5µs
+1767263163226	Sync.Engine.Tabs	DEBUG	Transaction commited after 483.458µs
+1767263163228	Sync.Engine.Tabs	DEBUG	Transaction commited after 395.5µs
+1767263163230	Sync.Engine.Tabs	DEBUG	Transaction commited after 633.958µs
+1767263163231	Sync.Engine.Tabs	DEBUG	Transaction commited after 480.042µs
+1767263163232	Sync.Engine.Tabs	DEBUG	Transaction commited after 383.917µs
+1767263163233	Sync.Engine.Tabs	DEBUG	Transaction commited after 459.792µs
+1767263163234	Sync.Engine.Tabs	DEBUG	Transaction commited after 459.125µs
+1767263163237	Sync.Engine.Tabs	DEBUG	Transaction commited after 797.667µs
+1767263163237	Sync.Engine.Tabs	DEBUG	Transaction commited after 445.75µs
+1767263163238	Sync.Engine.Tabs	DEBUG	Transaction commited after 362.333µs
+1767263163240	Sync.Engine.Tabs	DEBUG	Transaction commited after 635.958µs
+1767263163241	Sync.Engine.Tabs	DEBUG	Transaction commited after 428.834µs
+1767263163244	Sync.Engine.Tabs	DEBUG	Transaction commited after 709.917µs
+1767263163246	Sync.Engine.Tabs	DEBUG	Transaction commited after 714.583µs
+1767263163247	Sync.Engine.Tabs	DEBUG	Transaction commited after 497.417µs
+1767263163249	Sync.Engine.Tabs	DEBUG	Transaction commited after 564.292µs
+1767263163250	Sync.Engine.Tabs	DEBUG	Transaction commited after 534.417µs
+1767263163251	Sync.Engine.Tabs	DEBUG	Transaction commited after 459.583µs
+1767263163252	Sync.Engine.Tabs	DEBUG	Transaction commited after 481.042µs
+1767263163253	Sync.Engine.Tabs	DEBUG	Transaction commited after 568.375µs
+1767263163254	Sync.Engine.Tabs	DEBUG	Transaction commited after 517.5µs
+1767263163256	Sync.Engine.Tabs	DEBUG	Transaction commited after 618.417µs
+1767263163258	Sync.Engine.Tabs	DEBUG	Transaction commited after 613.625µs
+1767263163259	Sync.Engine.Tabs	DEBUG	Transaction commited after 574.333µs
+1767263163260	Sync.Engine.Tabs	DEBUG	Transaction commited after 479.708µs
+1767263163262	Sync.Engine.Tabs	DEBUG	Transaction commited after 483.042µs
+1767263163264	Sync.Engine.Tabs	DEBUG	Transaction commited after 657.792µs
+1767263163266	Sync.Engine.Tabs	DEBUG	Transaction commited after 690.25µs
+1767263163277	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.397458ms
+1767263163279	Sync.Engine.Tabs	DEBUG	Transaction commited after 743.208µs
+1767263163281	Sync.Engine.Tabs	DEBUG	Transaction commited after 691.834µs
+1767263163284	Sync.Engine.Tabs	DEBUG	Transaction commited after 806.542µs
+1767263163285	Sync.Engine.Tabs	DEBUG	Transaction commited after 685.25µs
+1767263163287	Sync.Engine.Tabs	DEBUG	Transaction commited after 472.875µs
+1767263163294	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.781584ms
+1767263163296	Sync.Engine.Tabs	DEBUG	Transaction commited after 636µs
+1767263163297	Sync.Engine.Tabs	DEBUG	Transaction commited after 582.292µs
+1767263163299	Sync.Engine.Tabs	DEBUG	Transaction commited after 594.083µs
+1767263163302	Sync.Engine.Tabs	DEBUG	Transaction commited after 847.167µs
+1767263163304	Sync.Engine.Tabs	DEBUG	Transaction commited after 617.25µs
+1767263163305	Sync.Engine.Tabs	DEBUG	Transaction commited after 461.875µs
+1767263163306	Sync.Engine.Tabs	DEBUG	Transaction commited after 394.583µs
+1767263163308	Sync.Engine.Tabs	DEBUG	Transaction commited after 841.042µs
+1767263163311	Sync.Engine.Tabs	DEBUG	Transaction commited after 976.25µs
+1767263163328	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.097292ms
+1767263163331	Sync.Engine.Tabs	DEBUG	Transaction commited after 801.333µs
+1767263163332	Sync.Engine.Tabs	DEBUG	Transaction commited after 421.583µs
+1767263163333	Sync.Engine.Tabs	DEBUG	Transaction commited after 547.833µs
+1767263163336	Sync.Engine.Tabs	DEBUG	Transaction commited after 902.75µs
+1767263163337	Sync.Engine.Tabs	DEBUG	Transaction commited after 633.125µs
+1767263163340	Sync.Engine.Tabs	DEBUG	Transaction commited after 935.542µs
+1767263163343	Sync.Engine.Tabs	DEBUG	Transaction commited after 796.584µs
+1767263163363	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.479125ms
+1767263163365	Sync.Engine.Tabs	DEBUG	Transaction commited after 759.667µs
+1767263163367	Sync.Engine.Tabs	DEBUG	Transaction commited after 778.583µs
+1767263163370	Sync.Engine.Tabs	DEBUG	Transaction commited after 870.458µs
+1767263163372	Sync.Engine.Tabs	DEBUG	Transaction commited after 798.333µs
+1767263163377	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.533084ms
+1767263163378	Sync.Engine.Tabs	DEBUG	Transaction commited after 460.375µs
+1767263163380	Sync.Engine.Tabs	DEBUG	Transaction commited after 476.417µs
+1767263163382	Sync.Engine.Tabs	DEBUG	Transaction commited after 904.042µs
+1767263163385	Sync.Engine.Tabs	DEBUG	Transaction commited after 701.541µs
+1767263163387	Sync.Engine.Tabs	DEBUG	Transaction commited after 586.083µs
+1767263163390	Sync.Engine.Tabs	DEBUG	Transaction commited after 893.625µs
+1767263163392	Sync.Engine.Tabs	DEBUG	Transaction commited after 827.916µs
+1767263163395	Sync.Engine.Tabs	DEBUG	Transaction commited after 769.125µs
+1767263163398	Sync.Engine.Tabs	DEBUG	Transaction commited after 821µs
+1767263163408	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.290584ms
+1767263163411	Sync.Engine.Tabs	DEBUG	Transaction commited after 812.167µs
+1767263163413	Sync.Engine.Tabs	DEBUG	Transaction commited after 752.292µs
+1767263163416	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.046541ms
+1767263163420	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.184875ms
+1767263163423	Sync.Engine.Tabs	DEBUG	Transaction commited after 777µs
+1767263163425	Sync.Engine.Tabs	DEBUG	Transaction commited after 713.5µs
+1767263163428	Sync.Engine.Tabs	DEBUG	Transaction commited after 849.542µs
+1767263163430	Sync.Engine.Tabs	DEBUG	Transaction commited after 753.709µs
+1767263163432	Sync.Engine.Tabs	DEBUG	Transaction commited after 718µs
+1767263163435	Sync.Engine.Tabs	DEBUG	Transaction commited after 785.709µs
+1767263163437	Sync.Engine.Tabs	DEBUG	Transaction commited after 799.083µs
+1767263163439	Sync.Engine.Tabs	DEBUG	Transaction commited after 820.542µs
+1767263163442	Sync.Engine.Tabs	DEBUG	Transaction commited after 901.458µs
+1767263163444	Sync.Engine.Tabs	DEBUG	Transaction commited after 693.959µs
+1767263163446	Sync.Engine.Tabs	DEBUG	Transaction commited after 769.667µs
+1767263163448	Sync.Engine.Tabs	DEBUG	Transaction commited after 699.584µs
+1767263163452	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.223ms
+1767263163458	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.490667ms
+1767263163461	Sync.Engine.Tabs	DEBUG	Transaction commited after 797.042µs
+1767263163463	Sync.Engine.Tabs	DEBUG	Transaction commited after 691.791µs
+1767263163464	Sync.Engine.Tabs	DEBUG	Transaction commited after 461.291µs
+1767263163467	Sync.Engine.Tabs	DEBUG	Transaction commited after 824.167µs
+1767263163470	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.431625ms
+1767263163473	Sync.Engine.Tabs	DEBUG	Transaction commited after 999.541µs
+1767263163476	Sync.Engine.Tabs	DEBUG	Transaction commited after 798.417µs
+1767263163482	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.82975ms
+1767263163484	Sync.Engine.Tabs	DEBUG	Transaction commited after 822.167µs
+1767263163506	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.324459ms
+1767263163509	Sync.Engine.Tabs	DEBUG	Transaction commited after 924.708µs
+1767263163511	Sync.Engine.Tabs	DEBUG	Transaction commited after 834.417µs
+1767263163514	Sync.Engine.Tabs	DEBUG	Transaction commited after 947.166µs
+1767263163517	Sync.Engine.Tabs	DEBUG	Transaction commited after 823.167µs
+1767263163521	Sync.Engine.Tabs	DEBUG	Transaction commited after 942.75µs
+1767263163523	Sync.Engine.Tabs	DEBUG	Transaction commited after 823.375µs
+1767263163526	Sync.Engine.Tabs	DEBUG	Transaction commited after 848.709µs
+1767263163529	Sync.Engine.Tabs	DEBUG	Transaction commited after 883.417µs
+1767263163546	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.352375ms
+1767263163549	Sync.Engine.Tabs	DEBUG	Transaction commited after 834.833µs
+1767263163552	Sync.Engine.Tabs	DEBUG	Transaction commited after 871.583µs
+1767263163555	Sync.Engine.Tabs	DEBUG	Transaction commited after 743.208µs
+1767263163557	Sync.Engine.Tabs	DEBUG	Transaction commited after 821.084µs
+1767263163559	Sync.Engine.Tabs	DEBUG	Transaction commited after 753.875µs
+1767263163563	Sync.Engine.Tabs	DEBUG	Transaction commited after 935.833µs
+1767263163572	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.156083ms
+1767263163574	Sync.Engine.Tabs	DEBUG	Transaction commited after 749.584µs
+1767263163578	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.049625ms
+1767263163580	Sync.Engine.Tabs	DEBUG	Transaction commited after 810.125µs
+1767263163583	Sync.Engine.Tabs	DEBUG	Transaction commited after 779.5µs
+1767263163585	Sync.Engine.Tabs	DEBUG	Transaction commited after 713.541µs
+1767263163587	Sync.Engine.Tabs	DEBUG	Transaction commited after 783.458µs
+1767263163598	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.379833ms
+1767263163601	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.038708ms
+1767263163603	Sync.Engine.Tabs	DEBUG	Transaction commited after 600.333µs
+1767263163605	Sync.Engine.Tabs	DEBUG	Transaction commited after 625.041µs
+1767263163608	Sync.Engine.Tabs	DEBUG	Transaction commited after 771.458µs
+1767263163611	Sync.Engine.Tabs	DEBUG	Transaction commited after 754.75µs
+1767263163614	Sync.Engine.Tabs	DEBUG	Transaction commited after 598.875µs
+1767263163624	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.418333ms
+1767263163627	Sync.Engine.Tabs	DEBUG	Transaction commited after 888.833µs
+1767263163628	Sync.Engine.Tabs	DEBUG	Transaction commited after 391.833µs
+1767263163630	Sync.Engine.Tabs	DEBUG	Transaction commited after 406.083µs
+1767263163631	Sync.Engine.Tabs	DEBUG	Transaction commited after 508.125µs
+1767263163632	Sync.Engine.Tabs	DEBUG	Transaction commited after 470.958µs
+1767263163634	Sync.Engine.Tabs	DEBUG	Transaction commited after 723.208µs
+1767263163635	Sync.Engine.Tabs	DEBUG	Transaction commited after 414.333µs
+1767263163636	Sync.Engine.Tabs	DEBUG	Transaction commited after 542.916µs
+1767263163640	Sync.Engine.Tabs	DEBUG	Transaction commited after 898.583µs
+1767263163641	Sync.Engine.Tabs	DEBUG	Transaction commited after 426.75µs
+1767263163642	Sync.Engine.Tabs	DEBUG	Transaction commited after 391µs
+1767263163643	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.916µs
+1767263163644	Sync.Engine.Tabs	DEBUG	Transaction commited after 418.291µs
+1767263163645	Sync.Engine.Tabs	DEBUG	Transaction commited after 449.667µs
+1767263163646	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.667µs
+1767263163647	Sync.Engine.Tabs	DEBUG	Transaction commited after 431µs
+1767263163649	Sync.Engine.Tabs	DEBUG	Transaction commited after 510.209µs
+1767263163650	Sync.Engine.Tabs	DEBUG	Transaction commited after 494.083µs
+1767263163651	Sync.Engine.Tabs	DEBUG	Transaction commited after 412.208µs
+1767263163652	Sync.Engine.Tabs	DEBUG	Transaction commited after 465.25µs
+1767263163654	Sync.Engine.Tabs	DEBUG	Transaction commited after 574.709µs
+1767263163655	Sync.Engine.Tabs	DEBUG	Transaction commited after 464.625µs
+1767263163657	Sync.Engine.Tabs	DEBUG	Transaction commited after 483.292µs
+1767263163658	Sync.Engine.Tabs	DEBUG	Transaction commited after 482.25µs
+1767263163659	Sync.Engine.Tabs	DEBUG	Transaction commited after 412.958µs
+1767263163660	Sync.Engine.Tabs	DEBUG	Transaction commited after 424.083µs
+1767263163662	Sync.Engine.Tabs	DEBUG	Transaction commited after 456.833µs
+1767263163663	Sync.Engine.Tabs	DEBUG	Transaction commited after 774.375µs
+1767263163665	Sync.Engine.Tabs	DEBUG	Transaction commited after 510.75µs
+1767263163666	Sync.Engine.Tabs	DEBUG	Transaction commited after 504.416µs
+1767263163668	Sync.Engine.Tabs	DEBUG	Transaction commited after 524.625µs
+1767263163669	Sync.Engine.Tabs	DEBUG	Transaction commited after 512.375µs
+1767263163670	Sync.Engine.Tabs	DEBUG	Transaction commited after 426.208µs
+1767263163671	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.75µs
+1767263163672	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.25µs
+1767263163673	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.125µs
+1767263163675	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.792µs
+1767263163677	Sync.Engine.Tabs	DEBUG	Transaction commited after 462.25µs
+1767263163678	Sync.Engine.Tabs	DEBUG	Transaction commited after 451.875µs
+1767263163679	Sync.Engine.Tabs	DEBUG	Transaction commited after 427.167µs
+1767263163680	Sync.Engine.Tabs	DEBUG	Transaction commited after 373.583µs
+1767263163681	Sync.Engine.Tabs	DEBUG	Transaction commited after 367.875µs
+1767263163682	Sync.Engine.Tabs	DEBUG	Transaction commited after 498.5µs
+1767263163690	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.058417ms
+1767263163691	Sync.Engine.Tabs	DEBUG	Transaction commited after 447.167µs
+1767263163692	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.5µs
+1767263163693	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.917µs
+1767263163694	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.333µs
+1767263163695	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.959µs
+1767263163696	Sync.Engine.Tabs	DEBUG	Transaction commited after 430.583µs
+1767263163698	Sync.Engine.Tabs	DEBUG	Transaction commited after 522.5µs
+1767263163699	Sync.Engine.Tabs	DEBUG	Transaction commited after 400.167µs
+1767263163701	Sync.Engine.Tabs	DEBUG	Transaction commited after 629.75µs
+1767263163705	Sync.Engine.Tabs	DEBUG	Transaction commited after 973.042µs
+1767263163707	Sync.Engine.Tabs	DEBUG	Transaction commited after 463.208µs
+1767263163708	Sync.Engine.Tabs	DEBUG	Transaction commited after 389.041µs
+1767263163714	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.44475ms
+1767263163716	Sync.Engine.Tabs	DEBUG	Transaction commited after 414.041µs
+1767263163723	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.564084ms
+1767263163724	Sync.Engine.Tabs	DEBUG	Transaction commited after 402.417µs
+1767263163725	Sync.Engine.Tabs	DEBUG	Transaction commited after 470.917µs
+1767263163726	Sync.Engine.Tabs	DEBUG	Transaction commited after 452.25µs
+1767263163727	Sync.Engine.Tabs	DEBUG	Transaction commited after 418.875µs
+1767263163728	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.958µs
+1767263163729	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.209µs
+1767263163731	Sync.Engine.Tabs	DEBUG	Transaction commited after 539µs
+1767263163733	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.666µs
+1767263163734	Sync.Engine.Tabs	DEBUG	Transaction commited after 420.25µs
+1767263163735	Sync.Engine.Tabs	DEBUG	Transaction commited after 504.167µs
+1767263163737	Sync.Engine.Tabs	DEBUG	Transaction commited after 516.167µs
+1767263163739	Sync.Engine.Tabs	DEBUG	Transaction commited after 960.958µs
+1767263163740	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.959µs
+1767263163742	Sync.Engine.Tabs	DEBUG	Transaction commited after 666.083µs
+1767263163748	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.47625ms
+1767263163752	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.091625ms
+1767263163754	Sync.Engine.Tabs	DEBUG	Transaction commited after 690.5µs
+1767263163755	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.083µs
+1767263163757	Sync.Engine.Tabs	DEBUG	Transaction commited after 462.208µs
+1767263163758	Sync.Engine.Tabs	DEBUG	Transaction commited after 486.833µs
+1767263163759	Sync.Engine.Tabs	DEBUG	Transaction commited after 460.375µs
+1767263163760	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.416µs
+1767263163761	Sync.Engine.Tabs	DEBUG	Transaction commited after 450.875µs
+1767263163765	Sync.Engine.Tabs	DEBUG	Transaction commited after 967.916µs
+1767263163766	Sync.Engine.Tabs	DEBUG	Transaction commited after 485µs
+1767263163767	Sync.Engine.Tabs	DEBUG	Transaction commited after 588.542µs
+1767263163769	Sync.Engine.Tabs	DEBUG	Transaction commited after 534.167µs
+1767263163770	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.459µs
+1767263163774	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.061125ms
+1767263163778	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.344416ms
+1767263163780	Sync.Engine.Tabs	DEBUG	Transaction commited after 603.75µs
+1767263163781	Sync.Engine.Tabs	DEBUG	Transaction commited after 464µs
+1767263163782	Sync.Engine.Tabs	DEBUG	Transaction commited after 433.333µs
+1767263163783	Sync.Engine.Tabs	DEBUG	Transaction commited after 389.75µs
+1767263163785	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.24425ms
+1767263163787	Sync.Engine.Tabs	DEBUG	Transaction commited after 485.75µs
+1767263163788	Sync.Engine.Tabs	DEBUG	Transaction commited after 478.667µs
+1767263163789	Sync.Engine.Tabs	DEBUG	Transaction commited after 426.417µs
+1767263163790	Sync.Engine.Tabs	DEBUG	Transaction commited after 390.583µs
+1767263163791	Sync.Engine.Tabs	DEBUG	Transaction commited after 525.583µs
+1767263163792	Sync.Engine.Tabs	DEBUG	Transaction commited after 353.917µs
+1767263163793	Sync.Engine.Tabs	DEBUG	Transaction commited after 382.542µs
+1767263163794	Sync.Engine.Tabs	DEBUG	Transaction commited after 361.416µs
+1767263163800	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.7645ms
+1767263163801	Sync.Engine.Tabs	DEBUG	Transaction commited after 578.458µs
+1767263163803	Sync.Engine.Tabs	DEBUG	Transaction commited after 543.125µs
+1767263163815	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.606166ms
+1767263163816	Sync.Engine.Tabs	DEBUG	Transaction commited after 415.708µs
+1767263163820	Sync.Engine.Tabs	DEBUG	Transaction commited after 924.458µs
+1767263163821	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.542µs
+1767263163822	Sync.Engine.Tabs	DEBUG	Transaction commited after 406.042µs
+1767263163823	Sync.Engine.Tabs	DEBUG	Transaction commited after 458µs
+1767263163824	Sync.Engine.Tabs	DEBUG	Transaction commited after 459.875µs
+1767263163825	Sync.Engine.Tabs	DEBUG	Transaction commited after 419.417µs
+1767263163827	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.037334ms
+1767263163828	Sync.Engine.Tabs	DEBUG	Transaction commited after 441.166µs
+1767263163829	Sync.Engine.Tabs	DEBUG	Transaction commited after 460.958µs
+1767263163830	Sync.Engine.Tabs	DEBUG	Transaction commited after 426.667µs
+1767263163831	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.583µs
+1767263163833	Sync.Engine.Tabs	DEBUG	Transaction commited after 473.625µs
+1767263163834	Sync.Engine.Tabs	DEBUG	Transaction commited after 377.75µs
+1767263163835	Sync.Engine.Tabs	DEBUG	Transaction commited after 399.875µs
+1767263163836	Sync.Engine.Tabs	DEBUG	Transaction commited after 437.292µs
+1767263163837	Sync.Engine.Tabs	DEBUG	Transaction commited after 477.584µs
+1767263163839	Sync.Engine.Tabs	DEBUG	Transaction commited after 441.5µs
+1767263163840	Sync.Engine.Tabs	DEBUG	Transaction commited after 420.916µs
+1767263163842	Sync.Engine.Tabs	DEBUG	Transaction commited after 637.375µs
+1767263163845	Sync.Engine.Tabs	DEBUG	Transaction commited after 739.625µs
+1767263163846	Sync.Engine.Tabs	DEBUG	Transaction commited after 516.583µs
+1767263163848	Sync.Engine.Tabs	DEBUG	Transaction commited after 437.666µs
+1767263163850	Sync.Engine.Tabs	DEBUG	Transaction commited after 642.583µs
+1767263163858	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.691ms
+1767263163859	Sync.Engine.Tabs	DEBUG	Transaction commited after 468.583µs
+1767263163860	Sync.Engine.Tabs	DEBUG	Transaction commited after 436.458µs
+1767263163862	Sync.Engine.Tabs	DEBUG	Transaction commited after 550.417µs
+1767263163864	Sync.Engine.Tabs	DEBUG	Transaction commited after 796.625µs
+1767263163865	Sync.Engine.Tabs	DEBUG	Transaction commited after 414.75µs
+1767263163866	Sync.Engine.Tabs	DEBUG	Transaction commited after 587.041µs
+1767263163867	Sync.Engine.Tabs	DEBUG	Transaction commited after 478.791µs
+1767263163869	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.958µs
+1767263163870	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.917µs
+1767263163871	Sync.Engine.Tabs	DEBUG	Transaction commited after 449.792µs
+1767263163872	Sync.Engine.Tabs	DEBUG	Transaction commited after 381.292µs
+1767263163874	Sync.Engine.Tabs	DEBUG	Transaction commited after 472.375µs
+1767263163875	Sync.Engine.Tabs	DEBUG	Transaction commited after 420.875µs
+1767263163883	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.839833ms
+1767263163885	Sync.Engine.Tabs	DEBUG	Transaction commited after 411.958µs
+1767263163887	Sync.Engine.Tabs	DEBUG	Transaction commited after 650.833µs
+1767263163899	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.832541ms
+1767263163900	Sync.Engine.Tabs	DEBUG	Transaction commited after 459µs
+1767263163902	Sync.Engine.Tabs	DEBUG	Transaction commited after 677.458µs
+1767263163904	Sync.Engine.Tabs	DEBUG	Transaction commited after 714.292µs
+1767263163906	Sync.Engine.Tabs	DEBUG	Transaction commited after 574.417µs
+1767263163914	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.479333ms
+1767263163916	Sync.Engine.Tabs	DEBUG	Transaction commited after 487.292µs
+1767263163917	Sync.Engine.Tabs	DEBUG	Transaction commited after 476.417µs
+1767263163918	Sync.Engine.Tabs	DEBUG	Transaction commited after 599.916µs
+1767263163919	Sync.Engine.Tabs	DEBUG	Transaction commited after 411.292µs
+1767263163922	Sync.Engine.Tabs	DEBUG	Transaction commited after 736.708µs
+1767263163923	Sync.Engine.Tabs	DEBUG	Transaction commited after 409.459µs
+1767263163925	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.375µs
+1767263163926	Sync.Engine.Tabs	DEBUG	Transaction commited after 429.084µs
+1767263163928	Sync.Engine.Tabs	DEBUG	Transaction commited after 444.75µs
+1767263163929	Sync.Engine.Tabs	DEBUG	Transaction commited after 379.542µs
+1767263163930	Sync.Engine.Tabs	DEBUG	Transaction commited after 376.042µs
+1767263163931	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.875µs
+1767263163933	Sync.Engine.Tabs	DEBUG	Transaction commited after 815.5µs
+1767263163934	Sync.Engine.Tabs	DEBUG	Transaction commited after 508.584µs
+1767263163935	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.166µs
+1767263163936	Sync.Engine.Tabs	DEBUG	Transaction commited after 430.584µs
+1767263163938	Sync.Engine.Tabs	DEBUG	Transaction commited after 442.208µs
+1767263163939	Sync.Engine.Tabs	DEBUG	Transaction commited after 477.75µs
+1767263163940	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.75µs
+1767263163941	Sync.Engine.Tabs	DEBUG	Transaction commited after 416.875µs
+1767263163942	Sync.Engine.Tabs	DEBUG	Transaction commited after 435.875µs
+1767263163943	Sync.Engine.Tabs	DEBUG	Transaction commited after 487.667µs
+1767263163945	Sync.Engine.Tabs	DEBUG	Transaction commited after 540.667µs
+1767263163946	Sync.Engine.Tabs	DEBUG	Transaction commited after 401.208µs
+1767263163947	Sync.Engine.Tabs	DEBUG	Transaction commited after 500.541µs
+1767263163948	Sync.Engine.Tabs	DEBUG	Transaction commited after 399.416µs
+1767263163950	Sync.Engine.Tabs	DEBUG	Transaction commited after 512.417µs
+1767263163952	Sync.Engine.Tabs	DEBUG	Transaction commited after 589.917µs
+1767263163953	Sync.Engine.Tabs	DEBUG	Transaction commited after 476.333µs
+1767263163954	Sync.Engine.Tabs	DEBUG	Transaction commited after 503.667µs
+1767263163955	Sync.Engine.Tabs	DEBUG	Transaction commited after 355.167µs
+1767263163956	Sync.Engine.Tabs	DEBUG	Transaction commited after 364.708µs
+1767263163957	Sync.Engine.Tabs	DEBUG	Transaction commited after 441.958µs
+1767263163958	Sync.Engine.Tabs	DEBUG	Transaction commited after 350.333µs
+1767263163960	Sync.Engine.Tabs	DEBUG	Transaction commited after 419.667µs
+1767263163961	Sync.Engine.Tabs	DEBUG	Transaction commited after 430.916µs
+1767263163962	Sync.Engine.Tabs	DEBUG	Transaction commited after 390.917µs
+1767263163970	Sync.Engine.Tabs	DEBUG	Transaction commited after 557.709µs
+1767263163970	Sync.Engine.Tabs	DEBUG	Transaction commited after 374.708µs
+1767263163972	Sync.Engine.Tabs	DEBUG	Transaction commited after 355.042µs
+1767263163973	Sync.Engine.Tabs	DEBUG	Transaction commited after 361.375µs
+1767263163981	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.794834ms
+1767263163983	Sync.Engine.Tabs	DEBUG	Transaction commited after 433.334µs
+1767263163984	Sync.Engine.Tabs	DEBUG	Transaction commited after 454.292µs
+1767263163985	Sync.Engine.Tabs	DEBUG	Transaction commited after 409.542µs
+1767263163987	Sync.Engine.Tabs	DEBUG	Transaction commited after 946.708µs
+1767263163988	Sync.Engine.Tabs	DEBUG	Transaction commited after 383.5µs
+1767263163990	Sync.Engine.Tabs	DEBUG	Transaction commited after 582.042µs
+1767263163992	Sync.Engine.Tabs	DEBUG	Transaction commited after 619µs
+1767263163993	Sync.Engine.Tabs	DEBUG	Transaction commited after 424.042µs
+1767263163994	Sync.Engine.Tabs	DEBUG	Transaction commited after 476.458µs
+1767263163995	Sync.Engine.Tabs	DEBUG	Transaction commited after 394.416µs
+1767263163996	Sync.Engine.Tabs	DEBUG	Transaction commited after 397.166µs
+1767263164006	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.300708ms
+1767263164008	Sync.Engine.Tabs	DEBUG	Transaction commited after 721.417µs
+1767263164009	Sync.Engine.Tabs	DEBUG	Transaction commited after 400.042µs
+1767263164011	Sync.Engine.Tabs	DEBUG	Transaction commited after 617µs
+1767263164013	Sync.Engine.Tabs	DEBUG	Transaction commited after 676.083µs
+1767263164014	Sync.Engine.Tabs	DEBUG	Transaction commited after 381.5µs
+1767263164015	Sync.Engine.Tabs	DEBUG	Transaction commited after 382.25µs
+1767263164017	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.417µs
+1767263164018	Sync.Engine.Tabs	DEBUG	Transaction commited after 377.125µs
+1767263164032	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.333166ms
+1767263164033	Sync.Engine.Tabs	DEBUG	Transaction commited after 498.875µs
+1767263164034	Sync.Engine.Tabs	DEBUG	Transaction commited after 374.583µs
+1767263164036	Sync.Engine.Tabs	DEBUG	Transaction commited after 805.417µs
+1767263164038	Sync.Engine.Tabs	DEBUG	Transaction commited after 499.5µs
+1767263164040	Sync.Engine.Tabs	DEBUG	Transaction commited after 760.291µs
+1767263164043	Sync.Engine.Tabs	DEBUG	Transaction commited after 933.25µs
+1767263164057	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.096417ms
+1767263164058	Sync.Engine.Tabs	DEBUG	Transaction commited after 453.875µs
+1767263164059	Sync.Engine.Tabs	DEBUG	Transaction commited after 404.75µs
+1767263164061	Sync.Engine.Tabs	DEBUG	Transaction commited after 363.875µs
+1767263164062	Sync.Engine.Tabs	DEBUG	Transaction commited after 367.75µs
+1767263164063	Sync.Engine.Tabs	DEBUG	Transaction commited after 386.333µs
+1767263164064	Sync.Engine.Tabs	DEBUG	Transaction commited after 588.5µs
+1767263164066	Sync.Engine.Tabs	DEBUG	Transaction commited after 698.791µs
+1767263164067	Sync.Engine.Tabs	DEBUG	Transaction commited after 352.625µs
+1767263164071	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.182625ms
+1767263164072	Sync.Engine.Tabs	DEBUG	Transaction commited after 507.25µs
+1767263164074	Sync.Engine.Tabs	DEBUG	Transaction commited after 479.875µs
+1767263164075	Sync.Engine.Tabs	DEBUG	Transaction commited after 444.584µs
+1767263164076	Sync.Engine.Tabs	DEBUG	Transaction commited after 505.875µs
+1767263164077	Sync.Engine.Tabs	DEBUG	Transaction commited after 575.333µs
+1767263164079	Sync.Engine.Tabs	DEBUG	Transaction commited after 538.542µs
+1767263164080	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.958µs
+1767263164082	Sync.Engine.Tabs	DEBUG	Transaction commited after 457.584µs
+1767263164083	Sync.Engine.Tabs	DEBUG	Transaction commited after 748.958µs
+1767263164084	Sync.Engine.Tabs	DEBUG	Transaction commited after 498.917µs
+1767263164086	Sync.Engine.Tabs	DEBUG	Transaction commited after 500.625µs
+1767263164087	Sync.Engine.Tabs	DEBUG	Transaction commited after 535.834µs
+1767263164089	Sync.Engine.Tabs	DEBUG	Transaction commited after 383µs
+1767263164090	Sync.Engine.Tabs	DEBUG	Transaction commited after 376.25µs
+1767263164091	Sync.Engine.Tabs	DEBUG	Transaction commited after 456.792µs
+1767263164092	Sync.Engine.Tabs	DEBUG	Transaction commited after 451.333µs
+1767263164093	Sync.Engine.Tabs	DEBUG	Transaction commited after 454.25µs
+1767263164094	Sync.Engine.Tabs	DEBUG	Transaction commited after 450.208µs
+1767263164095	Sync.Engine.Tabs	DEBUG	Transaction commited after 444.167µs
+1767263164097	Sync.Engine.Tabs	DEBUG	Transaction commited after 413µs
+1767263164097	Sync.Engine.Tabs	DEBUG	Transaction commited after 361.708µs
+1767263164099	Sync.Engine.Tabs	DEBUG	Transaction commited after 445.959µs
+1767263164100	Sync.Engine.Tabs	DEBUG	Transaction commited after 388.084µs
+1767263164110	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.373875ms
+1767263164111	Sync.Engine.Tabs	DEBUG	Transaction commited after 387.084µs
+1767263164112	Sync.Engine.Tabs	DEBUG	Transaction commited after 516.791µs
+1767263164113	Sync.Engine.Tabs	DEBUG	Transaction commited after 371.583µs
+1767263164115	Sync.Engine.Tabs	DEBUG	Transaction commited after 504.667µs
+1767263164116	Sync.Engine.Tabs	DEBUG	Transaction commited after 436.542µs
+1767263164117	Sync.Engine.Tabs	DEBUG	Transaction commited after 460.167µs
+1767263164118	Sync.Engine.Tabs	DEBUG	Transaction commited after 432.042µs
+1767263164119	Sync.Engine.Tabs	DEBUG	Transaction commited after 389.792µs
+1767263164123	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.787666ms
+1767263164124	Sync.Engine.Tabs	DEBUG	Transaction commited after 381.875µs
+1767263164125	Sync.Engine.Tabs	DEBUG	Transaction commited after 503.625µs
+1767263164126	Sync.Engine.Tabs	DEBUG	Transaction commited after 428.917µs
+1767263164127	Sync.Engine.Tabs	DEBUG	Transaction commited after 449µs
+1767263164128	Sync.Engine.Tabs	DEBUG	Transaction commited after 407.25µs
+1767263164130	Sync.Engine.Tabs	DEBUG	Transaction commited after 499.25µs
+1767263164131	Sync.Engine.Tabs	DEBUG	Transaction commited after 488µs
+1767263164132	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.459µs
+1767263164133	Sync.Engine.Tabs	DEBUG	Transaction commited after 419.792µs
+1767263164135	Sync.Engine.Tabs	DEBUG	Transaction commited after 415.209µs
+1767263164136	Sync.Engine.Tabs	DEBUG	Transaction commited after 369.334µs
+1767263164137	Sync.Engine.Tabs	DEBUG	Transaction commited after 429.667µs
+1767263164138	Sync.Engine.Tabs	DEBUG	Transaction commited after 387.875µs
+1767263164140	Sync.Engine.Tabs	DEBUG	Transaction commited after 502.041µs
+1767263164141	Sync.Engine.Tabs	DEBUG	Transaction commited after 470.541µs
+1767263164142	Sync.Engine.Tabs	DEBUG	Transaction commited after 512.875µs
+1767263164143	Sync.Engine.Tabs	DEBUG	Transaction commited after 489.083µs
+1767263164144	Sync.Engine.Tabs	DEBUG	Transaction commited after 483.416µs
+1767263164146	Sync.Engine.Tabs	DEBUG	Transaction commited after 710.042µs
+1767263164147	Sync.Engine.Tabs	DEBUG	Transaction commited after 472.167µs
+1767263164149	Sync.Engine.Tabs	DEBUG	Transaction commited after 520.667µs
+1767263164150	Sync.Engine.Tabs	DEBUG	Transaction commited after 407.667µs
+1767263164151	Sync.Engine.Tabs	DEBUG	Transaction commited after 507.667µs
+1767263164153	Sync.Engine.Tabs	DEBUG	Transaction commited after 526.084µs
+1767263164154	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.625µs
+1767263164155	Sync.Engine.Tabs	DEBUG	Transaction commited after 465.709µs
+1767263164156	Sync.Engine.Tabs	DEBUG	Transaction commited after 518.959µs
+1767263164157	Sync.Engine.Tabs	DEBUG	Transaction commited after 473.5µs
+1767263164159	Sync.Engine.Tabs	DEBUG	Transaction commited after 403.875µs
+1767263164164	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.083µs
+1767263164165	Sync.Engine.Tabs	DEBUG	Transaction commited after 574.542µs
+1767263164168	Sync.Engine.Tabs	DEBUG	Transaction commited after 651.833µs
+1767263164169	Sync.Engine.Tabs	DEBUG	Transaction commited after 461.375µs
+1767263164170	Sync.Engine.Tabs	DEBUG	Transaction commited after 414.209µs
+1767263164171	Sync.Engine.Tabs	DEBUG	Transaction commited after 386.833µs
+1767263164173	Sync.Engine.Tabs	DEBUG	Transaction commited after 466.5µs
+1767263164175	Sync.Engine.Tabs	DEBUG	Transaction commited after 570.459µs
+1767263164177	Sync.Engine.Tabs	DEBUG	Transaction commited after 589.041µs
+1767263164178	Sync.Engine.Tabs	DEBUG	Transaction commited after 390.875µs
+1767263164179	Sync.Engine.Tabs	DEBUG	Transaction commited after 673.333µs
+1767263164180	Sync.Engine.Tabs	DEBUG	Transaction commited after 445.917µs
+1767263164183	Sync.Engine.Tabs	DEBUG	Transaction commited after 425µs
+1767263164186	Sync.Engine.Tabs	DEBUG	Transaction commited after 614.917µs
+1767263164187	Sync.Engine.Tabs	DEBUG	Transaction commited after 393.791µs
+1767263164188	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.958µs
+1767263164190	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.208µs
+1767263164191	Sync.Engine.Tabs	DEBUG	Transaction commited after 447.125µs
+1767263164201	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.289291ms
+1767263164202	Sync.Engine.Tabs	DEBUG	Transaction commited after 428.792µs
+1767263164203	Sync.Engine.Tabs	DEBUG	Transaction commited after 453.375µs
+1767263164204	Sync.Engine.Tabs	DEBUG	Transaction commited after 382.208µs
+1767263164205	Sync.Engine.Tabs	DEBUG	Transaction commited after 433.959µs
+1767263164207	Sync.Engine.Tabs	DEBUG	Transaction commited after 516.042µs
+1767263164208	Sync.Engine.Tabs	DEBUG	Transaction commited after 530.291µs
+1767263164210	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.209µs
+1767263164211	Sync.Engine.Tabs	DEBUG	Transaction commited after 609µs
+1767263164213	Sync.Engine.Tabs	DEBUG	Transaction commited after 505.959µs
+1767263164214	Sync.Engine.Tabs	DEBUG	Transaction commited after 764.459µs
+1767263164216	Sync.Engine.Tabs	DEBUG	Transaction commited after 597.291µs
+1767263164218	Sync.Engine.Tabs	DEBUG	Transaction commited after 847.042µs
+1767263164220	Sync.Engine.Tabs	DEBUG	Transaction commited after 487.916µs
+1767263164221	Sync.Engine.Tabs	DEBUG	Transaction commited after 534.541µs
+1767263164222	Sync.Engine.Tabs	DEBUG	Transaction commited after 387.333µs
+1767263164223	Sync.Engine.Tabs	DEBUG	Transaction commited after 638.459µs
+1767263164225	Sync.Engine.Tabs	DEBUG	Transaction commited after 570.959µs
+1767263164227	Sync.Engine.Tabs	DEBUG	Transaction commited after 650.75µs
+1767263164228	Sync.Engine.Tabs	DEBUG	Transaction commited after 467.167µs
+1767263164229	Sync.Engine.Tabs	DEBUG	Transaction commited after 502.167µs
+1767263164231	Sync.Engine.Tabs	DEBUG	Transaction commited after 511.958µs
+1767263164232	Sync.Engine.Tabs	DEBUG	Transaction commited after 427.25µs
+1767263164233	Sync.Engine.Tabs	DEBUG	Transaction commited after 387.167µs
+1767263164234	Sync.Engine.Tabs	DEBUG	Transaction commited after 431.625µs
+1767263164235	Sync.Engine.Tabs	DEBUG	Transaction commited after 447.5µs
+1767263164237	Sync.Engine.Tabs	DEBUG	Transaction commited after 654.25µs
+1767263164238	Sync.Engine.Tabs	DEBUG	Transaction commited after 570.916µs
+1767263164240	Sync.Engine.Tabs	DEBUG	Transaction commited after 472.333µs
+1767263164241	Sync.Engine.Tabs	DEBUG	Transaction commited after 527µs
+1767263164243	Sync.Engine.Tabs	DEBUG	Transaction commited after 575.583µs
+1767263164245	Sync.Engine.Tabs	DEBUG	Transaction commited after 560.292µs
+1767263164246	Sync.Engine.Tabs	DEBUG	Transaction commited after 515.5µs
+1767263164247	Sync.Engine.Tabs	DEBUG	Transaction commited after 494.833µs
+1767263164248	Sync.Engine.Tabs	DEBUG	Transaction commited after 469µs
+1767263164250	Sync.Engine.Tabs	DEBUG	Transaction commited after 710.792µs
+1767263164251	Sync.Engine.Tabs	DEBUG	Transaction commited after 688.958µs
+1767263164253	Sync.Engine.Tabs	DEBUG	Transaction commited after 735.584µs
+1767263164254	Sync.Engine.Tabs	DEBUG	Transaction commited after 396.333µs
+1767263164256	Sync.Engine.Tabs	DEBUG	Transaction commited after 587.458µs
+1767263164258	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.679083ms
+1767263164259	Sync.Engine.Tabs	DEBUG	Transaction commited after 392µs
+1767263164260	Sync.Engine.Tabs	DEBUG	Transaction commited after 459.959µs
+1767263164261	Sync.Engine.Tabs	DEBUG	Transaction commited after 406.75µs
+1767263164263	Sync.Engine.Tabs	DEBUG	Transaction commited after 518.709µs
+1767263164264	Sync.Engine.Tabs	DEBUG	Transaction commited after 701.625µs
+1767263164266	Sync.Engine.Tabs	DEBUG	Transaction commited after 468.5µs
+1767263164267	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.208µs
+1767263164268	Sync.Engine.Tabs	DEBUG	Transaction commited after 451.166µs
+1767263164269	Sync.Engine.Tabs	DEBUG	Transaction commited after 389.25µs
+1767263164271	Sync.Engine.Tabs	DEBUG	Transaction commited after 453.542µs
+1767263164272	Sync.Engine.Tabs	DEBUG	Transaction commited after 419.541µs
+1767263164273	Sync.Engine.Tabs	DEBUG	Transaction commited after 376.959µs
+1767263164274	Sync.Engine.Tabs	DEBUG	Transaction commited after 382.084µs
+1767263164275	Sync.Engine.Tabs	DEBUG	Transaction commited after 480.917µs
+1767263164277	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.917µs
+1767263164278	Sync.Engine.Tabs	DEBUG	Transaction commited after 475.958µs
+1767263164279	Sync.Engine.Tabs	DEBUG	Transaction commited after 447µs
+1767263164280	Sync.Engine.Tabs	DEBUG	Transaction commited after 404.75µs
+1767263164281	Sync.Engine.Tabs	DEBUG	Transaction commited after 449.5µs
+1767263164294	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.468ms
+1767263164295	Sync.Engine.Tabs	DEBUG	Transaction commited after 459.708µs
+1767263164300	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.667µs
+1767263164301	Sync.Engine.Tabs	DEBUG	Transaction commited after 488.584µs
+1767263164303	Sync.Engine.Tabs	DEBUG	Transaction commited after 730.625µs
+1767263164305	Sync.Engine.Tabs	DEBUG	Transaction commited after 525.875µs
+1767263164315	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.557291ms
+1767263164316	Sync.Engine.Tabs	DEBUG	Transaction commited after 361.625µs
+1767263164317	Sync.Engine.Tabs	DEBUG	Transaction commited after 418.5µs
+1767263164319	Sync.Engine.Tabs	DEBUG	Transaction commited after 493.375µs
+1767263164320	Sync.Engine.Tabs	DEBUG	Transaction commited after 488.5µs
+1767263164322	Sync.Engine.Tabs	DEBUG	Transaction commited after 559.333µs
+1767263164323	Sync.Engine.Tabs	DEBUG	Transaction commited after 381.292µs
+1767263164324	Sync.Engine.Tabs	DEBUG	Transaction commited after 396.875µs
+1767263164325	Sync.Engine.Tabs	DEBUG	Transaction commited after 403.792µs
+1767263164326	Sync.Engine.Tabs	DEBUG	Transaction commited after 661.125µs
+1767263164327	Sync.Engine.Tabs	DEBUG	Transaction commited after 370.125µs
+1767263164333	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.607208ms
+1767263164334	Sync.Engine.Tabs	DEBUG	Transaction commited after 550.917µs
+1767263164335	Sync.Engine.Tabs	DEBUG	Transaction commited after 364.75µs
+1767263164336	Sync.Engine.Tabs	DEBUG	Transaction commited after 375.833µs
+1767263164337	Sync.Engine.Tabs	DEBUG	Transaction commited after 384.458µs
+1767263164338	Sync.Engine.Tabs	DEBUG	Transaction commited after 416.083µs
+1767263164340	Sync.Engine.Tabs	DEBUG	Transaction commited after 500.5µs
+1767263164342	Sync.Engine.Tabs	DEBUG	Transaction commited after 839.916µs
+1767263164343	Sync.Engine.Tabs	DEBUG	Transaction commited after 650.791µs
+1767263164344	Sync.Engine.Tabs	DEBUG	Transaction commited after 405.834µs
+1767263164346	Sync.Engine.Tabs	DEBUG	Transaction commited after 595.917µs
+1767263164348	Sync.Engine.Tabs	DEBUG	Transaction commited after 784.916µs
+1767263164350	Sync.Engine.Tabs	DEBUG	Transaction commited after 786.958µs
+1767263164352	Sync.Engine.Tabs	DEBUG	Transaction commited after 866.666µs
+1767263164353	Sync.Engine.Tabs	DEBUG	Transaction commited after 558.5µs
+1767263164355	Sync.Engine.Tabs	DEBUG	Transaction commited after 513.125µs
+1767263164357	Sync.Engine.Tabs	DEBUG	Transaction commited after 724.125µs
+1767263164359	Sync.Engine.Tabs	DEBUG	Transaction commited after 650.708µs
+1767263164363	Sync.Engine.Tabs	DEBUG	Transaction commited after 820.958µs
+1767263164364	Sync.Engine.Tabs	DEBUG	Transaction commited after 480.375µs
+1767263164366	Sync.Engine.Tabs	DEBUG	Transaction commited after 600.583µs
+1767263164367	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.5µs
+1767263164380	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.245083ms
+1767263164381	Sync.Engine.Tabs	DEBUG	Transaction commited after 479.334µs
+1767263164383	Sync.Engine.Tabs	DEBUG	Transaction commited after 569.042µs
+1767263164385	Sync.Engine.Tabs	DEBUG	Transaction commited after 801.334µs
+1767263164387	Sync.Engine.Tabs	DEBUG	Transaction commited after 559.792µs
+1767263164389	Sync.Engine.Tabs	DEBUG	Transaction commited after 455.542µs
+1767263164399	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.38ms
+1767263164401	Sync.Engine.Tabs	DEBUG	Transaction commited after 455.042µs
+1767263164402	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.709µs
+1767263164405	Sync.Engine.Tabs	DEBUG	Transaction commited after 696µs
+1767263164407	Sync.Engine.Tabs	DEBUG	Transaction commited after 748.5µs
+1767263164408	Sync.Engine.Tabs	DEBUG	Transaction commited after 506.209µs
+1767263164409	Sync.Engine.Tabs	DEBUG	Transaction commited after 465.208µs
+1767263164410	Sync.Engine.Tabs	DEBUG	Transaction commited after 488.708µs
+1767263164412	Sync.Engine.Tabs	DEBUG	Transaction commited after 629.916µs
+1767263164413	Sync.Engine.Tabs	DEBUG	Transaction commited after 517.125µs
+1767263164415	Sync.Engine.Tabs	DEBUG	Transaction commited after 523.667µs
+1767263164417	Sync.Engine.Tabs	DEBUG	Transaction commited after 759.708µs
+1767263164419	Sync.Engine.Tabs	DEBUG	Transaction commited after 551.375µs
+1767263164421	Sync.Engine.Tabs	DEBUG	Transaction commited after 507.625µs
+1767263164432	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.546833ms
+1767263164433	Sync.Engine.Tabs	DEBUG	Transaction commited after 515.083µs
+1767263164445	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.4855ms
+1767263164446	Sync.Engine.Tabs	DEBUG	Transaction commited after 421.5µs
+1767263164447	Sync.Engine.Tabs	DEBUG	Transaction commited after 458.417µs
+1767263164448	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.125µs
+1767263164449	Sync.Engine.Tabs	DEBUG	Transaction commited after 404.791µs
+1767263164451	Sync.Engine.Tabs	DEBUG	Transaction commited after 466.709µs
+1767263164452	Sync.Engine.Tabs	DEBUG	Transaction commited after 665.625µs
+1767263164455	Sync.Engine.Tabs	DEBUG	Transaction commited after 845.791µs
+1767263164457	Sync.Engine.Tabs	DEBUG	Transaction commited after 501.291µs
+1767263164459	Sync.Engine.Tabs	DEBUG	Transaction commited after 677.917µs
+1767263164462	Sync.Engine.Tabs	DEBUG	Transaction commited after 725.75µs
+1767263164464	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.020333ms
+1767263164466	Sync.Engine.Tabs	DEBUG	Transaction commited after 580.583µs
+1767263164467	Sync.Engine.Tabs	DEBUG	Transaction commited after 452.042µs
+1767263164469	Sync.Engine.Tabs	DEBUG	Transaction commited after 456.584µs
+1767263164470	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.625µs
+1767263164471	Sync.Engine.Tabs	DEBUG	Transaction commited after 467.042µs
+1767263164474	Sync.Engine.Tabs	DEBUG	Transaction commited after 849.042µs
+1767263164476	Sync.Engine.Tabs	DEBUG	Transaction commited after 660.166µs
+1767263164478	Sync.Engine.Tabs	DEBUG	Transaction commited after 781.042µs
+1767263164480	Sync.Engine.Tabs	DEBUG	Transaction commited after 587.333µs
+1767263164482	Sync.Engine.Tabs	DEBUG	Transaction commited after 727.292µs
+1767263164484	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.125µs
+1767263164487	Sync.Engine.Tabs	DEBUG	Transaction commited after 780.541µs
+1767263164488	Sync.Engine.Tabs	DEBUG	Transaction commited after 453.875µs
+1767263164489	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.625µs
+1767263164502	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.502709ms
+1767263164507	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.253334ms
+1767263164508	Sync.Engine.Tabs	DEBUG	Transaction commited after 464.416µs
+1767263164510	Sync.Engine.Tabs	DEBUG	Transaction commited after 596.291µs
+1767263164515	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.295875ms
+1767263164517	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.027875ms
+1767263164518	Sync.Engine.Tabs	DEBUG	Transaction commited after 518.125µs
+1767263164522	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.000292ms
+1767263164523	Sync.Engine.Tabs	DEBUG	Transaction commited after 506.125µs
+1767263164524	Sync.Engine.Tabs	DEBUG	Transaction commited after 412.541µs
+1767263164526	Sync.Engine.Tabs	DEBUG	Transaction commited after 522.583µs
+1767263164527	Sync.Engine.Tabs	DEBUG	Transaction commited after 513.25µs
+1767263164529	Sync.Engine.Tabs	DEBUG	Transaction commited after 416.875µs
+1767263164530	Sync.Engine.Tabs	DEBUG	Transaction commited after 454.791µs
+1767263164531	Sync.Engine.Tabs	DEBUG	Transaction commited after 388.375µs
+1767263164532	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.041µs
+1767263164533	Sync.Engine.Tabs	DEBUG	Transaction commited after 535.333µs
+1767263164545	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.451667ms
+1767263164547	Sync.Engine.Tabs	DEBUG	Transaction commited after 590.208µs
+1767263164548	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.5µs
+1767263164549	Sync.Engine.Tabs	DEBUG	Transaction commited after 490.5µs
+1767263164550	Sync.Engine.Tabs	DEBUG	Transaction commited after 507.333µs
+1767263164552	Sync.Engine.Tabs	DEBUG	Transaction commited after 444.042µs
+1767263164553	Sync.Engine.Tabs	DEBUG	Transaction commited after 450.791µs
+1767263164554	Sync.Engine.Tabs	DEBUG	Transaction commited after 451.125µs
+1767263164556	Sync.Engine.Tabs	DEBUG	Transaction commited after 517.792µs
+1767263164558	Sync.Engine.Tabs	DEBUG	Transaction commited after 783.917µs
+1767263164559	Sync.Engine.Tabs	DEBUG	Transaction commited after 437.792µs
+1767263164564	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.376834ms
+1767263164566	Sync.Engine.Tabs	DEBUG	Transaction commited after 533.667µs
+1767263164567	Sync.Engine.Tabs	DEBUG	Transaction commited after 553.833µs
+1767263164569	Sync.Engine.Tabs	DEBUG	Transaction commited after 562.667µs
+1767263164582	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.761875ms
+1767263164584	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.083µs
+1767263164585	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.791µs
+1767263164587	Sync.Engine.Tabs	DEBUG	Transaction commited after 661.75µs
+1767263164589	Sync.Engine.Tabs	DEBUG	Transaction commited after 473.416µs
+1767263164590	Sync.Engine.Tabs	DEBUG	Transaction commited after 444.208µs
+1767263164591	Sync.Engine.Tabs	DEBUG	Transaction commited after 446.833µs
+1767263164592	Sync.Engine.Tabs	DEBUG	Transaction commited after 406.542µs
+1767263164594	Sync.Engine.Tabs	DEBUG	Transaction commited after 584.792µs
+1767263164595	Sync.Engine.Tabs	DEBUG	Transaction commited after 452.625µs
+1767263164597	Sync.Engine.Tabs	DEBUG	Transaction commited after 387.167µs
+1767263164598	Sync.Engine.Tabs	DEBUG	Transaction commited after 447.458µs
+1767263164600	Sync.Engine.Tabs	DEBUG	Transaction commited after 522.875µs
+1767263164601	Sync.Engine.Tabs	DEBUG	Transaction commited after 519.541µs
+1767263164602	Sync.Engine.Tabs	DEBUG	Transaction commited after 399.375µs
+1767263164603	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.458µs
+1767263164605	Sync.Engine.Tabs	DEBUG	Transaction commited after 476.334µs
+1767263164606	Sync.Engine.Tabs	DEBUG	Transaction commited after 749.542µs
+1767263164607	Sync.Engine.Tabs	DEBUG	Transaction commited after 386.292µs
+1767263164612	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.336375ms
+1767263164625	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.758833ms
+1767263164626	Sync.Engine.Tabs	DEBUG	Transaction commited after 390.875µs
+1767263164628	Sync.Engine.Tabs	DEBUG	Transaction commited after 511.583µs
+1767263164629	Sync.Engine.Tabs	DEBUG	Transaction commited after 541.375µs
+1767263164630	Sync.Engine.Tabs	DEBUG	Transaction commited after 412.75µs
+1767263164631	Sync.Engine.Tabs	DEBUG	Transaction commited after 437.208µs
+1767263164632	Sync.Engine.Tabs	DEBUG	Transaction commited after 388.75µs
+1767263164634	Sync.Engine.Tabs	DEBUG	Transaction commited after 546.667µs
+1767263164636	Sync.Engine.Tabs	DEBUG	Transaction commited after 536.917µs
+1767263164637	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.125µs
+1767263164639	Sync.Engine.Tabs	DEBUG	Transaction commited after 438.125µs
+1767263164644	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.480542ms
+1767263164647	Sync.Engine.Tabs	DEBUG	Transaction commited after 745µs
+1767263164650	Sync.Engine.Tabs	DEBUG	Transaction commited after 901.084µs
+1767263164652	Sync.Engine.Tabs	DEBUG	Transaction commited after 575.584µs
+1767263164653	Sync.Engine.Tabs	DEBUG	Transaction commited after 592.125µs
+1767263164654	Sync.Engine.Tabs	DEBUG	Transaction commited after 558.583µs
+1767263164656	Sync.Engine.Tabs	DEBUG	Transaction commited after 809.958µs
+1767263164658	Sync.Engine.Tabs	DEBUG	Transaction commited after 502.958µs
+1767263164660	Sync.Engine.Tabs	DEBUG	Transaction commited after 667.042µs
+1767263164661	Sync.Engine.Tabs	DEBUG	Transaction commited after 410.833µs
+1767263164663	Sync.Engine.Tabs	DEBUG	Transaction commited after 513.834µs
+1767263164665	Sync.Engine.Tabs	DEBUG	Transaction commited after 412.5µs
+1767263164666	Sync.Engine.Tabs	DEBUG	Transaction commited after 527.75µs
+1767263164667	Sync.Engine.Tabs	DEBUG	Transaction commited after 490.083µs
+1767263164669	Sync.Engine.Tabs	DEBUG	Transaction commited after 527.25µs
+1767263164670	Sync.Engine.Tabs	DEBUG	Transaction commited after 533.291µs
+1767263164672	Sync.Engine.Tabs	DEBUG	Transaction commited after 453.916µs
+1767263164674	Sync.Engine.Tabs	DEBUG	Transaction commited after 597.542µs
+1767263164676	Sync.Engine.Tabs	DEBUG	Transaction commited after 728.167µs
+1767263164677	Sync.Engine.Tabs	DEBUG	Transaction commited after 483.791µs
+1767263164678	Sync.Engine.Tabs	DEBUG	Transaction commited after 448.958µs
+1767263164680	Sync.Engine.Tabs	DEBUG	Transaction commited after 500.416µs
+1767263164681	Sync.Engine.Tabs	DEBUG	Transaction commited after 437.25µs
+1767263164682	Sync.Engine.Tabs	DEBUG	Transaction commited after 445.333µs
+1767263164683	Sync.Engine.Tabs	DEBUG	Transaction commited after 460.375µs
+1767263164685	Sync.Engine.Tabs	DEBUG	Transaction commited after 634.292µs
+1767263164687	Sync.Engine.Tabs	DEBUG	Transaction commited after 782.625µs
+1767263164689	Sync.Engine.Tabs	DEBUG	Transaction commited after 720.125µs
+1767263164691	Sync.Engine.Tabs	DEBUG	Transaction commited after 648.292µs
+1767263164694	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.041167ms
+1767263164696	Sync.Engine.Tabs	DEBUG	Transaction commited after 535.416µs
+1767263164699	Sync.Engine.Tabs	DEBUG	Transaction commited after 606.208µs
+1767263164700	Sync.Engine.Tabs	DEBUG	Transaction commited after 428µs
+1767263164701	Sync.Engine.Tabs	DEBUG	Transaction commited after 538.959µs
+1767263164703	Sync.Engine.Tabs	DEBUG	Transaction commited after 574.125µs
+1767263164705	Sync.Engine.Tabs	DEBUG	Transaction commited after 462.959µs
+1767263164711	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.6455ms
+1767263164712	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.792µs
+1767263164714	Sync.Engine.Tabs	DEBUG	Transaction commited after 488.375µs
+1767263164715	Sync.Engine.Tabs	DEBUG	Transaction commited after 552.334µs
+1767263164716	Sync.Engine.Tabs	DEBUG	Transaction commited after 411.667µs
+1767263164729	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.70375ms
+1767263164730	Sync.Engine.Tabs	DEBUG	Transaction commited after 475.584µs
+1767263164731	Sync.Engine.Tabs	DEBUG	Transaction commited after 437.334µs
+1767263164745	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.749375ms
+1767263164746	Sync.Engine.Tabs	DEBUG	Transaction commited after 543.625µs
+1767263164747	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.167µs
+1767263164761	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.7595ms
+1767263164762	Sync.Engine.Tabs	DEBUG	Transaction commited after 573.959µs
+1767263164763	Sync.Engine.Tabs	DEBUG	Transaction commited after 410.416µs
+1767263164765	Sync.Engine.Tabs	DEBUG	Transaction commited after 525.542µs
+1767263164766	Sync.Engine.Tabs	DEBUG	Transaction commited after 531.875µs
+1767263164769	Sync.Engine.Tabs	DEBUG	Transaction commited after 679.917µs
+1767263164770	Sync.Engine.Tabs	DEBUG	Transaction commited after 519.208µs
+1767263164785	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.887708ms
+1767263164786	Sync.Engine.Tabs	DEBUG	Transaction commited after 513.541µs
+1767263164787	Sync.Engine.Tabs	DEBUG	Transaction commited after 427µs
+1767263164799	Sync.Engine.Tabs	DEBUG	Transaction commited after 634.708µs
+1767263164803	Sync.Engine.Tabs	DEBUG	Transaction commited after 641.958µs
+1767263164805	Sync.Engine.Tabs	DEBUG	Transaction commited after 608.042µs
+1767263164810	Sync.Engine.Tabs	DEBUG	Transaction commited after 602.167µs
+1767263164812	Sync.Engine.Tabs	DEBUG	Transaction commited after 576.417µs
+1767263164813	Sync.Engine.Tabs	DEBUG	Transaction commited after 449.542µs
+1767263164827	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.956417ms
+1767263164831	Sync.Engine.Tabs	DEBUG	Transaction commited after 812.458µs
+1767263164833	Sync.Engine.Tabs	DEBUG	Transaction commited after 511.416µs
+1767263164835	Sync.Engine.Tabs	DEBUG	Transaction commited after 566µs
+1767263164836	Sync.Engine.Tabs	DEBUG	Transaction commited after 444.917µs
+1767263164837	Sync.Engine.Tabs	DEBUG	Transaction commited after 485.209µs
+1767263164839	Sync.Engine.Tabs	DEBUG	Transaction commited after 765.958µs
+1767263164845	Sync.Engine.Tabs	DEBUG	Transaction commited after 679.459µs
+1767263164866	Sync.Engine.Tabs	DEBUG	Transaction commited after 4.748542ms
+1767263164868	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.208µs
+1767263164872	Sync.Engine.Tabs	DEBUG	Transaction commited after 640.916µs
+1767263164875	Sync.Engine.Tabs	DEBUG	Transaction commited after 878.5µs
+1767263164876	Sync.Engine.Tabs	DEBUG	Transaction commited after 551.041µs
+1767263164878	Sync.Engine.Tabs	DEBUG	Transaction commited after 665.166µs
+1767263164881	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.004333ms
+1767263164884	Sync.Engine.Tabs	DEBUG	Transaction commited after 914.584µs
+1767263164887	Sync.Engine.Tabs	DEBUG	Transaction commited after 798.709µs
+1767263164889	Sync.Engine.Tabs	DEBUG	Transaction commited after 645.625µs
+1767263164893	Sync.Engine.Tabs	DEBUG	Transaction commited after 850.542µs
+1767263164898	Sync.Engine.Tabs	DEBUG	Transaction commited after 584.042µs
+1767263164900	Sync.Engine.Tabs	DEBUG	Transaction commited after 541.542µs
+1767263164901	Sync.Engine.Tabs	DEBUG	Transaction commited after 575.292µs
+1767263164903	Sync.Engine.Tabs	DEBUG	Transaction commited after 441.583µs
+1767263164904	Sync.Engine.Tabs	DEBUG	Transaction commited after 461.125µs
+1767263164906	Sync.Engine.Tabs	DEBUG	Transaction commited after 506.417µs
+1767263164907	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.166µs
+1767263164909	Sync.Engine.Tabs	DEBUG	Transaction commited after 569.292µs
+1767263164910	Sync.Engine.Tabs	DEBUG	Transaction commited after 561.292µs
+1767263164912	Sync.Engine.Tabs	DEBUG	Transaction commited after 727.25µs
+1767263164913	Sync.Engine.Tabs	DEBUG	Transaction commited after 596.333µs
+1767263164915	Sync.Engine.Tabs	DEBUG	Transaction commited after 487.375µs
+1767263164916	Sync.Engine.Tabs	DEBUG	Transaction commited after 480.291µs
+1767263164918	Sync.Engine.Tabs	DEBUG	Transaction commited after 510.709µs
+1767263164919	Sync.Engine.Tabs	DEBUG	Transaction commited after 477.25µs
+1767263164920	Sync.Engine.Tabs	DEBUG	Transaction commited after 441.125µs
+1767263164922	Sync.Engine.Tabs	DEBUG	Transaction commited after 454.458µs
+1767263164924	Sync.Engine.Tabs	DEBUG	Transaction commited after 562.25µs
+1767263164925	Sync.Engine.Tabs	DEBUG	Transaction commited after 461.166µs
+1767263164927	Sync.Engine.Tabs	DEBUG	Transaction commited after 501.5µs
+1767263164928	Sync.Engine.Tabs	DEBUG	Transaction commited after 450.625µs
+1767263164930	Sync.Engine.Tabs	DEBUG	Transaction commited after 750.875µs
+1767263164932	Sync.Engine.Tabs	DEBUG	Transaction commited after 425.834µs
+1767263164933	Sync.Engine.Tabs	DEBUG	Transaction commited after 487.167µs
+1767263164936	Sync.Engine.Tabs	DEBUG	Transaction commited after 844µs
+1767263164937	Sync.Engine.Tabs	DEBUG	Transaction commited after 466µs
+1767263164939	Sync.Engine.Tabs	DEBUG	Transaction commited after 462.542µs
+1767263164941	Sync.Engine.Tabs	DEBUG	Transaction commited after 594.084µs
+1767263164942	Sync.Engine.Tabs	DEBUG	Transaction commited after 419.291µs
+1767263164943	Sync.Engine.Tabs	DEBUG	Transaction commited after 446.584µs
+1767263164945	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.2635ms
+1767263164946	Sync.Engine.Tabs	DEBUG	Transaction commited after 498.916µs
+1767263164948	Sync.Engine.Tabs	DEBUG	Transaction commited after 471.791µs
+1767263164949	Sync.Engine.Tabs	DEBUG	Transaction commited after 411.542µs
+1767263164951	Sync.Engine.Tabs	DEBUG	Transaction commited after 548.459µs
+1767263164952	Sync.Engine.Tabs	DEBUG	Transaction commited after 423.792µs
+1767263164954	Sync.Engine.Tabs	DEBUG	Transaction commited after 753.834µs
+1767263164955	Sync.Engine.Tabs	DEBUG	Transaction commited after 406.5µs
+1767263164957	Sync.Engine.Tabs	DEBUG	Transaction commited after 395.625µs
+1767263164958	Sync.Engine.Tabs	DEBUG	Transaction commited after 458.541µs
+1767263164960	Sync.Engine.Tabs	DEBUG	Transaction commited after 453.541µs
+1767263164961	Sync.Engine.Tabs	DEBUG	Transaction commited after 607.958µs
+1767263164963	Sync.Engine.Tabs	DEBUG	Transaction commited after 429.875µs
+1767263164964	Sync.Engine.Tabs	DEBUG	Transaction commited after 509.292µs
+1767263164980	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.058791ms
+1767263164981	Sync.Engine.Tabs	DEBUG	Transaction commited after 523.667µs
+1767263164983	Sync.Engine.Tabs	DEBUG	Transaction commited after 547.708µs
+1767263164984	Sync.Engine.Tabs	DEBUG	Transaction commited after 418.833µs
+1767263164985	Sync.Engine.Tabs	DEBUG	Transaction commited after 449.416µs
+1767263164987	Sync.Engine.Tabs	DEBUG	Transaction commited after 462.542µs
+1767263164989	Sync.Engine.Tabs	DEBUG	Transaction commited after 847.541µs
+1767263164991	Sync.Engine.Tabs	DEBUG	Transaction commited after 461µs
+1767263164993	Sync.Engine.Tabs	DEBUG	Transaction commited after 702.167µs
+1767263164994	Sync.Engine.Tabs	DEBUG	Transaction commited after 563.208µs
+1767263164996	Sync.Engine.Tabs	DEBUG	Transaction commited after 502.667µs
+1767263164998	Sync.Engine.Tabs	DEBUG	Transaction commited after 763.167µs
+1767263165001	Sync.Engine.Tabs	DEBUG	Transaction commited after 745.708µs
+1767263165004	Sync.Engine.Tabs	DEBUG	Transaction commited after 696.375µs
+1767263165005	Sync.Engine.Tabs	DEBUG	Transaction commited after 592.042µs
+1767263165007	Sync.Engine.Tabs	DEBUG	Transaction commited after 525.292µs
+1767263165009	Sync.Engine.Tabs	DEBUG	Transaction commited after 534.917µs
+1767263165011	Sync.Engine.Tabs	DEBUG	Transaction commited after 667.333µs
+1767263165013	Sync.Engine.Tabs	DEBUG	Transaction commited after 651.417µs
+1767263165015	Sync.Engine.Tabs	DEBUG	Transaction commited after 683.541µs
+1767263165017	Sync.Engine.Tabs	DEBUG	Transaction commited after 523.959µs
+1767263165019	Sync.Engine.Tabs	DEBUG	Transaction commited after 524.875µs
+1767263165020	Sync.Engine.Tabs	DEBUG	Transaction commited after 538.334µs
+1767263165022	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.917µs
+1767263165024	Sync.Engine.Tabs	DEBUG	Transaction commited after 438.166µs
+1767263165024	Sync.Engine.Tabs	DEBUG	Transaction commited after 369.167µs
+1767263165026	Sync.Engine.Tabs	DEBUG	Transaction commited after 523.75µs
+1767263165028	Sync.Engine.Tabs	DEBUG	Transaction commited after 529.167µs
+1767263165031	Sync.Engine.Tabs	DEBUG	Transaction commited after 644.125µs
+1767263165035	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.034542ms
+1767263165038	Sync.Engine.Tabs	DEBUG	Transaction commited after 597.208µs
+1767263165040	Sync.Engine.Tabs	DEBUG	Transaction commited after 622.792µs
+1767263165042	Sync.Engine.Tabs	DEBUG	Transaction commited after 585.25µs
+1767263165043	Sync.Engine.Tabs	DEBUG	Transaction commited after 467.042µs
+1767263165049	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.568959ms
+1767263165052	Sync.Engine.Tabs	DEBUG	Transaction commited after 663.708µs
+1767263165053	Sync.Engine.Tabs	DEBUG	Transaction commited after 474.75µs
+1767263165055	Sync.Engine.Tabs	DEBUG	Transaction commited after 577.167µs
+1767263165061	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.562375ms
+1767263165062	Sync.Engine.Tabs	DEBUG	Transaction commited after 446.166µs
+1767263165063	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.958µs
+1767263165079	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.154084ms
+1767263165080	Sync.Engine.Tabs	DEBUG	Transaction commited after 648.791µs
+1767263165081	Sync.Engine.Tabs	DEBUG	Transaction commited after 470.125µs
+1767263165083	Sync.Engine.Tabs	DEBUG	Transaction commited after 542µs
+1767263165090	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.581709ms
+1767263165093	Sync.Engine.Tabs	DEBUG	Transaction commited after 826.458µs
+1767263165095	Sync.Engine.Tabs	DEBUG	Transaction commited after 928.5µs
+1767263165097	Sync.Engine.Tabs	DEBUG	Transaction commited after 659.833µs
+1767263165099	Sync.Engine.Tabs	DEBUG	Transaction commited after 571.875µs
+1767263165100	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.75µs
+1767263165102	Sync.Engine.Tabs	DEBUG	Transaction commited after 633.875µs
+1767263165103	Sync.Engine.Tabs	DEBUG	Transaction commited after 419.916µs
+1767263165105	Sync.Engine.Tabs	DEBUG	Transaction commited after 563.917µs
+1767263165106	Sync.Engine.Tabs	DEBUG	Transaction commited after 530.375µs
+1767263165108	Sync.Engine.Tabs	DEBUG	Transaction commited after 421.125µs
+1767263165110	Sync.Engine.Tabs	DEBUG	Transaction commited after 576.75µs
+1767263165111	Sync.Engine.Tabs	DEBUG	Transaction commited after 547.834µs
+1767263165113	Sync.Engine.Tabs	DEBUG	Transaction commited after 589.208µs
+1767263165115	Sync.Engine.Tabs	DEBUG	Transaction commited after 658.417µs
+1767263165116	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.791µs
+1767263165118	Sync.Engine.Tabs	DEBUG	Transaction commited after 486.292µs
+1767263165119	Sync.Engine.Tabs	DEBUG	Transaction commited after 466.75µs
+1767263165120	Sync.Engine.Tabs	DEBUG	Transaction commited after 384.125µs
+1767263165121	Sync.Engine.Tabs	DEBUG	Transaction commited after 558.792µs
+1767263165122	Sync.Engine.Tabs	DEBUG	Transaction commited after 364.667µs
+1767263165124	Sync.Engine.Tabs	DEBUG	Transaction commited after 447.584µs
+1767263165126	Sync.Engine.Tabs	DEBUG	Transaction commited after 563.667µs
+1767263165128	Sync.Engine.Tabs	DEBUG	Transaction commited after 648.208µs
+1767263165135	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.643959ms
+1767263165137	Sync.Engine.Tabs	DEBUG	Transaction commited after 448.041µs
+1767263165139	Sync.Engine.Tabs	DEBUG	Transaction commited after 648.583µs
+1767263165140	Sync.Engine.Tabs	DEBUG	Transaction commited after 462.167µs
+1767263165143	Sync.Engine.Tabs	DEBUG	Transaction commited after 685.542µs
+1767263165144	Sync.Engine.Tabs	DEBUG	Transaction commited after 476µs
+1767263165152	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.991333ms
+1767263165155	Sync.Engine.Tabs	DEBUG	Transaction commited after 702.667µs
+1767263165157	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.208µs
+1767263165158	Sync.Engine.Tabs	DEBUG	Transaction commited after 385.834µs
+1767263165159	Sync.Engine.Tabs	DEBUG	Transaction commited after 397.125µs
+1767263165160	Sync.Engine.Tabs	DEBUG	Transaction commited after 453.625µs
+1767263165169	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.738125ms
+1767263165170	Sync.Engine.Tabs	DEBUG	Transaction commited after 373.708µs
+1767263165172	Sync.Engine.Tabs	DEBUG	Transaction commited after 527.75µs
+1767263165174	Sync.Engine.Tabs	DEBUG	Transaction commited after 590.917µs
+1767263165175	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.083µs
+1767263165177	Sync.Engine.Tabs	DEBUG	Transaction commited after 449.208µs
+1767263165178	Sync.Engine.Tabs	DEBUG	Transaction commited after 439.042µs
+1767263165179	Sync.Engine.Tabs	DEBUG	Transaction commited after 446.083µs
+1767263165181	Sync.Engine.Tabs	DEBUG	Transaction commited after 372.458µs
+1767263165183	Sync.Engine.Tabs	DEBUG	Transaction commited after 793.958µs
+1767263165185	Sync.Engine.Tabs	DEBUG	Transaction commited after 385.584µs
+1767263165193	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.761083ms
+1767263165194	Sync.Engine.Tabs	DEBUG	Transaction commited after 452.5µs
+1767263165196	Sync.Engine.Tabs	DEBUG	Transaction commited after 444.292µs
+1767263165197	Sync.Engine.Tabs	DEBUG	Transaction commited after 379.083µs
+1767263165198	Sync.Engine.Tabs	DEBUG	Transaction commited after 525.541µs
+1767263165199	Sync.Engine.Tabs	DEBUG	Transaction commited after 424.5µs
+1767263165210	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.645125ms
+1767263165211	Sync.Engine.Tabs	DEBUG	Transaction commited after 549.5µs
+1767263165213	Sync.Engine.Tabs	DEBUG	Transaction commited after 780.5µs
+1767263165215	Sync.Engine.Tabs	DEBUG	Transaction commited after 637.541µs
+1767263165219	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.444291ms
+1767263165229	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.935625ms
+1767263165231	Sync.Engine.Tabs	DEBUG	Transaction commited after 424.667µs
+1767263165233	Sync.Engine.Tabs	DEBUG	Transaction commited after 694.917µs
+1767263165235	Sync.Engine.Tabs	DEBUG	Transaction commited after 400.833µs
+1767263165236	Sync.Engine.Tabs	DEBUG	Transaction commited after 635µs
+1767263165238	Sync.Engine.Tabs	DEBUG	Transaction commited after 540.708µs
+1767263165239	Sync.Engine.Tabs	DEBUG	Transaction commited after 594.917µs
+1767263165240	Sync.Engine.Tabs	DEBUG	Transaction commited after 459.166µs
+1767263165242	Sync.Engine.Tabs	DEBUG	Transaction commited after 492.75µs
+1767263165243	Sync.Engine.Tabs	DEBUG	Transaction commited after 413µs
+1767263165244	Sync.Engine.Tabs	DEBUG	Transaction commited after 479.333µs
+1767263165246	Sync.Engine.Tabs	DEBUG	Transaction commited after 503.959µs
+1767263165247	Sync.Engine.Tabs	DEBUG	Transaction commited after 479µs
+1767263165248	Sync.Engine.Tabs	DEBUG	Transaction commited after 471.792µs
+1767263165250	Sync.Engine.Tabs	DEBUG	Transaction commited after 437.541µs
+1767263165253	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.083µs
+1767263165254	Sync.Engine.Tabs	DEBUG	Transaction commited after 550.416µs
+1767263165257	Sync.Engine.Tabs	DEBUG	Transaction commited after 713.583µs
+1767263165259	Sync.Engine.Tabs	DEBUG	Transaction commited after 850.5µs
+1767263165260	Sync.Engine.Tabs	DEBUG	Transaction commited after 464.042µs
+1767263165266	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.313583ms
+1767263165269	Sync.Engine.Tabs	DEBUG	Transaction commited after 961.834µs
+1767263165273	Sync.Engine.Tabs	DEBUG	Transaction commited after 721.084µs
+1767263165276	Sync.Engine.Tabs	DEBUG	Transaction commited after 590.208µs
+1767263165279	Sync.Engine.Tabs	DEBUG	Transaction commited after 507.125µs
+1767263165285	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.666667ms
+1767263165288	Sync.Engine.Tabs	DEBUG	Transaction commited after 592.291µs
+1767263165290	Sync.Engine.Tabs	DEBUG	Transaction commited after 770.291µs
+1767263165291	Sync.Engine.Tabs	DEBUG	Transaction commited after 465.125µs
+1767263165293	Sync.Engine.Tabs	DEBUG	Transaction commited after 460.333µs
+1767263165294	Sync.Engine.Tabs	DEBUG	Transaction commited after 499.75µs
+1767263165297	Sync.Engine.Tabs	DEBUG	Transaction commited after 658.25µs
+1767263165299	Sync.Engine.Tabs	DEBUG	Transaction commited after 445.334µs
+1767263165315	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.102916ms
+1767263165318	Sync.Engine.Tabs	DEBUG	Transaction commited after 783.167µs
+1767263165320	Sync.Engine.Tabs	DEBUG	Transaction commited after 470.208µs
+1767263165322	Sync.Engine.Tabs	DEBUG	Transaction commited after 470.958µs
+1767263165323	Sync.Engine.Tabs	DEBUG	Transaction commited after 518.792µs
+1767263165325	Sync.Engine.Tabs	DEBUG	Transaction commited after 430.375µs
+1767263165327	Sync.Engine.Tabs	DEBUG	Transaction commited after 383.708µs
+1767263165328	Sync.Engine.Tabs	DEBUG	Transaction commited after 536µs
+1767263165330	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.666µs
+1767263165346	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.348375ms
+1767263165348	Sync.Engine.Tabs	DEBUG	Transaction commited after 605.542µs
+1767263165350	Sync.Engine.Tabs	DEBUG	Transaction commited after 746.042µs
+1767263165352	Sync.Engine.Tabs	DEBUG	Transaction commited after 573.042µs
+1767263165354	Sync.Engine.Tabs	DEBUG	Transaction commited after 517.166µs
+1767263165357	Sync.Engine.Tabs	DEBUG	Transaction commited after 754.959µs
+1767263165359	Sync.Engine.Tabs	DEBUG	Transaction commited after 418.834µs
+1767263165361	Sync.Engine.Tabs	DEBUG	Transaction commited after 686.875µs
+1767263165363	Sync.Engine.Tabs	DEBUG	Transaction commited after 809.375µs
+1767263165365	Sync.Engine.Tabs	DEBUG	Transaction commited after 585.5µs
+1767263165367	Sync.Engine.Tabs	DEBUG	Transaction commited after 557.334µs
+1767263165369	Sync.Engine.Tabs	DEBUG	Transaction commited after 620.458µs
+1767263165370	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.75µs
+1767263165374	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.081292ms
+1767263165376	Sync.Engine.Tabs	DEBUG	Transaction commited after 520.917µs
+1767263165377	Sync.Engine.Tabs	DEBUG	Transaction commited after 593.833µs
+1767263165394	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.43525ms
+1767263165396	Sync.Engine.Tabs	DEBUG	Transaction commited after 474.208µs
+1767263165397	Sync.Engine.Tabs	DEBUG	Transaction commited after 419.958µs
+1767263165415	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.477791ms
+1767263165416	Sync.Engine.Tabs	DEBUG	Transaction commited after 446.708µs
+1767263165417	Sync.Engine.Tabs	DEBUG	Transaction commited after 499.084µs
+1767263165419	Sync.Engine.Tabs	DEBUG	Transaction commited after 570.792µs
+1767263165420	Sync.Engine.Tabs	DEBUG	Transaction commited after 468.209µs
+1767263165422	Sync.Engine.Tabs	DEBUG	Transaction commited after 483.459µs
+1767263165423	Sync.Engine.Tabs	DEBUG	Transaction commited after 417.959µs
+1767263165424	Sync.Engine.Tabs	DEBUG	Transaction commited after 413.125µs
+1767263165425	Sync.Engine.Tabs	DEBUG	Transaction commited after 389.708µs
+1767263165428	Sync.Engine.Tabs	DEBUG	Transaction commited after 604.584µs
+1767263165431	Sync.Engine.Tabs	DEBUG	Transaction commited after 884.834µs
+1767263165433	Sync.Engine.Tabs	DEBUG	Transaction commited after 498.416µs
+1767263165434	Sync.Engine.Tabs	DEBUG	Transaction commited after 399.417µs
+1767263165436	Sync.Engine.Tabs	DEBUG	Transaction commited after 760.875µs
+1767263165438	Sync.Engine.Tabs	DEBUG	Transaction commited after 883.25µs
+1767263165441	Sync.Engine.Tabs	DEBUG	Transaction commited after 652.166µs
+1767263165443	Sync.Engine.Tabs	DEBUG	Transaction commited after 555.875µs
+1767263165446	Sync.Engine.Tabs	DEBUG	Transaction commited after 752.166µs
+1767263165448	Sync.Engine.Tabs	DEBUG	Transaction commited after 569.417µs
+1767263165449	Sync.Engine.Tabs	DEBUG	Transaction commited after 429.041µs
+1767263165450	Sync.Engine.Tabs	DEBUG	Transaction commited after 421.625µs
+1767263165452	Sync.Engine.Tabs	DEBUG	Transaction commited after 454.125µs
+1767263165459	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.699666ms
+1767263165461	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.125µs
+1767263165463	Sync.Engine.Tabs	DEBUG	Transaction commited after 544.25µs
+1767263165465	Sync.Engine.Tabs	DEBUG	Transaction commited after 577.833µs
+1767263165466	Sync.Engine.Tabs	DEBUG	Transaction commited after 484.708µs
+1767263165469	Sync.Engine.Tabs	DEBUG	Transaction commited after 687.666µs
+1767263165470	Sync.Engine.Tabs	DEBUG	Transaction commited after 411.125µs
+1767263165473	Sync.Engine.Tabs	DEBUG	Transaction commited after 717.916µs
+1767263165474	Sync.Engine.Tabs	DEBUG	Transaction commited after 457.459µs
+1767263165475	Sync.Engine.Tabs	DEBUG	Transaction commited after 487.583µs
+1767263165477	Sync.Engine.Tabs	DEBUG	Transaction commited after 439.5µs
+1767263165478	Sync.Engine.Tabs	DEBUG	Transaction commited after 549.458µs
+1767263165495	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.316583ms
+1767263165498	Sync.Engine.Tabs	DEBUG	Transaction commited after 697.542µs
+1767263165500	Sync.Engine.Tabs	DEBUG	Transaction commited after 866.25µs
+1767263165503	Sync.Engine.Tabs	DEBUG	Transaction commited after 602.875µs
+1767263165504	Sync.Engine.Tabs	DEBUG	Transaction commited after 422.167µs
+1767263165507	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.417µs
+1767263165509	Sync.Engine.Tabs	DEBUG	Transaction commited after 655.917µs
+1767263165510	Sync.Engine.Tabs	DEBUG	Transaction commited after 454.667µs
+1767263165512	Sync.Engine.Tabs	DEBUG	Transaction commited after 494.083µs
+1767263165513	Sync.Engine.Tabs	DEBUG	Transaction commited after 438.459µs
+1767263165530	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.328541ms
+1767263165532	Sync.Engine.Tabs	DEBUG	Transaction commited after 521.208µs
+1767263165533	Sync.Engine.Tabs	DEBUG	Transaction commited after 527.375µs
+1767263165535	Sync.Engine.Tabs	DEBUG	Transaction commited after 512.792µs
+1767263165543	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.439916ms
+1767263165545	Sync.Engine.Tabs	DEBUG	Transaction commited after 581.709µs
+1767263165546	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.084µs
+1767263165564	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.628709ms
+1767263165570	Sync.Engine.Tabs	DEBUG	Transaction commited after 629.333µs
+1767263165572	Sync.Engine.Tabs	DEBUG	Transaction commited after 563.042µs
+1767263165581	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.061958ms
+1767263165584	Sync.Engine.Tabs	DEBUG	Transaction commited after 485.666µs
+1767263165585	Sync.Engine.Tabs	DEBUG	Transaction commited after 538.292µs
+1767263165595	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.275917ms
+1767263165597	Sync.Engine.Tabs	DEBUG	Transaction commited after 494.958µs
+1767263165599	Sync.Engine.Tabs	DEBUG	Transaction commited after 715.167µs
+1767263165602	Sync.Engine.Tabs	DEBUG	Transaction commited after 583.042µs
+1767263165604	Sync.Engine.Tabs	DEBUG	Transaction commited after 526.167µs
+1767263165606	Sync.Engine.Tabs	DEBUG	Transaction commited after 472.125µs
+1767263165608	Sync.Engine.Tabs	DEBUG	Transaction commited after 579.541µs
+1767263165610	Sync.Engine.Tabs	DEBUG	Transaction commited after 518µs
+1767263165612	Sync.Engine.Tabs	DEBUG	Transaction commited after 489µs
+1767263165614	Sync.Engine.Tabs	DEBUG	Transaction commited after 527.416µs
+1767263165615	Sync.Engine.Tabs	DEBUG	Transaction commited after 489.667µs
+1767263165618	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.173458ms
+1767263165619	Sync.Engine.Tabs	DEBUG	Transaction commited after 536.5µs
+1767263165622	Sync.Engine.Tabs	DEBUG	Transaction commited after 535.5µs
+1767263165624	Sync.Engine.Tabs	DEBUG	Transaction commited after 718.834µs
+1767263165630	Sync.Engine.Tabs	DEBUG	Transaction commited after 628.708µs
+1767263165631	Sync.Engine.Tabs	DEBUG	Transaction commited after 489.167µs
+1767263165633	Sync.Engine.Tabs	DEBUG	Transaction commited after 526.209µs
+1767263165652	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.861125ms
+1767263165654	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.208µs
+1767263165657	Sync.Engine.Tabs	DEBUG	Transaction commited after 674.375µs
+1767263165658	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.292µs
+1767263165662	Sync.Engine.Tabs	DEBUG	Transaction commited after 845.75µs
+1767263165667	Sync.Engine.Tabs	DEBUG	Transaction commited after 547.083µs
+1767263165668	Sync.Engine.Tabs	DEBUG	Transaction commited after 631.375µs
+1767263165670	Sync.Engine.Tabs	DEBUG	Transaction commited after 563.292µs
+1767263165672	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.334µs
+1767263165679	Sync.Engine.Tabs	DEBUG	Transaction commited after 862.291µs
+1767263165683	Sync.Engine.Tabs	DEBUG	Transaction commited after 889.958µs
+1767263165684	Sync.Engine.Tabs	DEBUG	Transaction commited after 485.583µs
+1767263165687	Sync.Engine.Tabs	DEBUG	Transaction commited after 641.375µs
+1767263165688	Sync.Engine.Tabs	DEBUG	Transaction commited after 443.541µs
+1767263165690	Sync.Engine.Tabs	DEBUG	Transaction commited after 532.25µs
+1767263165692	Sync.Engine.Tabs	DEBUG	Transaction commited after 790.667µs
+1767263165695	Sync.Engine.Tabs	DEBUG	Transaction commited after 757.708µs
+1767263165698	Sync.Engine.Tabs	DEBUG	Transaction commited after 792.125µs
+1767263165703	Sync.Engine.Tabs	DEBUG	Transaction commited after 671.041µs
+1767263165706	Sync.Engine.Tabs	DEBUG	Transaction commited after 906.958µs
+1767263165708	Sync.Engine.Tabs	DEBUG	Transaction commited after 577.125µs
+1767263165709	Sync.Engine.Tabs	DEBUG	Transaction commited after 469.667µs
+1767263165711	Sync.Engine.Tabs	DEBUG	Transaction commited after 552.166µs
+1767263165713	Sync.Engine.Tabs	DEBUG	Transaction commited after 552.459µs
+1767263165716	Sync.Engine.Tabs	DEBUG	Transaction commited after 566.875µs
+1767263165717	Sync.Engine.Tabs	DEBUG	Transaction commited after 576.5µs
+1767263165719	Sync.Engine.Tabs	DEBUG	Transaction commited after 497.584µs
+1767263165720	Sync.Engine.Tabs	DEBUG	Transaction commited after 407.416µs
+1767263165722	Sync.Engine.Tabs	DEBUG	Transaction commited after 550.042µs
+1767263165729	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.507125ms
+1767263165731	Sync.Engine.Tabs	DEBUG	Transaction commited after 490.25µs
+1767263165733	Sync.Engine.Tabs	DEBUG	Transaction commited after 612.167µs
+1767263165734	Sync.Engine.Tabs	DEBUG	Transaction commited after 473.458µs
+1767263165735	Sync.Engine.Tabs	DEBUG	Transaction commited after 467.833µs
+1767263165737	Sync.Engine.Tabs	DEBUG	Transaction commited after 492.5µs
+1767263165746	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.044166ms
+1767263165749	Sync.Engine.Tabs	DEBUG	Transaction commited after 602.625µs
+1767263165753	Sync.Engine.Tabs	DEBUG	Transaction commited after 843.875µs
+1767263165755	Sync.Engine.Tabs	DEBUG	Transaction commited after 559.167µs
+1767263165758	Sync.Engine.Tabs	DEBUG	Transaction commited after 708.625µs
+1767263165761	Sync.Engine.Tabs	DEBUG	Transaction commited after 717.875µs
+1767263165763	Sync.Engine.Tabs	DEBUG	Transaction commited after 619.959µs
+1767263165765	Sync.Engine.Tabs	DEBUG	Transaction commited after 770.666µs
+1767263165766	Sync.Engine.Tabs	DEBUG	Transaction commited after 425.833µs
+1767263165768	Sync.Engine.Tabs	DEBUG	Transaction commited after 454.333µs
+1767263165769	Sync.Engine.Tabs	DEBUG	Transaction commited after 438.125µs
+1767263165770	Sync.Engine.Tabs	DEBUG	Transaction commited after 457.542µs
+1767263165772	Sync.Engine.Tabs	DEBUG	Transaction commited after 533.625µs
+1767263165773	Sync.Engine.Tabs	DEBUG	Transaction commited after 452.375µs
+1767263165776	Sync.Engine.Tabs	DEBUG	Transaction commited after 564.542µs
+1767263165779	Sync.Engine.Tabs	DEBUG	Transaction commited after 757.625µs
+1767263165780	Sync.Engine.Tabs	DEBUG	Transaction commited after 526.625µs
+1767263165782	Sync.Engine.Tabs	DEBUG	Transaction commited after 466.375µs
+1767263165783	Sync.Engine.Tabs	DEBUG	Transaction commited after 472.708µs
+1767263165785	Sync.Engine.Tabs	DEBUG	Transaction commited after 570.459µs
+1767263165787	Sync.Engine.Tabs	DEBUG	Transaction commited after 820.5µs
+1767263165788	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.708µs
+1767263165790	Sync.Engine.Tabs	DEBUG	Transaction commited after 545.584µs
+1767263165792	Sync.Engine.Tabs	DEBUG	Transaction commited after 474µs
+1767263165796	Sync.Engine.Tabs	DEBUG	Transaction commited after 930.458µs
+1767263165798	Sync.Engine.Tabs	DEBUG	Transaction commited after 493.833µs
+1767263165810	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.193ms
+1767263165811	Sync.Engine.Tabs	DEBUG	Transaction commited after 475.125µs
+1767263165813	Sync.Engine.Tabs	DEBUG	Transaction commited after 442.292µs
+1767263165815	Sync.Engine.Tabs	DEBUG	Transaction commited after 584.625µs
+1767263165820	Sync.Engine.Tabs	DEBUG	Transaction commited after 854.625µs
+1767263165822	Sync.Engine.Tabs	DEBUG	Transaction commited after 477.291µs
+1767263165828	Sync.Engine.Tabs	DEBUG	Transaction commited after 573.834µs
+1767263165830	Sync.Engine.Tabs	DEBUG	Transaction commited after 539.417µs
+1767263165842	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.792834ms
+1767263165844	Sync.Engine.Tabs	DEBUG	Transaction commited after 489.667µs
+1767263165846	Sync.Engine.Tabs	DEBUG	Transaction commited after 560.625µs
+1767263165848	Sync.Engine.Tabs	DEBUG	Transaction commited after 583.167µs
+1767263165850	Sync.Engine.Tabs	DEBUG	Transaction commited after 617.542µs
+1767263165875	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.731625ms
+1767263165876	Sync.Engine.Tabs	DEBUG	Transaction commited after 568.625µs
+1767263165880	Sync.Engine.Tabs	DEBUG	Transaction commited after 717.916µs
+1767263165882	Sync.Engine.Tabs	DEBUG	Transaction commited after 498.709µs
+1767263165884	Sync.Engine.Tabs	DEBUG	Transaction commited after 518.708µs
+1767263165887	Sync.Engine.Tabs	DEBUG	Transaction commited after 501.083µs
+1767263165888	Sync.Engine.Tabs	DEBUG	Transaction commited after 586.792µs
+1767263165890	Sync.Engine.Tabs	DEBUG	Transaction commited after 542.541µs
+1767263165892	Sync.Engine.Tabs	DEBUG	Transaction commited after 570.25µs
+1767263165895	Sync.Engine.Tabs	DEBUG	Transaction commited after 575.417µs
+1767263165896	Sync.Engine.Tabs	DEBUG	Transaction commited after 619.75µs
+1767263165899	Sync.Engine.Tabs	DEBUG	Transaction commited after 595.875µs
+1767263165901	Sync.Engine.Tabs	DEBUG	Transaction commited after 776.166µs
+1767263165904	Sync.Engine.Tabs	DEBUG	Transaction commited after 802.208µs
+1767263165906	Sync.Engine.Tabs	DEBUG	Transaction commited after 547.25µs
+1767263165907	Sync.Engine.Tabs	DEBUG	Transaction commited after 539.75µs
+1767263165909	Sync.Engine.Tabs	DEBUG	Transaction commited after 508.958µs
+1767263165914	Sync.Engine.Tabs	DEBUG	Transaction commited after 938.833µs
+1767263165916	Sync.Engine.Tabs	DEBUG	Transaction commited after 509.833µs
+1767263165920	Sync.Engine.Tabs	DEBUG	Transaction commited after 861.417µs
+1767263165926	Sync.Engine.Tabs	DEBUG	Transaction commited after 786.792µs
+1767263165930	Sync.Engine.Tabs	DEBUG	Transaction commited after 506.833µs
+1767263165932	Sync.Engine.Tabs	DEBUG	Transaction commited after 892.584µs
+1767263165936	Sync.Engine.Tabs	DEBUG	Transaction commited after 670.5µs
+1767263165939	Sync.Engine.Tabs	DEBUG	Transaction commited after 731.333µs
+1767263165942	Sync.Engine.Tabs	DEBUG	Transaction commited after 646.916µs
+1767263165945	Sync.Engine.Tabs	DEBUG	Transaction commited after 577.333µs
+1767263165948	Sync.Engine.Tabs	DEBUG	Transaction commited after 596.541µs
+1767263165950	Sync.Engine.Tabs	DEBUG	Transaction commited after 594.584µs
+1767263165953	Sync.Engine.Tabs	DEBUG	Transaction commited after 656.791µs
+1767263165955	Sync.Engine.Tabs	DEBUG	Transaction commited after 543.667µs
+1767263165957	Sync.Engine.Tabs	DEBUG	Transaction commited after 544.916µs
+1767263165960	Sync.Engine.Tabs	DEBUG	Transaction commited after 480.5µs
+1767263165962	Sync.Engine.Tabs	DEBUG	Transaction commited after 476.709µs
+1767263165964	Sync.Engine.Tabs	DEBUG	Transaction commited after 468.041µs
+1767263165968	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263165970	Sync.Engine.Tabs	DEBUG	Transaction commited after 586µs
+1767263165974	Sync.Engine.Tabs	DEBUG	Transaction commited after 609.584µs
+1767263165977	Sync.Engine.Tabs	DEBUG	Transaction commited after 610.417µs
+1767263165984	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.028625ms
+1767263165988	Sync.Engine.Tabs	DEBUG	Transaction commited after 688.791µs
+1767263165990	Sync.Engine.Tabs	DEBUG	Transaction commited after 637.208µs
+1767263166009	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.758041ms
+1767263166010	Sync.Engine.Tabs	DEBUG	Transaction commited after 553.209µs
+1767263166021	Sync.Engine.Tabs	DEBUG	Transaction commited after 2.269333ms
+1767263166023	Sync.Engine.Tabs	DEBUG	Transaction commited after 742.25µs
+1767263166032	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.959667ms
+1767263166033	Sync.Engine.Tabs	DEBUG	Transaction commited after 495.334µs
+1767263166035	Sync.Engine.Tabs	DEBUG	Transaction commited after 486.792µs
+1767263166037	Sync.Engine.Tabs	DEBUG	Transaction commited after 711.167µs
+1767263166056	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.942958ms
+1767263166058	Sync.Engine.Tabs	DEBUG	Transaction commited after 589.417µs
+1767263166061	Sync.Engine.Tabs	DEBUG	Transaction commited after 520.916µs
+1767263166065	Sync.Engine.Tabs	DEBUG	Transaction commited after 597.709µs
+1767263166070	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263166071	Sync.Engine.Tabs	DEBUG	Transaction commited after 620.167µs
+1767263166078	Sync.Engine.Tabs	DEBUG	Transaction commited after 550.458µs
+1767263166081	Sync.Engine.Tabs	DEBUG	Transaction commited after 652.666µs
+1767263166083	Sync.Engine.Tabs	DEBUG	Transaction commited after 575.333µs
+1767263166084	Sync.Engine.Tabs	DEBUG	Transaction commited after 486.5µs
+1767263166087	Sync.Engine.Tabs	DEBUG	Transaction commited after 717µs
+1767263166107	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.981291ms
+1767263166108	Sync.Engine.Tabs	DEBUG	Transaction commited after 537.041µs
+1767263166164	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.94475ms
+1767263166167	Sync.Engine.Tabs	DEBUG	Transaction commited after 793.375µs
+1767263166171	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.917µs
+1767263166174	Sync.Engine.Tabs	DEBUG	Transaction commited after 981.208µs
+1767263166176	Sync.Engine.Tabs	DEBUG	Transaction commited after 533.958µs
+1767263166181	Sync.Engine.Tabs	DEBUG	Transaction commited after 880.042µs
+1767263166183	Sync.Engine.Tabs	DEBUG	Transaction commited after 509.541µs
+1767263166186	Sync.Engine.Tabs	DEBUG	Transaction commited after 462.666µs
+1767263166188	Sync.Engine.Tabs	DEBUG	Transaction commited after 529.375µs
+1767263166191	Sync.Engine.Tabs	DEBUG	Transaction commited after 824.709µs
+1767263166194	Sync.Engine.Tabs	DEBUG	Transaction commited after 709.333µs
+1767263166195	Sync.Engine.Tabs	DEBUG	Transaction commited after 526.583µs
+1767263166198	Sync.Engine.Tabs	DEBUG	Transaction commited after 672.708µs
+1767263166200	Sync.Engine.Tabs	DEBUG	Transaction commited after 535.125µs
+1767263166201	Sync.Engine.Tabs	DEBUG	Transaction commited after 432.375µs
+1767263166205	Sync.Engine.Tabs	DEBUG	Transaction commited after 606.667µs
+1767263166207	Sync.Engine.Tabs	DEBUG	Transaction commited after 525.792µs
+1767263166217	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.887125ms
+1767263166219	Sync.Engine.Tabs	DEBUG	Transaction commited after 553.666µs
+1767263166221	Sync.Engine.Tabs	DEBUG	Transaction commited after 528.5µs
+1767263166224	Sync.Engine.Tabs	DEBUG	Transaction commited after 830.125µs
+1767263166227	Sync.Engine.Tabs	DEBUG	Transaction commited after 826.083µs
+1767263166229	Sync.Engine.Tabs	DEBUG	Transaction commited after 580.709µs
+1767263166231	Sync.Engine.Tabs	DEBUG	Transaction commited after 751.042µs
+1767263166234	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.193916ms
+1767263166236	Sync.Engine.Tabs	DEBUG	Transaction commited after 615.708µs
+1767263166239	Sync.Engine.Tabs	DEBUG	Transaction commited after 870.041µs
+1767263166244	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.194625ms
+1767263166246	Sync.Engine.Tabs	DEBUG	Transaction commited after 677.583µs
+1767263166248	Sync.Engine.Tabs	DEBUG	Transaction commited after 458.417µs
+1767263166251	Sync.Engine.Tabs	DEBUG	Transaction commited after 856.333µs
+1767263166253	Sync.Engine.Tabs	DEBUG	Transaction commited after 692µs
+1767263166255	Sync.Engine.Tabs	DEBUG	Transaction commited after 659.375µs
+1767263166261	Sync.Engine.Tabs	DEBUG	Transaction commited after 809.75µs
+1767263166263	Sync.Engine.Tabs	DEBUG	Transaction commited after 474.958µs
+1767263166269	Sync.Engine.Tabs	DEBUG	Transaction commited after 564.708µs
+1767263166281	Sync.Engine.Tabs	DEBUG	Transaction commited after 554.25µs
+1767263166282	Sync.Engine.Tabs	DEBUG	Transaction commited after 395.459µs
+1767263166284	Sync.Engine.Tabs	DEBUG	Transaction commited after 501.625µs
+1767263166286	Sync.Engine.Tabs	DEBUG	Transaction commited after 825.291µs
+1767263166288	Sync.Engine.Tabs	DEBUG	Transaction commited after 503µs
+1767263166289	Sync.Engine.Tabs	DEBUG	Transaction commited after 440.75µs
+1767263166291	Sync.Engine.Tabs	DEBUG	Transaction commited after 538.334µs
+1767263166293	Sync.Engine.Tabs	DEBUG	Transaction commited after 513.334µs
+1767263166295	Sync.Engine.Tabs	DEBUG	Transaction commited after 775.834µs
+1767263166297	Sync.Engine.Tabs	DEBUG	Transaction commited after 748.125µs
+1767263166299	Sync.Engine.Tabs	DEBUG	Transaction commited after 700µs
+1767263166301	Sync.Engine.Tabs	DEBUG	Transaction commited after 614.25µs
+1767263166303	Sync.Engine.Tabs	DEBUG	Transaction commited after 657.667µs
+1767263166305	Sync.Engine.Tabs	DEBUG	Transaction commited after 816.75µs
+1767263166307	Sync.Engine.Tabs	DEBUG	Transaction commited after 625.167µs
+1767263166308	Sync.Engine.Tabs	DEBUG	Transaction commited after 557.458µs
+1767263166310	Sync.Engine.Tabs	DEBUG	Transaction commited after 446µs
+1767263166311	Sync.Engine.Tabs	DEBUG	Transaction commited after 482.5µs
+1767263166312	Sync.Engine.Tabs	DEBUG	Transaction commited after 506µs
+1767263166314	Sync.Engine.Tabs	DEBUG	Transaction commited after 587.875µs
+1767263166316	Sync.Engine.Tabs	DEBUG	Transaction commited after 502.333µs
+1767263166318	Sync.Engine.Tabs	DEBUG	Transaction commited after 571.834µs
+1767263166320	Sync.Engine.Tabs	DEBUG	Transaction commited after 584.916µs
+1767263166322	Sync.Engine.Tabs	DEBUG	Transaction commited after 593.291µs
+1767263166323	Sync.Engine.Tabs	DEBUG	Transaction commited after 430.125µs
+1767263166325	Sync.Engine.Tabs	DEBUG	Transaction commited after 563.583µs
+1767263166327	Sync.Engine.Tabs	DEBUG	Transaction commited after 603.334µs
+1767263166346	Sync.Engine.Tabs	DEBUG	Transaction commited after 4.137708ms
+1767263166348	Sync.Engine.Tabs	DEBUG	Transaction commited after 548.25µs
+1767263166349	Sync.Engine.Tabs	DEBUG	Transaction commited after 562.959µs
+1767263166351	Sync.Engine.Tabs	DEBUG	Transaction commited after 609.5µs
+1767263166355	Sync.Engine.Tabs	DEBUG	Transaction commited after 983.334µs
+1767263166356	Sync.Engine.Tabs	DEBUG	Transaction commited after 473.959µs
+1767263166358	Sync.Engine.Tabs	DEBUG	Transaction commited after 562.042µs
+1767263166364	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.917708ms
+1767263166366	Sync.Engine.Tabs	DEBUG	Transaction commited after 604.833µs
+1767263166369	Sync.Engine.Tabs	DEBUG	Transaction commited after 715.916µs
+1767263166383	Sync.Engine.Tabs	DEBUG	Transaction commited after 3.090708ms
+1767263166386	Sync.Engine.Tabs	DEBUG	Transaction commited after 760.958µs
+1767263166387	Sync.Engine.Tabs	DEBUG	Transaction commited after 648.167µs
+1767263166392	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.072875ms
+1767263166393	Sync.Engine.Tabs	DEBUG	Transaction commited after 502.125µs
+1767263166413	Sync.Engine.Tabs	DEBUG	Transaction commited after 4.55125ms
+1767263166415	Sync.Engine.Tabs	DEBUG	Transaction commited after 503.167µs
+1767263166417	Sync.Engine.Tabs	DEBUG	Transaction commited after 732.708µs
+1767263166420	Sync.Engine.Tabs	DEBUG	Transaction commited after 825.667µs
+1767263166426	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263166427	Sync.Engine.Tabs	DEBUG	Transaction commited after 887.208µs
+1767263166430	Sync.Engine.Tabs	DEBUG	Transaction commited after 653.5µs
+1767263166432	Sync.Engine.Tabs	DEBUG	Transaction commited after 616.625µs
+1767263166434	Sync.Engine.Tabs	DEBUG	Transaction commited after 526µs
+1767263166437	Sync.Engine.Tabs	DEBUG	Transaction commited after 559.042µs
+1767263166439	Sync.Engine.Tabs	DEBUG	Transaction commited after 585.584µs
+1767263166441	Sync.Engine.Tabs	DEBUG	Transaction commited after 617.208µs
+1767263166442	Sync.Engine.Tabs	DEBUG	Transaction commited after 678.958µs
+1767263166446	Sync.Engine.Tabs	DEBUG	Transaction commited after 894.375µs
+1767263166448	Sync.Engine.Tabs	DEBUG	Transaction commited after 755.708µs
+1767263166450	Sync.Engine.Tabs	DEBUG	Transaction commited after 526.583µs
+1767263166458	Sync.Engine.Tabs	DEBUG	Transaction commited after 756.25µs
+1767263166460	Sync.Engine.Tabs	DEBUG	Transaction commited after 636.125µs
+1767263166463	Sync.Engine.Tabs	DEBUG	Transaction commited after 653.583µs
+1767263166464	Sync.Engine.Tabs	DEBUG	Transaction commited after 524.708µs
+1767263166466	Sync.Engine.Tabs	DEBUG	Transaction commited after 434.459µs
+1767263166467	Sync.Engine.Tabs	DEBUG	Transaction commited after 516.416µs
+1767263166470	Sync.Engine.Tabs	DEBUG	Transaction commited after 734.042µs
+1767263166473	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.006417ms
+1767263166478	Sync.Engine.Tabs	DEBUG	Transaction commited after 814.375µs
+1767263166480	Sync.Engine.Tabs	DEBUG	Transaction commited after 824.416µs
+1767263166482	Sync.Engine.Tabs	DEBUG	Transaction commited after 591.334µs
+1767263166483	Sync.Engine.Tabs	DEBUG	Transaction commited after 514.792µs
+1767263166486	Sync.Engine.Tabs	DEBUG	Transaction commited after 623.333µs
+1767263166488	Sync.Engine.Tabs	DEBUG	Transaction commited after 590.291µs
+1767263166489	Sync.Engine.Tabs	DEBUG	Transaction commited after 496.709µs
+1767263166492	Sync.Engine.Tabs	DEBUG	Transaction commited after 586.833µs
+1767263166499	Sync.Engine.Tabs	DEBUG	Transaction commited after 1.736792ms
+1767263166503	Sync.Engine.Tabs	DEBUG	Transaction commited after 629.959µs
+1767263166505	Sync.Engine.Tabs	DEBUG	Transaction commited after 668.042µs
+1767263166507	Sync.Engine.Tabs	DEBUG	Transaction commited after 516.916µs
+1767263166508	Sync.Engine.Tabs	DEBUG	Transaction commited after 861.208µs
+1767263166510	Sync.Engine.Tabs	DEBUG	Transaction commited after 466.208µs
+1767263166511	Sync.Engine.Tabs	DEBUG	Transaction commited after 550.958µs
+1767263166515	Sync.Engine.Passwords	INFO	Records: 1415 applied, 1415 successfully, 0 failed to apply, 0 newly failed to apply, 212 reconciled.
+1767263166515	Sync.Engine.Passwords	INFO	Uploading 1 outgoing records
+1767263166515	Sync.Engine.Tabs	DEBUG	Transaction commited after 816.708µs
+1767263166516	Sync.Engine.Passwords	INFO	Posting 1 records of 645 bytes with batch=true
+1767263166516	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263166516	Sync.Collection	DEBUG	POST Length: 645
+1767263166615	Sync.SyncScheduler	DEBUG	Global Score threshold hit, triggering sync.
+1767263166615	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20251231225543.desktop
+1767263166615	Sync.Service	INFO	Starting sync at 2026-01-01 02:26:06 in browser session IDoZo1uHLlzv
+1767263166615	Sync.Service	DEBUG	Exception calling anonymous function: LockException: Could not acquire lock. Label: "service.js: sync".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+_lockedSync@service.sys.mjs:1392:6
+sync/<@service.sys.mjs:1366:18
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1367:7
+1767263166615	Sync.Service	INFO	Cannot start sync: already syncing?
+1767263166656	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/passwords?batch=true&commit=true
+1767263166657	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263166758	Sync.Collection	DEBUG	DELETE success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/passwords?ids={553e98c3-e4e9-4934-bd11-353cb48aea26}
+1767263166758	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=passwords, subject=null
+1767263166758	Sync.Engine.Tabs	DEBUG	Updating last sync to 0
+1767263166759	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263166759	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263166759	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263166760	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263166837	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?full=1&limit=1000
+1767263166839	Sync.Engine.Tabs	INFO	inserting tab for device 1tBwL0onm0z3, last modified at 1767262903380
+1767263166839	Sync.Engine.Tabs	INFO	inserting tab for device FwAbmMidhvRG, last modified at 1767262188590
+1767263166839	Sync.Engine.Tabs	INFO	inserting tab for device QttiMNyb4E8x, last modified at 1762256369570
+1767263166839	Sync.Engine.Tabs	INFO	inserting tab for device ct9q33Dq-kxE, last modified at 1762099741790
+1767263166839	Sync.Engine.Tabs	INFO	inserting tab for device qpRnZmNOPSiA, last modified at 1762254292080
+1767263166840	Sync.Engine.Tabs	INFO	deleted 0 pending tab closures because they were not in the new tabs
+1767263166840	Sync.Engine.Tabs	INFO	deleted 0 records because they timed out
+1767263166840	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767262903.38
+1767263166841	Sync.Engine.Tabs	INFO	Records: 5 applied, 5 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1767263166841	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263166841	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263166842	Sync.Engine.Tabs	INFO	Posting 1 records of 1623 bytes with batch=true
+1767263166842	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263166842	Sync.Collection	DEBUG	POST Length: 1623
+1767263166960	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263166961	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263166961	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263166.9
+1767263166961	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263166.9
+1767263166962	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=tabs, subject=null
+1767263166962	Sync.Engine.Bookmarks	DEBUG	Checking if server sync ID nBNG8UUoq_or matches existing
+1767263166963	Sync.Engine.Bookmarks.BookmarkSyncUtils	INFO	Taking new bookmarks sync ID: {"newSyncId":"nBNG8UUoq_or"}
+1767263166964	Sync.Engine.Bookmarks.Mirror	INFO	Sync ID changed from  to nBNG8UUoq_or; resetting mirror
+1767263166967	Sync.Engine.Bookmarks	DEBUG	Bookmarks backup starting
+1767263166970	Sync.Engine.Bookmarks	DEBUG	Bookmarks backup done
+1767263166970	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263167124	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263167722	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000
+1767263167725	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263168132	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=1000
+1767263168133	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263168643	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=2000
+1767263168647	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263169155	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=3000
+1767263169156	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263169567	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=4000
+1767263169568	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263169995	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=5000
+1767263169995	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263170488	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=6000
+1767263170491	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263170902	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=7000
+1767263170905	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263170975	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263166.9
+1767263170975	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263170975	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263170975	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263170975	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263170976	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263170976	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263170977	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263170977	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263170977	Sync.Collection	DEBUG	POST Length: 1559
+1767263171109	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263171110	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263171110	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263171.04
+1767263171110	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263171341	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=8000
+1767263171344	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263171692	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=9000
+1767263171695	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263172228	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=10000
+1767263172230	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263172737	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=11000
+1767263172739	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263173162	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=12000
+1767263173162	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263173661	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=13000
+1767263173662	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263174155	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=14000
+1767263174157	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263174582	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=15000
+1767263174584	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263175095	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=16000
+1767263175097	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263175506	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=17000
+1767263175508	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263176017	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=18000
+1767263176019	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263176456	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=19000
+1767263176458	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263176835	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=20000
+1767263176836	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263177348	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=21000
+1767263177349	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263177963	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=22000
+1767263177964	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263178422	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=23000
+1767263178424	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263178937	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=24000
+1767263178938	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263179398	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=25000
+1767263179400	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263179865	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=26000
+1767263179868	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263180270	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=27000
+1767263180272	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263180980	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=28000
+1767263180982	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263181393	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=29000
+1767263181395	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263181829	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=30000
+1767263181830	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263182312	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263182316	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263182674	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=31000
+1767263182676	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263183744	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=32000
+1767263183746	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263184206	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=33000
+1767263184211	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263184617	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=34000
+1767263184618	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263185051	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=35000
+1767263185053	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263185541	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=36000
+1767263185543	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263186031	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=37000
+1767263186031	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263186481	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=38000
+1767263186482	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263187033	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=39000
+1767263187034	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263187401	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263171.04
+1767263187401	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263187401	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263187401	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263187401	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263187402	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263187402	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263187402	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263187402	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263187403	Sync.Collection	DEBUG	POST Length: 1559
+1767263187419	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=40000
+1767263187424	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263187508	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263187508	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263187508	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263187.46
+1767263187508	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263187883	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=41000
+1767263187884	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263188408	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=42000
+1767263188410	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263189123	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=43000
+1767263189125	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263189897	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=44000
+1767263189899	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263190454	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=45000
+1767263190456	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263191171	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=46000
+1767263191172	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263191942	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=47000
+1767263191947	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263192400	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=48000
+1767263192401	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263192877	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=49000
+1767263192878	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263193401	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=50000
+1767263193403	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263193959	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=51000
+1767263193960	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263194491	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263194495	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263194501	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263194732	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=52000
+1767263194733	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263195265	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=53000
+1767263195268	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263195695	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=54000
+1767263195697	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263196104	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=55000
+1767263196105	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263196711	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=56000
+1767263196711	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263197507	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=57000
+1767263197511	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263198194	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=58000
+1767263198197	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263198878	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=59000
+1767263198879	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263198922	FirefoxAccounts	DEBUG	CommandQueue shutdown is flushing the queue with a timer=false
+1767263198936	Sync.Collection	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=60000 failed: [Exception... "The connection was established, but no data was ever received"  nsresult: "0x804b0014 (NS_ERROR_NET_RESET)"  location: "<unknown>"  data: no] No traceback available
+1767263198936	Sync.Engine.Bookmarks.BookmarkSyncUtils	DEBUG	pushChanges: Processed change records: {"weak":0,"skipped":0,"updated":0}
+1767263198936	Sync.Engine.Bookmarks	ERROR	Bookmark sync failed, 1767263198.936s elapsed since last run; running Places maintenance
+1767263198937	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1767263198942	Sync.Telemetry	DEBUG	recording event: {"object":"maintenance","method":"run","value":"bookmarks"}
+1767263198942	Sync.Status	DEBUG	Status.sync: success.sync => error.login.reason.network
+1767263198942	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed
+1767263198942	Sync.Status	DEBUG	Status for engine bookmarks: error.engine.reason.unknown_fail
+1767263198942	Sync.Status	DEBUG	Status.service: error.sync.failed => error.sync.failed_partial
+1767263198942	Sync.ErrorHandler	DEBUG	bookmarks failed: [Exception... "The connection was established, but no data was ever received"  nsresult: "0x804b0014 (NS_ERROR_NET_RESET)"  location: "<unknown>"  data: no] No traceback available
+1767263198942	Sync.Status	DEBUG	Status for engine addons: error.engine.reason.unknown_fail
+1767263198942	Sync.Status	DEBUG	Status.service: error.sync.failed_partial => error.sync.failed_partial
+1767263198942	Sync.ErrorHandler	DEBUG	addons was interrupted due to the application shutting down
+1767263198942	Sync.Synchronizer	INFO	addons was interrupted by shutdown; no other engines will sync
+1767263198942	Sync.Synchronizer	INFO	Aborting sync for failure in addons
+1767263198942	Sync.Doctor	INFO	Skipping check of prefs - disabled via preferences
+1767263198942	Sync.Doctor	INFO	Skipping validation of passwords: Probability threshold not met
+1767263198942	Sync.Doctor	INFO	Skipping check of tabs - disabled via preferences
+1767263198943	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263198943	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/collection_counts failed: [Exception... "Component is not available"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-sync/resource.sys.mjs :: _doRequest :: line 172"  data: no] Stack trace: _doRequest()@resource://services-sync/resource.sys.mjs:172
+observe()@resource://gre/modules/AsyncShutdown.sys.mjs:570
+1767263198943	Sync.Doctor	ERROR	Caught error when fetching counts: [Exception... "Component is not available"  nsresult: "0x80040111 (NS_ERROR_NOT_AVAILABLE)"  location: "JS frame :: resource://services-sync/resource.sys.mjs :: _doRequest :: line 172"  data: no] Stack trace: _doRequest()@resource://services-sync/resource.sys.mjs:172
+observe()@resource://gre/modules/AsyncShutdown.sys.mjs:570
+1767263198943	Sync.Doctor	WARN	engine.getValidator returned null for bookmarks but the pref that controls validation is enabled.
+1767263198943	Sync.Synchronizer	INFO	Sync completed at 2026-01-01 02:26:38 after 37.20 secs.
+1767263198943	Sync.Declined	DEBUG	Handling remote declined: []
+1767263198943	Sync.Declined	DEBUG	Handling local declined: []
+1767263198943	Sync.Declined	DEBUG	Declined changed? false
+1767263198943	Sync.Service	INFO	No change to declined engines. Not reuploading meta/global.
+1767263198943	Sync.ErrorHandler	ERROR	Some engines did not sync correctly.
+1767263198943	Sync.SyncScheduler	DEBUG	Next sync in 90000 ms. (why=schedule)

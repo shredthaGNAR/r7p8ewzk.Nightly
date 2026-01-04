@@ -1,0 +1,176 @@
+// ==UserScript==
+// @name         YouTube UnScuffed Ad Block
+// @namespace    https://kapifrost.github.io
+// @version      1.7
+// @description  Previously an addon turned into a full ad blocker. YouTube doesn't detect this sort of shenanigans.
+// @author       kapifrost
+// @match        https://www.youtube.com/*
+// @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
+// @grant        none
+// @run-at       document-start
+// @downloadURL https://update.greasyfork.org/scripts/496094/YouTube%20UnScuffed%20Ad%20Block.user.js
+// @updateURL https://update.greasyfork.org/scripts/496094/YouTube%20UnScuffed%20Ad%20Block.meta.js
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    const retryDuration = 500;
+    const adNextStage1DelayDuration = 300; // for the last 40 minutes ive been begging youtube for ads and its driving me insane please lmk if these the right numbers
+    const adNextStage2DelayDuration = 500; // yt only puts 1 preroll per minute so ive been constantly reloading fml
+    //const adNextStage3DelayDuration = 2800; // im dying please send help im not gonna adjust these any more unless it actually stop working
+    const adCheckDuration = 1000;
+    let intervalsToCleared = [];
+
+    function log(message, color = 'ffffff', logStyle = 'font-family: system-ui; font-size: 14px;') {
+        console.log(`%c   %c[ytusab] %c${message}`,
+                    // the icon in front of the logs
+                    `font-size: 15px; background-image: url("data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABILAAASCwAAAAAAAAAAAAD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8AAAD/EAAA/0AAAP9AAAD/cAAA/4AAAP+AAAD/gAAA/4AAAP+AAAD/QAAA/0AAAP8Q////AP///wD///8AAAD/YAAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA/2D///8AAAD/MAAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD/MAAA/1AAAP//AAD//wAA//8AAP//AAD//wAA//8QEP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA/2AAAP+AAAD//wAA//8AAP//AAD//wAA//8AAP//4OD//1BQ//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP+AAAD/gAAA//8AAP//AAD//wAA//8AAP//AAD/////////////wMD//yAg//8AAP//AAD//wAA//8AAP//AAD/gAAA/4AAAP//AAD//wAA//8AAP//AAD//wAA/////////////7Cw//8gIP//AAD//wAA//8AAP//AAD//wAA/4AAAP+AAAD//wAA//8AAP//AAD//wAA//8AAP//4OD//0BA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP+AAAD/UAAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD/YAAA/zAAAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA/zD///8AAAD/YAAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA/2D///8A////AP///wAAAP8QAAD/QAAA/0AAAP+AAAD/gAAA/4AAAP+AAAD/gAAA/4AAAP9AAAD/QAAA/xD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A////AP///wD///8A//8AAP//AADAAwAAgAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAEAAMADAAD//wAA//8AAA=="); background-repeat: no-repeat; background-position: center;`,
+                    // the [ytusab]
+                    `font-weight: bolder; color: #DE3C4B; ${logStyle}`,
+                    // the {message}
+                    `font-weight: normal; color: #${color}; ${logStyle}`)
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+        let oldURL = '';
+
+        function checkUrlChange() {
+            if (oldURL !== window.location.href) {
+                log('url changed');
+                oldURL = window.location.href;
+                // if the url is changed then clear all of the intervals that i set on the previous page
+                intervalsToCleared.forEach(i => {
+                    clearInterval(i);
+                });
+                findVideo();
+            }
+        };
+
+        function findVideo() {
+            if (window.location.pathname !== '/watch') {
+                return null;
+            }
+            const video = document.querySelector('video');
+            // try to find the main video element of youtube. they only have one of these... usually... except for sometimes when the videos preview or some goofy banner ad.
+            if (video) {
+                log('video found');
+                setTimeout(function() {
+                    log('finding ad module');
+                    findAdModule(video);
+                }, retryDuration);
+            } else {
+                // try again
+                setTimeout(findVideo, retryDuration);
+            }
+        };
+
+        function findAdModule(video) {
+            const adModule = video.parentElement?.parentElement?.querySelector('div.video-ads.ytp-ad-module');
+            // if the ad module has children it means an ad is playing
+            if (adModule) {
+                log('video ad module found');
+                // go to the ad skipper
+                videoAdCheckerSkip(video, adModule);
+            } else {
+                // try again
+                setTimeout(() => findAdModule(video), retryDuration);
+            }
+        };
+
+        function videoAdCheckerSkip(video, adModule) {
+            function checkAds() {
+                if (adModule.children.length > 0 && !Number.isNaN(video.duration)) {
+                    log('ad detected and skipped');
+                    // set the time of the ad video to the max time, skipping the ad
+                    //debugger;
+                    // after a few iterations, i have found that we need to delay the actions each by a few milliseconds just to get youtube to think we legit (we aint legit)!!!
+                    // i tampered with the time. i think i got the minimum, if i dont lmk
+                    setTimeout(function() {
+                        video.pause();
+                        setTimeout(function() {
+                            video.currentTime = Math.floor(video.duration) - 0.15;
+                            /*setTimeout(function() {
+                                let skipButton = document.body.querySelector('button.ytp-skip-ad-button');
+                                console.log(skipButton);
+                                if (skipButton) {
+                                    skipButton.click(); // sorry you have to skip it yourself yt get sussy wussy of this command
+                                } else {
+                                    video.play();
+                                }
+                            }, adNextStage3DelayDuration)*/
+                        }, adNextStage2DelayDuration);
+                    }, adNextStage1DelayDuration);
+                    window.run = function() {
+                        video.currentTime = Math.floor(video.duration);
+                    };
+                    let skip = document.querySelector('div.ytp-ad-skip-button-text');
+                    if (skip && !skip.done) {
+                        skip.done = true;
+                        setTimeout(function() {
+                            log('clicking skip button for after screen');
+                            // if the ad has an end screen then click the skip button after a bit of time. if this isn't here then the next ad plays automatically.
+                            skip.click();
+                        }, 100);
+                    }
+                } else {
+                    log('NO ad detected');
+                }
+            }
+
+            // child list change detector
+            const observer = new MutationObserver((mutationsList) => {
+                for (let mutation of mutationsList) {
+                    if (mutation.type === 'childList') {
+                        checkAds();
+                    }
+                }
+            });
+            observer.observe(adModule, { childList: true });
+            checkAds();
+        }
+
+        // check url change since youtube doesn't reload the page after redirecting
+        const obs = new MutationObserver(checkUrlChange);
+        obs.observe(document.body, { childList: true });
+
+        checkUrlChange();
+    });
+
+    setInterval(function() {
+        // check and remove all ads on page as elements. doesnt matter if its on the same pages so this never gets cleared
+        document.querySelectorAll('ytd-ad-slot-renderer, div#companion').forEach(ad => {
+            if (!ad.compledted) {
+                ad.compledted = true;
+                switch(ad.tagName) {
+                    case 'YTD-AD-SLOT-RENDERER':
+                        switch(ad.parentElement.id) {
+                            case 'content': // youtube homepage
+                                ad.parentElement.parentElement.style.display = 'none';
+                                break;
+                            case 'contents': // youtube video sidebar
+                                //ad.style.display = 'none';
+                                ad.remove();
+                                break;
+                        }
+                        //ad.parentElement.parentElement.style.display = 'none';
+                        break;
+                    default:
+                        ad.style.display = 'none';
+                        break;
+                }
+            }
+        });
+    }, retryDuration);
+
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Shift' && event.location === KeyboardEvent.DOM_KEY_LOCATION_RIGHT) {
+            let skipButton = document.body.querySelector('button.ytp-skip-ad-button');
+            if (skipButton) {
+                skipButton.click();
+            } else {
+                document.querySelector('video').play();
+            }
+        }
+    });
+})();

@@ -1,0 +1,19 @@
+// ==UserScript==
+// @name         Chat Limit bypass to Free GPT-4/GPT-3.5 Providers
+// @version      1.1
+// @license MIT
+// @description  Simple script to clear local storage for the Chat website for unlimited use.
+// @author       Pro-Fessional
+// @match        *://chat.forefront.ai/*
+// @match        *://liaobots.com/*
+// @match        *://chat-gpt.org/*
+// @grant        none
+// @run-at       document-start
+// @namespace https://greasyfork.org/users/1090501
+// ==/UserScript==
+
+(function () {
+    'use strict';
+    localStorage.clear();
+     sessionStorage.clear();
+})();

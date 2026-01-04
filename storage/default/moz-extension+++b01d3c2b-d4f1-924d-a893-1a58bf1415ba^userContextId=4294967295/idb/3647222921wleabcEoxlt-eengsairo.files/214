@@ -1,0 +1,16 @@
+// ==UserScript==
+// @name         Normal G-mail Inbox
+// @version      1.1
+// @description  Change that useless side-bar back to a normal list.
+// @match        https://mail.google.com/*
+// @icon         https://www.google.com/s2/favicons?sz=64&domain=google.com
+// @grant        none
+// @license      MIT
+// @namespace    Change G-mail Inbox back to normal automatically
+// ==/UserScript==
+const checkElements = setInterval(function () {
+	if (document.getElementById('loading').style  !== null) {
+		document.getElementsByClassName('no')[1].children[0].className = 'nh oy8Mbf nn aeN bbZ bym';
+        clearInterval(checkElements);
+	}
+}, 500);

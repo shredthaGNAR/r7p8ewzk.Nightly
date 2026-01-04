@@ -1,0 +1,23 @@
+1767262937460	SessionStore	DEBUG	Can't read session file which doesn't exist: clean
+1767262937477	SessionStore	DEBUG	Can't read session file which doesn't exist: recovery
+1767262937493	SessionStore	DEBUG	Can't read session file which doesn't exist: recoveryBackup
+1767262937494	SessionStore	DEBUG	Can't read session file which doesn't exist: cleanBackup
+1767262937495	SessionStore	DEBUG	Can't read session file which doesn't exist: clean
+1767262937508	SessionStore	DEBUG	Can't read session file which doesn't exist: recovery
+1767262937537	SessionStore	DEBUG	Can't read session file which doesn't exist: recoveryBackup
+1767262937560	SessionStore	DEBUG	Can't read session file which doesn't exist: cleanBackup
+1767262937560	SessionStore	WARN	No readable session files found to restore, starting with empty session
+1767262937560	SessionStore	DEBUG	Completed SessionFile.read() with result.origin: empty
+1767262937560	SessionStore	DEBUG	No valid session found
+1767262937822	SessionStore	DEBUG	initSession willRestore: false, SessionStartup.sessionType: 0
+1767262937983	SessionStore.LogManager	DEBUG	Flushing file log
+1767262937987	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766398937987
+1767262937988	SessionStore.LogManager	DEBUG	Done deleting files.
+1767262951700	SessionStore	DEBUG	onQuitApplicationGranted, shutdown of 1 windows will be sync? false
+1767262951941	SessionStore	DEBUG	Last session save attempt: 1767262951700ms ago
+1767262951946	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767262951995	SessionStore	DEBUG	SessionSave run called during shutdown
+1767262951996	SessionStore	DEBUG	SessionSaver writing state during shutdown
+1767262952002	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767262952006	SessionStore	DEBUG	SessionWriter.write wrote 11649 bytes in 2ms
+1767262952007	SessionStore	DEBUG	SessionSaver sessionstore-state-write-complete during shutdown

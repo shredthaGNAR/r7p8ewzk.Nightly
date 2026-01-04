@@ -1,0 +1,135 @@
+// ==UserScript==
+// @name         Youtube Sort & Filter Playlists When Saving Video
+// @version      2022.09.23.1
+// @namespace    https://gist.github.com/CaptainJack0404
+// @description  When saving a video to a playlist, 1) add a button to sort the list alphabetically and 2) add a filter textbox to filter the list by title
+// @author       CaptainJack0404
+// @match        *://*.youtube.com/*
+// @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
+// @require      https://code.jquery.com/jquery-3.6.1.min.js
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    var isPlaylistSorted = false;
+
+    function alterPopupTitleBar() {
+        var selectorPlayListMenuHeaderTitle = 'ytd-add-to-playlist-renderer > #header > #title';
+        var selectorPlayListFilterInput = selectorPlayListMenuHeaderTitle + ' .filter_save_to';
+        var selectorPlayListSortButton = selectorPlayListMenuHeaderTitle + ' #sort_save_to';
+
+        // run until it detects the title and can insert the sort and filter controls
+        var interval2 = setInterval(function(){
+            if($(selectorPlayListMenuHeaderTitle).length){
+                // We found the popup dialog, now stop the timer
+                clearInterval(interval2);
+
+                // Add the sort button and filter textbox
+                $(selectorPlayListMenuHeaderTitle).css('width','300px');
+                $(selectorPlayListMenuHeaderTitle).append(
+                    // Span that holds both the Sort button and Filter textbox
+                    $('<span style="margin-left: 10px">').append(
+                        // Sort button
+                        $('<button id="sort_save_to" style="background: #f8f8f8; border: 1px solid rgb(211,211,211); border-radius: 2px; color: #000; padding: 8px 16px; margin-right: 16px;">A-Z ↓</button>')
+                    ).append(
+                        // Filter textbox
+                        $('<input type="text" class="filter_save_to" style="background: #ffffff; color: #111111; padding: 8px 16px; border: 1px solid rgb(211,211,211); border-radius: 2px; width: 30%;" />')
+                    )
+                );
+
+                // Filter Textbox Input event handler
+                if($(selectorPlayListFilterInput).length){
+                    $(selectorPlayListFilterInput).on('keyup', function(e){
+                        keyupSearch(e);
+                    })
+                }
+
+                // Sort Button event handler
+                if($(selectorPlayListSortButton).length){
+                    $(selectorPlayListSortButton).on('click', function(e){
+                        var elPlayList = document.querySelector("#playlists.ytd-add-to-playlist-renderer");
+                        elPlayList.style.display = "flex";
+                        elPlayList.style.flexDirection = "column";
+
+                        if (!isPlaylistSorted) {
+                            // sort the list
+                            var arr = Array();
+                            document.querySelectorAll("#playlists yt-formatted-string").forEach(function(item){
+                                arr.push(item.innerHTML);
+                            })
+                            let filtered = arr.filter(function(item){
+                                return item!='<!--css-build:shady-->'
+                            })
+                            filtered.sort().forEach(function(sort1, sortedIndex){
+                                document.querySelectorAll("#playlists yt-formatted-string").forEach(function(elPlaylistName, index){
+                                    if(sort1==elPlaylistName.innerHTML){
+                                        var elPlaylistItem = elPlaylistName.closest("ytd-playlist-add-to-option-renderer");
+                                        var originalSortOrder = index;
+                                        $(elPlaylistItem).attr('data-origOrder', originalSortOrder); // store the original sort order so we can undo the sort operation
+                                        elPlaylistItem.style.order = sortedIndex+1; // new sort order
+                                    }
+                                })
+                            })
+                            document.querySelector("ytd-playlist-add-to-option-renderer.style-scope.ytd-add-to-playlist-renderer:last-child").style.marginBottom = '16px';
+
+                            isPlaylistSorted = true;
+                            $(selectorPlayListSortButton).css('background', '#88d988'); //bdbdbd
+
+                        } else {
+                            // unsort the list
+                            document.querySelectorAll("#playlists yt-formatted-string").forEach(function(elPlaylistName){
+                                var elPlaylistItem = elPlaylistName.closest("ytd-playlist-add-to-option-renderer");
+                                var originalSortOrder = $(elPlaylistItem).attr('data-origOrder');
+                                elPlaylistItem.style.order = originalSortOrder; // new sort order
+                            })
+                            document.querySelector("ytd-playlist-add-to-option-renderer.style-scope.ytd-add-to-playlist-renderer:last-child").style.marginBottom = '16px';
+
+                            isPlaylistSorted = false;
+                            $(selectorPlayListSortButton).css('background', '#f8f8f8');
+                        }
+                    })
+                }
+            }
+        }, 500);
+    }
+
+    // Handles filter textbox input (immediate filter on each keyup)
+    function keyupSearch(e){
+        var arr = Array();
+        var elPlayList = document.querySelector("#playlists.ytd-add-to-playlist-renderer");
+        elPlayList.style.display = "flex";
+        elPlayList.style.flexDirection = "column";
+        // Get each Playlist element
+        document.querySelectorAll("#playlists yt-formatted-string").forEach(function(item){
+            arr.push(item.innerHTML);
+        })
+        // Filter the junk out of the playlist element array
+        let filtered = arr.filter(function(item){
+            return (item!='<!--css-build:shady-->' && item.toLowerCase().includes(e.target.value.toLowerCase()))
+        })
+        document.querySelectorAll("#playlists.ytd-add-to-playlist-renderer #label").forEach(function(el1, index){
+            // Get main element wrapper for the current playlist and hide it
+            el1.closest("ytd-playlist-add-to-option-renderer.ytd-add-to-playlist-renderer").style.display = "none";
+            // Check to see if playlist is in the filtered array and if so then show it
+            filtered.forEach(function(item) {
+                if(el1.innerHTML == item)
+                {
+                    // Get main element wrapper for the current playlist and show it
+                    el1.closest("ytd-playlist-add-to-option-renderer.ytd-add-to-playlist-renderer").style.display = "block";
+                }
+            });
+        })
+        document.querySelector("ytd-playlist-add-to-option-renderer.style-scope.ytd-add-to-playlist-renderer:last-child").style.marginBottom = '16px';
+    }
+
+    // run this interval to check for popup menu until it is found (once every 1 sec), then cancel the interval and slap in the keyupSearch listener
+    var intervalWaitForPlaylistMenuPopup = setInterval(function(){
+        if($('ytd-popup-container > tp-yt-paper-dialog > ytd-add-to-playlist-renderer').length){
+            clearInterval(intervalWaitForPlaylistMenuPopup);
+            alterPopupTitleBar();
+        }
+    }, 1000);
+
+})();

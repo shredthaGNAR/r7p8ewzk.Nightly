@@ -1,0 +1,46 @@
+// ==UserScript==
+// @name         Go Fuck Off YouTube Shorts
+// @namespace    http://tampermonkey.net/
+// @version      0.1
+// @description  try to take over the world!
+// @author       You
+// @include        https://www.youtube.com*
+// @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
+// @grant        none
+// ==/UserScript==
+
+function removeShortsCards() {
+  let id;
+
+  function getCards() {
+    const cards = [...document.querySelectorAll("ytd-grid-video-renderer")];
+    return cards.filter(c => c.innerHTML.includes('overlay-style="SHORTS"'))
+  }
+
+  function fn() {
+    for (const e of getCards()) e.remove();
+  }
+
+  window.onload = () => fn();
+
+  window.onscroll = () => {
+    clearTimeout(id);
+    id = setTimeout(fn, 30);
+  }
+
+  fn()
+
+  const interval = setInterval(function() {
+    fn();
+  }, 50)
+
+  setTimeout(function() {
+    clearInterval(interval)
+  }, 3000);
+}
+
+(function() {
+  'use strict';
+
+  removeShortsCards()
+})();

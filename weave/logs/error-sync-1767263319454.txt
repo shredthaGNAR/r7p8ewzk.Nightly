@@ -1,0 +1,701 @@
+1767263200539	FirefoxAccounts	TRACE	initializing new storage manager
+1767263200539	FirefoxAccounts	TRACE	starting fetch of json user data
+1767263200542	FirefoxAccounts	TRACE	finished fetch of json user data - took: 3
+1767263200542	FirefoxAccounts	DEBUG	reading secure storage with existing: []
+1767263200542	FirefoxAccounts	TRACE	starting fetch of user data from the login manager
+1767263200556	FirefoxAccounts	DEBUG	secure read fetched items: ["scopedKeys"]
+1767263200556	FirefoxAccounts	TRACE	initializing of new storage manager done
+1767263200557	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Initialized
+1767263200557	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1767263200557	FirefoxAccounts	DEBUG	getOAuthToken enter
+1767263200557	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1767263200557	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1767263200557	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1767263200785	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1767263200856	FirefoxAccounts	DEBUG	FxAccountsWebChannel registered: account_updates with origin https://accounts.firefox.com
+1767263200939	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263200942	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1767263200951	Sync.Status	INFO	Resetting Status.
+1767263200951	Sync.Status	DEBUG	Status.service: undefined => success.status_ok
+1767263200951	Sync.SyncScheduler	TRACE	Setting SyncScheduler policy values to defaults.
+1767263200951	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1767263200951	Sync.Service	INFO	Loading Weave 1.150.0
+1767263200951	Sync.Engine.Clients	DEBUG	Engine constructed
+1767263200951	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1767263200953	Sync.Engine.Addons	DEBUG	Engine constructed
+1767263200954	Sync.Engine.Addons	DEBUG	SyncEngine initialized: addons
+1767263200954	Sync.AddonsReconciler	DEBUG	No data seen in loaded file: addonsreconciler
+1767263200955	Sync.Engine.Passwords	DEBUG	Engine constructed
+1767263200955	Sync.Engine.Passwords	DEBUG	SyncEngine initialized: passwords
+1767263200955	Sync.Engine.Prefs	DEBUG	Engine constructed
+1767263200956	Sync.Engine.Prefs	DEBUG	SyncEngine initialized: prefs
+1767263200956	Sync.Engine.Bookmarks	DEBUG	Engine constructed
+1767263200956	Sync.Engine.Bookmarks	DEBUG	SyncEngine initialized: bookmarks
+1767263200957	Sync.Engine.Forms	DEBUG	Engine constructed
+1767263200958	Sync.Engine.Forms	DEBUG	SyncEngine initialized: forms
+1767263200959	Sync.Engine.History	DEBUG	Engine constructed
+1767263200962	Sync.Engine.History	DEBUG	SyncEngine initialized: history
+1767263200963	Sync.Engine.Tabs	DEBUG	Engine constructed
+1767263200963	Sync.Engine.Tabs	DEBUG	SyncEngine initialized: tabs
+1767263200964	Sync.Engine.Tabs	INFO	Got a bridged engine!
+1767263200965	Sync.Engine.Addresses	DEBUG	Engine constructed
+1767263200968	Sync.Engine.Addresses	DEBUG	SyncEngine initialized: addresses
+1767263200968	Sync.Engine.CreditCards	DEBUG	Engine constructed
+1767263200970	Sync.Engine.CreditCards	DEBUG	SyncEngine initialized: creditcards
+1767263200970	Sync.Engine.Extension-Storage	DEBUG	Engine constructed
+1767263200970	Sync.Engine.Extension-Storage	DEBUG	SyncEngine initialized: extension-storage
+1767263200971	Sync.Engine.Tabs	DEBUG	webext storage db: opening database
+1767263200971	Sync.Engine.Tabs	DEBUG	webext storage db: checking if initialization is necessary
+1767263200972	Sync.Engine.Tabs	DEBUG	webext storage db: preparing
+1767263200972	Sync.Engine.Tabs	DEBUG	webext storage db: finishing writable database open
+1767263200972	Sync.Engine.Tabs	DEBUG	webext storage db: database open successful
+1767263200972	Sync.Engine.Extension-Storage	INFO	Got a bridged engine!
+1767263200972	Sync.Service	INFO	Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:148.0) Gecko/20100101 Firefox/148.0
+1767263200973	Sync.AddonsReconciler	INFO	Registering as Add-on Manager listener.
+1767263200973	Sync.AddonsReconciler	DEBUG	Adding change listener.
+1767263200973	Sync.Engine.History.Tracker	INFO	Adding Places observer.
+1767263200974	FirefoxAccounts	TRACE	Command queue observer created
+1767263200974	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263200974	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263200974	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263200979	FirefoxAccounts	INFO	fetching updated device list
+1767263200983	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20251231225543.desktop
+1767263200983	Sync.Service	INFO	Starting sync at 2026-01-01 02:26:40 in browser session eDqj-CUD1nnC
+1767263200983	Sync.Service	DEBUG	In sync: should login.
+1767263200983	Sync.Service	INFO	User logged in successfully - verifying login.
+1767263200983	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263200983	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState already has (or can fetch) sync keys
+1767263200983	Sync.Status	DEBUG	Status.login: success.login => success.status_ok
+1767263200983	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1767263200983	Sync.Service	DEBUG	Fetching unlocked auth state returned success.status_ok
+1767263200983	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263200983	Sync.SyncAuthManager	INFO	Getting sync key
+1767263200983	FirefoxAccounts	DEBUG	getOAuthToken enter
+1767263200983	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1767263200983	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1767263200983	Sync.SyncAuthManager	INFO	Getting a sync token from: https://token.services.mozilla.com/1.0/sync/1.5
+1767263200983	Sync.SyncAuthManager	DEBUG	Getting a token using OAuth
+1767263200983	Services.Common.TokenServerClient	DEBUG	Beginning OAuth token exchange: https://token.services.mozilla.com/1.0/sync/1.5
+1767263200984	Services.Common.RESTRequest	DEBUG	GET request to https://token.services.mozilla.com/1.0/sync/1.5
+1767263200985	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1767263200985	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1765448800980
+1767263200986	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263200986	FirefoxAccounts	INFO	Already fetching device list, return existing promise
+1767263200987	Services.Common.RESTRequest	DEBUG	GET request to https://api.accounts.firefox.com/v1/account/attached_clients
+1767263201044	Sync.Engine.Tabs	DEBUG	suggest db: opening database
+1767263201044	Sync.Engine.Tabs	DEBUG	suggest db: checking if initialization is necessary
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: preparing
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: finishing writable database open
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: database open successful
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: opening database
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: checking if initialization is necessary
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: preparing
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: finishing readonly database open
+1767263201045	Sync.Engine.Tabs	DEBUG	suggest db: database open successful
+1767263201046	Sync.Engine.Tabs	DEBUG	remote_settings: opening database
+1767263201046	Sync.Engine.Tabs	DEBUG	remote_settings: checking if initialization is necessary
+1767263201050	Sync.Engine.Tabs	DEBUG	remote_settings: preparing
+1767263201050	Sync.Engine.Tabs	DEBUG	remote_settings: finishing writable database open
+1767263201050	Sync.Engine.Tabs	DEBUG	remote_settings: database open successful
+1767263201053	Sync.Engine.Tabs	DEBUG	remote_settings: opening database
+1767263201053	Sync.Engine.Tabs	DEBUG	remote_settings: checking if initialization is necessary
+1767263201054	Sync.Engine.Tabs	DEBUG	remote_settings: preparing
+1767263201054	Sync.Engine.Tabs	DEBUG	remote_settings: finishing writable database open
+1767263201054	Sync.Engine.Tabs	DEBUG	remote_settings: database open successful
+1767263201132	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1767263201132	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1767263201132	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -132
+1767263201162	Services.Common.RESTRequest	DEBUG	GET https://token.services.mozilla.com/1.0/sync/1.5 200
+1767263201162	Services.Common.TokenServerClient	DEBUG	Got token response: 200
+1767263201163	Services.Common.TokenServerClient	DEBUG	Successful token response
+1767263201163	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for undefined
+1767263201163	Sync.Status	DEBUG	Status.login: success.status_ok => success.login
+1767263201163	Sync.Status	DEBUG	Status.service: error.login.failed => success.status_ok
+1767263201163	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263201163	Sync.SyncAuthManager	DEBUG	_findCluster returning https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263201163	Sync.SyncAuthManager	DEBUG	Cluster value = https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263201163	Sync.SyncAuthManager	DEBUG	Setting cluster to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263201163	Sync.Service	DEBUG	Caching URLs under storage user base: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263201163	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201163	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263201163	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201163	FirefoxAccounts	INFO	Already fetching device list, return existing promise
+1767263201203	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1767263201203	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1767263201203	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -203
+1767263201223	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/devices?filterIdleDevicesTimestamp=1765448800980 200
+1767263201223	Hawk	DEBUG	(Response) /account/devices?filterIdleDevicesTimestamp=1765448800980: code: 200 - Status text: 
+1767263201223	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -223
+1767263201223	FirefoxAccounts	INFO	Got new device list: 0519fd7ca8840fa6f286f9c16eb8e640, 849384c90cc8da8e047cf51e6be52149, d175ec342107cf495436926003de15ac
+1767263201224	FirefoxAccounts	DEBUG	FxAccountsPush loading service
+1767263201224	FirefoxAccounts	DEBUG	FxAccountsPush initialized
+1767263201225	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263201225	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263201225	FirefoxAccounts	TRACE	Our push subscription looks OK
+1767263201225	FirefoxAccounts	INFO	updating the cache
+1767263201281	Services.Common.RESTRequest	DEBUG	GET https://api.accounts.firefox.com/v1/account/attached_clients 200
+1767263201281	Hawk	DEBUG	(Response) /account/attached_clients: code: 200 - Status text: 
+1767263201281	Hawk	DEBUG	Clock offset vs https://api.accounts.firefox.com/v1: -281
+1767263201331	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/collections
+1767263201331	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263201331	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201406	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263201406	Sync.Service	DEBUG	Fetching global metadata record
+1767263201406	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201486	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/meta/global
+1767263201486	Sync.Service	DEBUG	Clearing cached meta record. metaModified is undefined, setting to 1762098214.29
+1767263201486	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201563	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/meta/global
+1767263201563	Sync.Service	DEBUG	Weave Version: 1.150.0 Local Storage: 5 Remote Storage: 5
+1767263201563	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1767263201563	Sync.Service	INFO	Testing info/collections: {"clients":1767263162.05,"prefs":1767263162.31,"extension-storage":1767043649.82,"addresses":1766901544.26,"bookmarks":1767027022.13,"addons":1767262608.06,"creditcards":1766901544.98,"passwords":1767263166.71,"crypto":1762097964.7,"forms":1767038128.61,"meta":1762098214.29,"tabs":1767263187.46,"history":1767262494.79}
+1767263201563	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 0
+1767263201563	Sync.Service	INFO	collection keys reports that a key update is needed.
+1767263201564	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201652	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/crypto/keys
+1767263201652	Sync.CollectionKeyManager	INFO	Updating collection keys...
+1767263201653	Sync.CollectionKeyManager	INFO	Setting collection keys contents. Our last modified: 0, input modified: 1762097964.7.
+1767263201653	Sync.BulkKeyBundle	INFO	BulkKeyBundle being created for [default]
+1767263201653	Sync.CollectionKeyManager	INFO	Processing downloaded per-collection keys.
+1767263201653	Sync.CollectionKeyManager	INFO	Clearing collection keys...
+1767263201653	Sync.CollectionKeyManager	INFO	Saving downloaded keys.
+1767263201653	Sync.CollectionKeyManager	INFO	Bumping last modified to 1762097964.7
+1767263201653	Sync.CollectionKeyManager	INFO	Collection keys updated.
+1767263201653	Sync.Status	DEBUG	Status.login: success.login => success.login
+1767263201653	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1767263201653	Sync.Service	DEBUG	Caching URLs under storage user base: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/
+1767263201653	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1767263201654	Sync.Status	INFO	Resetting Status.
+1767263201654	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1767263201654	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201732	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/collections
+1767263201733	Sync.Service	DEBUG	Fetching server configuration: https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263201733	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201809	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/info/configuration
+1767263201809	Sync.Service	DEBUG	Fetching global metadata record
+1767263201809	Sync.Service	DEBUG	Weave Version: 1.150.0 Local Storage: 5 Remote Storage: 5
+1767263201809	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1767263201809	Sync.Service	INFO	Testing info/collections: {"history":1767262494.79,"addresses":1766901544.26,"meta":1762098214.29,"forms":1767038128.61,"crypto":1762097964.7,"clients":1767263162.05,"tabs":1767263187.46,"prefs":1767263162.31,"creditcards":1766901544.98,"bookmarks":1767027022.13,"passwords":1767263166.71,"extension-storage":1767043649.82,"addons":1767262608.06}
+1767263201809	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1762097964.7
+1767263201809	Sync.Synchronizer	DEBUG	Refreshing client list.
+1767263201809	Sync.Engine.Clients	DEBUG	First sync, uploading all items
+1767263201809	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1767263201809	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201884	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/clients?full=1&limit=1000
+1767263201886	Sync.Engine.Clients	INFO	Records: 5 applied, 5 successfully, 0 failed to apply, 0 newly failed to apply, 1 reconciled.
+1767263201886	FirefoxAccounts	INFO	Device list cache is fresh, re-using it
+1767263201886	Sync.Engine.Clients	DEBUG	Refreshing the known stale clients list
+1767263201886	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263201886	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263201886	Sync.Engine.Clients	INFO	Hiding stale client QttiMNyb4E8x - in known stale clients list
+1767263201886	Sync.Engine.Clients	INFO	Hiding stale client ct9q33Dq-kxE - in known stale clients list
+1767263201886	Sync.Engine.Clients	INFO	Hiding stale client qpRnZmNOPSiA - in known stale clients list
+1767263201887	Sync.Engine.Clients	INFO	Uploading 1 outgoing records
+1767263201887	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263201887	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263201887	Sync.Engine.Clients	INFO	Posting 1 records of 550 bytes with batch=true
+1767263201887	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263201887	Sync.Collection	DEBUG	POST Length: 550
+1767263202014	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/clients?batch=true&commit=true
+1767263202014	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=clients, subject=null
+1767263202015	Sync.SyncScheduler	DEBUG	Client count: 0 -> 3
+1767263202015	Sync.Synchronizer	INFO	Updating enabled engines: 3 clients.
+1767263202016	Sync.Synchronizer	INFO	Syncing all enabled engines.
+1767263202016	Sync.Engine.Prefs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1767263202017	Sync.Engine.Prefs	INFO	Uploading 1 outgoing records
+1767263202023	Sync.Engine.Prefs	INFO	Posting 1 records of 21291 bytes with batch=true
+1767263202023	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263202024	Sync.Collection	DEBUG	POST Length: 21291
+1767263202178	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/prefs?batch=true&commit=true
+1767263202178	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=prefs, subject=null
+1767263202580	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263202655	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/passwords?newer=1767263166.59&full=1&limit=1000
+1767263202655	Sync.Engine.Passwords	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1767263202655	Sync.Engine.Passwords	INFO	Uploading 0 outgoing records
+1767263202655	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=passwords, subject=null
+1767263202655	Sync.Engine.Tabs	DEBUG	tabs storage db: opening database
+1767263202656	Sync.Engine.Tabs	DEBUG	tabs storage db: checking if initialization is necessary
+1767263202656	Sync.Engine.Tabs	DEBUG	tabs storage db: preparing
+1767263202656	Sync.Engine.Tabs	DEBUG	tabs storage db: finishing writable database open
+1767263202656	Sync.Engine.Tabs	DEBUG	tabs storage db: database open successful
+1767263202656	Sync.Engine.Tabs	INFO	tabs storage is opening an existing database
+1767263202657	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263202657	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263202657	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263202658	Sync.Engine.Tabs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1767263202658	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263202658	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263202658	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263202658	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263202658	Sync.Collection	DEBUG	POST Length: 1559
+1767263202760	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263202760	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263202760	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263202.71
+1767263202761	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263202.71
+1767263202761	FirefoxAccounts	TRACE	CommandQueue observed topic=weave:engine:sync:finish, data=tabs, subject=null
+1767263202762	Sync.Engine.Bookmarks	DEBUG	Checking if server sync ID nBNG8UUoq_or matches existing
+1767263202767	Sync.Engine.Bookmarks	DEBUG	Bookmarks backup starting
+1767263202769	Sync.Engine.Bookmarks	DEBUG	Bookmarks backup done
+1767263202769	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263202796	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263203082	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000
+1767263203083	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263203395	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=1000
+1767263203396	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263203674	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=2000
+1767263203675	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263204028	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=3000
+1767263204029	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263204393	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=4000
+1767263204395	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263204791	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=5000
+1767263204791	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263205155	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=6000
+1767263205156	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263205610	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=7000
+1767263205612	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263206016	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=8000
+1767263206017	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263206349	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=9000
+1767263206350	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263206649	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=10000
+1767263206650	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263207073	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=11000
+1767263207075	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263207523	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=12000
+1767263207524	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263207912	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=13000
+1767263207913	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263208272	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=14000
+1767263208273	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263208615	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=15000
+1767263208616	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263209195	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=16000
+1767263209196	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263209713	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=17000
+1767263209717	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263210129	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=18000
+1767263210130	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263210479	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=19000
+1767263210480	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263210747	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263210762	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263210884	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=20000
+1767263210886	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263211453	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=21000
+1767263211454	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263211899	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=22000
+1767263211900	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263212309	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=23000
+1767263212310	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263212741	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=24000
+1767263212743	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263213235	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=25000
+1767263213236	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263213774	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=26000
+1767263213776	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263214329	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=27000
+1767263214331	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263214811	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=28000
+1767263214814	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263215453	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=29000
+1767263215454	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263215751	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263202.71
+1767263215751	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263215751	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263215751	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263215751	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263215752	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263215752	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263215752	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263215753	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263215753	Sync.Collection	DEBUG	POST Length: 1559
+1767263215867	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263215868	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263215868	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263215.82
+1767263215868	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263216085	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=30000
+1767263216086	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263216628	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=31000
+1767263216629	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263217063	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263217075	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263217190	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=32000
+1767263217191	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263217753	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=33000
+1767263217754	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263218307	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=34000
+1767263218309	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263218765	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=35000
+1767263218766	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263219171	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=36000
+1767263219172	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263219800	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=37000
+1767263219802	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263220257	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=38000
+1767263220259	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263220913	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=39000
+1767263220914	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263221427	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=40000
+1767263221429	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263221995	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=41000
+1767263221998	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263222128	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263215.82
+1767263222128	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263222129	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263222129	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263222129	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263222130	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263222130	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263222130	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263222130	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263222131	Sync.Collection	DEBUG	POST Length: 1559
+1767263222243	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263222243	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263222243	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263222.2
+1767263222243	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263222489	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=42000
+1767263222490	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263222936	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=43000
+1767263222938	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263223600	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=44000
+1767263223601	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263224160	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=45000
+1767263224167	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263224844	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=46000
+1767263224844	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263225071	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263225370	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=47000
+1767263225371	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263225819	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=48000
+1767263225820	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263226297	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=49000
+1767263226299	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263227011	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=50000
+1767263227012	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263227637	Sync.RemoteTabs	INFO	Doing a tab sync.
+1767263227637	Sync.Service	DEBUG	User-Agent: Firefox/148.0a1 (Intel Mac OS X 10.15) FxSync/1.150.0.20251231225543.desktop
+1767263227637	Sync.Service	INFO	Starting sync at 2026-01-01 02:27:07 in browser session eDqj-CUD1nnC
+1767263227637	Sync.RemoteTabs	INFO	Generating tab list with filter
+1767263227637	Sync.Service	DEBUG	Exception calling anonymous function: LockException: Could not acquire lock. Label: "service.js: sync".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+_lockedSync@service.sys.mjs:1392:6
+sync/<@service.sys.mjs:1366:18
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1367:7
+1767263227637	Sync.Service	INFO	Cannot start sync: already syncing?
+1767263227641	Sync.Engine.Tabs	WARN	Dropping tabs from an unknown client: QttiMNyb4E8x
+1767263227641	Sync.Engine.Tabs	WARN	Dropping tabs from an unknown client: ct9q33Dq-kxE
+1767263227641	Sync.Engine.Tabs	WARN	Dropping tabs from an unknown client: qpRnZmNOPSiA
+1767263227641	Sync.RemoteTabs	DEBUG	Processing client: {"id":"1tBwL0onm0z3","type":"client","name":"lucmckay’s Nightly on MacB00Kbr0","clientType":"desktop","lastModified":1767262903380,"tabs":[]}
+1767263227641	Sync.RemoteTabs	DEBUG	Processing client: {"id":"FwAbmMidhvRG","type":"client","name":"lucmckay’s Nightly on MacB00Kbr0","clientType":"desktop","lastModified":1767262188590,"tabs":[]}
+1767263227642	Sync.RemoteTabs	INFO	Final tab list has 2 clients with 4 tabs.
+1767263227682	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=51000
+1767263227683	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263228147	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263228240	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=52000
+1767263228241	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263228993	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=53000
+1767263228995	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263229557	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=54000
+1767263229558	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263230165	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263222.2
+1767263230165	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263230165	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263230165	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263230166	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263230166	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263230166	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263230166	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263230166	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263230167	Sync.Collection	DEBUG	POST Length: 1559
+1767263230215	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=55000
+1767263230217	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263230277	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263230280	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263230280	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263230.23
+1767263230280	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263230751	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=56000
+1767263230753	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231130	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263231174	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231175	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231175	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231175	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231180	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263231181	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263231201	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231201	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231201	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231201	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263231352	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=57000
+1767263231353	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263232047	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=58000
+1767263232049	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263232727	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=59000
+1767263232728	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263233608	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=60000
+1767263233610	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263234414	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=61000
+1767263234418	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263235042	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=62000
+1767263235048	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263235859	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=63000
+1767263235864	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263236153	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263230.23
+1767263236153	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263236153	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263236153	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263236154	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263236155	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263236155	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263236156	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263236157	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263236157	Sync.Collection	DEBUG	POST Length: 1559
+1767263236268	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263236269	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263236269	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263236.23
+1767263236269	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263236388	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=64000
+1767263236393	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263237077	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=65000
+1767263237081	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263237617	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=66000
+1767263237627	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263238510	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=67000
+1767263238514	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263239013	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=68000
+1767263239016	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263239705	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=69000
+1767263239714	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263240495	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=70000
+1767263240497	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263241274	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=71000
+1767263241278	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263242170	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=72000
+1767263242174	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263242923	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=73000
+1767263242932	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263243440	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=74000
+1767263243443	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263244040	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=75000
+1767263244042	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263244863	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=76000
+1767263244867	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263245475	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=77000
+1767263245476	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263246255	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=78000
+1767263246259	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263246844	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=79000
+1767263246849	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263247727	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=80000
+1767263247731	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263248549	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=81000
+1767263248553	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263249221	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=82000
+1767263249227	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263249928	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=83000
+1767263249930	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263250905	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=84000
+1767263250908	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251221	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263251258	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251258	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251258	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251258	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251264	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263251265	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263251275	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251275	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251275	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251275	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263251818	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=85000
+1767263251820	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263252640	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=86000
+1767263252643	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263253564	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=87000
+1767263253567	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263254278	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=88000
+1767263254282	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263254957	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=89000
+1767263254968	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263255857	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=90000
+1767263255861	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263256228	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263236.23
+1767263256228	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263256228	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263256228	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263256229	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263256229	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263256229	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263256230	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263256230	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263256230	Sync.Collection	DEBUG	POST Length: 1559
+1767263256338	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263256338	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263256338	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263256.29
+1767263256338	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263256537	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=91000
+1767263256542	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263257432	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=92000
+1767263257437	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263258320	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=93000
+1767263258322	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263259002	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=94000
+1767263259005	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263259702	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=95000
+1767263259704	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263260773	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=96000
+1767263260777	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263261552	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=97000
+1767263261554	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263262174	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=98000
+1767263262176	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263262295	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change: scheduling a quick-write in 5000ms
+1767263262296	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but a quick-write is already scheduled
+1767263263078	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=99000
+1767263263081	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263263751	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=100000
+1767263263753	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263264513	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=101000
+1767263264516	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263265105	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=102000
+1767263265108	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263265777	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=103000
+1767263265779	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263266558	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=104000
+1767263266560	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263267319	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263256.29
+1767263267319	Sync.Engine.Tabs	INFO	update_local_state has 1 tab entries
+1767263267319	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1767263267319	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1767263267320	Sync.Engine.Tabs	DEBUG	Updating last sync to 4102405200000
+1767263267320	Sync.Engine.Tabs	INFO	prepare_for_upload found 1 tabs
+1767263267320	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1767263267321	Sync.Engine.Tabs	INFO	Posting 1 records of 1559 bytes with batch=true
+1767263267321	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263267321	Sync.Collection	DEBUG	POST Length: 1559
+1767263267333	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=105000
+1767263267334	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263267454	Sync.Collection	DEBUG	POST success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/tabs?batch=true&commit=true
+1767263267454	Sync.Engine.Tabs	INFO	sync uploaded 1 records
+1767263267454	Sync.Engine.Tabs	DEBUG	Updating last sync to 1767263267.39
+1767263267454	Sync.Telemetry	INFO	Notification for engine tabs but it isn't current
+1767263268099	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=106000
+1767263268101	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263268793	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=107000
+1767263268795	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263269459	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=108000
+1767263269461	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263270019	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=109000
+1767263270022	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263270887	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=110000
+1767263270888	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263272164	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=111000
+1767263272165	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263273145	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=112000
+1767263273148	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263273810	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=113000
+1767263273812	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263274716	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=114000
+1767263274719	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263275491	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=115000
+1767263275493	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263276183	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=116000
+1767263276184	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263277009	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=117000
+1767263277011	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263277827	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=118000
+1767263277836	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263278520	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=119000
+1767263278521	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263279193	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=120000
+1767263279196	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263280066	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=121000
+1767263280067	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263280622	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=122000
+1767263280623	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263281181	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=123000
+1767263281182	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263281843	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=124000
+1767263281845	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263282505	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=125000
+1767263282506	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263283188	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=126000
+1767263283192	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263283801	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=127000
+1767263283804	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263284360	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=128000
+1767263284363	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263285121	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=129000
+1767263285122	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263286005	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=130000
+1767263286007	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263286842	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=131000
+1767263286843	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263287539	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=132000
+1767263287542	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263288087	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=133000
+1767263288092	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263288883	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=134000
+1767263288887	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263289671	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=135000
+1767263289674	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263290234	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=136000
+1767263290236	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263290966	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=137000
+1767263290969	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263291567	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=138000
+1767263291569	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263292295	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=139000
+1767263292299	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263293064	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=140000
+1767263293070	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263293859	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=141000
+1767263293863	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263294549	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=142000
+1767263294553	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263295443	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=143000
+1767263295447	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263296059	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=144000
+1767263296062	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263296845	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=145000
+1767263296849	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263297633	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=146000
+1767263297636	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263298228	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=147000
+1767263298232	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263298787	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=148000
+1767263298790	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263299563	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=149000
+1767263299567	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1767263300685	Sync.Collection	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/276474647/storage/bookmarks?full=1&sort=oldest&limit=1000&offset=150000
+1767263319424	FirefoxAccounts	DEBUG	CommandQueue shutdown is flushing the queue with a timer=false
+1767263319446	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1767263319453	Sync.Engine.Bookmarks	WARN	Got exception, aborting processIncoming: InterruptedError: Interrupted while storing incoming items(resource://gre/modules/SyncedBookmarksMirror.sys.mjs:1414:5) JS Stack trace: InterruptedError@SyncedBookmarksMirror.sys.mjs:1414:5
+store/</<@SyncedBookmarksMirror.sys.mjs:450:19
+observe@AsyncShutdown.sys.mjs:570:17
+1767263319453	Sync.Engine.Bookmarks.BookmarkSyncUtils	DEBUG	pushChanges: Processed change records: {"weak":0,"skipped":0,"updated":0}
+1767263319453	Sync.Status	DEBUG	Status for engine bookmarks: error.engine.reason.unknown_fail
+1767263319453	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed_partial
+1767263319453	Sync.ErrorHandler	DEBUG	bookmarks failed: InterruptedError: Interrupted while storing incoming items(resource://gre/modules/SyncedBookmarksMirror.sys.mjs:1414:5) JS Stack trace: InterruptedError@SyncedBookmarksMirror.sys.mjs:1414:5
+store/</<@SyncedBookmarksMirror.sys.mjs:450:19
+observe@AsyncShutdown.sys.mjs:570:17
+1767263319453	Sync.Status	DEBUG	Status for engine addons: error.engine.reason.unknown_fail
+1767263319453	Sync.Status	DEBUG	Status.service: error.sync.failed_partial => error.sync.failed_partial
+1767263319453	Sync.ErrorHandler	DEBUG	addons was interrupted due to the application shutting down
+1767263319453	Sync.Synchronizer	INFO	addons was interrupted by shutdown; no other engines will sync
+1767263319453	Sync.Synchronizer	INFO	Aborting sync for failure in addons
+1767263319454	Sync.Doctor	INFO	Skipping check of prefs - disabled via preferences
+1767263319454	Sync.Doctor	INFO	Skipping validation of passwords: too recent since last validation attempt
+1767263319454	Sync.Doctor	INFO	Skipping check of tabs - disabled via preferences
+1767263319454	Sync.Doctor	INFO	Skipping validation of bookmarks: too recent since last validation attempt
+1767263319454	Sync.Doctor	INFO	Skipping validation: no engines qualify
+1767263319454	Sync.Synchronizer	INFO	Sync completed at 2026-01-01 02:28:39 after 117.80 secs.
+1767263319454	Sync.Declined	DEBUG	Handling remote declined: []
+1767263319454	Sync.Declined	DEBUG	Handling local declined: []
+1767263319454	Sync.Declined	DEBUG	Declined changed? false
+1767263319454	Sync.Service	INFO	No change to declined engines. Not reuploading meta/global.
+1767263319454	Sync.ErrorHandler	ERROR	Some engines did not sync correctly.
+1767263319454	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)

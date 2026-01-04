@@ -1,0 +1,23 @@
+// ==UserScript==
+// @name         Remove ads from Startpage search result.
+// @name:de      Entfernt alle Anzeigen von den startpage.com Suchergebnissen.
+// @license      GPL-3.0-or-later
+// @namespace    http://tampermonkey.net/
+// @version      0.1
+// @description  Remove ads.
+// @description:de Entferne Anzeigen.
+// @author       You
+// @match        https://www.startpage.com/*
+// @icon         https://www.startpage.com/sp/cdn/favicons/favicon-196x196--default.png
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    let iframes = Array.from(document.getElementsByTagName("iframe"));
+
+    while (iframes.length > 0) {
+        iframes.pop().remove();
+    }
+})();

@@ -1,0 +1,30 @@
+1767262980126	SessionStore	DEBUG	Successful file read of clean file
+1767262980126	SessionStore	DEBUG	Completed SessionFile.read() with result.origin: clean
+1767262980126	SessionStore	DEBUG	isAutomaticRestoreEnabled: false
+1767262980126	SessionStore	DEBUG	Discarding previous session as we have initialState
+1767262980126	SessionStore	DEBUG	Previous shutdown ok? false, reason: N/A
+1767262980383	SessionStore	DEBUG	initSession willRestore: false, SessionStartup.sessionType: 3
+1767262980383	SessionStore	DEBUG	initSession deferred restore with 1 initial windows, 1 remaining windows
+1767262980383	SessionStore	DEBUG	restoreWindows will restore 1 windows
+1767262980384	SessionStore	DEBUG	restoreWindow, will restore 0 tabs and 0 tab groups, restoreTabsLazily: true
+1767262980391	SessionStore	DEBUG	sessionstore-windows-restored
+1767262980397	SessionStore	DEBUG	All 1 windows restored
+1767262980532	SessionStore	DEBUG	initialState contains 0 pinned tabs
+1767262980532	SessionStore.LogManager	DEBUG	Flushing file log
+1767262980537	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766398980537
+1767262980543	SessionStore.LogManager	DEBUG	Done deleting files.
+1767262997733	SessionStore	DEBUG	SessionWriter.write wrote 11914 bytes in 1ms
+1767263012740	SessionStore	DEBUG	SessionWriter.write wrote 22992 bytes in 0ms
+1767263032979	SessionStore	DEBUG	SessionWriter.write wrote 23010 bytes in 2ms
+1767263053925	SessionStore	DEBUG	SessionWriter.write wrote 23571 bytes in 1ms
+1767263145536	SessionStore	DEBUG	SessionWriter.write wrote 23555 bytes in 1ms
+1767263160553	SessionStore	DEBUG	SessionWriter.write wrote 23559 bytes in 1ms
+1767263177689	SessionStore	DEBUG	SessionWriter.write wrote 27394 bytes in 1ms
+1767263192712	SessionStore	DEBUG	SessionWriter.write wrote 27848 bytes in 1ms
+1767263198900	SessionStore	DEBUG	onQuitApplicationGranted, shutdown of 1 windows will be sync? false
+1767263198900	SessionStore	DEBUG	Last session save attempt: 6188ms ago
+1767263198921	SessionStore	DEBUG	SessionSave run called during shutdown
+1767263198921	SessionStore	DEBUG	SessionSaver writing state during shutdown
+1767263198928	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767263198930	SessionStore	DEBUG	SessionWriter.write wrote 28111 bytes in 8ms
+1767263198930	SessionStore	DEBUG	SessionSaver sessionstore-state-write-complete during shutdown

@@ -1,0 +1,24 @@
+1767264874070	SessionStore	DEBUG	Successful file read of clean file
+1767264874070	SessionStore	DEBUG	Completed SessionFile.read() with result.origin: clean
+1767264874070	SessionStore	DEBUG	isAutomaticRestoreEnabled: true
+1767264874070	SessionStore	DEBUG	Previous shutdown ok? false, reason: N/A
+1767264874394	SessionStore	DEBUG	initSession willRestore: true, SessionStartup.sessionType: 2
+1767264874394	SessionStore	DEBUG	initSession, will autorestore
+1767264874395	SessionStore	DEBUG	Restored 0 closed windows
+1767264874395	SessionStore	DEBUG	restoreWindows will restore 1 windows
+1767264874395	SessionStore	DEBUG	Moving window to workspace: 6
+1767264874395	SessionStore	DEBUG	restoreWindow, will restore 11 tabs and 0 tab groups, restoreTabsLazily: true
+1767264874398	SessionStore	DEBUG	restoreWindow, createTabsForSessionRestore returned 11 tabs
+1767264874433	SessionStore	DEBUG	sessionstore-windows-restored
+1767264874436	SessionStore	DEBUG	All 1 windows restored
+1767264874758	SessionStore	DEBUG	initialState contains 0 pinned tabs
+1767264874758	SessionStore.LogManager	DEBUG	Flushing file log
+1767264874813	SessionStore.LogManager	DEBUG	Log cleanup threshold time: 1766400874813
+1767264874939	SessionStore.LogManager	DEBUG	Done deleting files.
+1767264879835	SessionStore	DEBUG	onQuitApplicationGranted, shutdown of 1 windows will be sync? false
+1767264879835	SessionStore	DEBUG	Last session save attempt: 5441ms ago
+1767264879996	SessionStore	DEBUG	SessionSave run called during shutdown
+1767264879996	SessionStore	DEBUG	SessionSaver writing state during shutdown
+1767264880034	SessionStore	DEBUG	SessionSaver scheduling a state save during shutdown
+1767264880081	SessionStore	DEBUG	SessionWriter.write wrote 149155 bytes in 4ms
+1767264880081	SessionStore	DEBUG	SessionSaver sessionstore-state-write-complete during shutdown
