@@ -110,7 +110,7 @@ browser[type="content"] {
 
 .tabbrowser-tab[class*="identity-color-"] .tab-label {
   color: var(--identity-tab-color) !important;
- /* font-weight: bold !important;*/
+  /* font-weight: bold !important;*/
   font-style: underline !important;
 }
 
@@ -363,7 +363,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 
 /* Tab labels */
 #main-window[lwthemetextcolor="dark"] tab {
- color: rgb(102, 102, 102) !important;
+  color: rgb(102, 102, 102) !important;
 }
 
 #main-window[lwthemetextcolor="dark"] tab:hover {
@@ -413,7 +413,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 .tabbrowser-tab[unread] {
   /* Set styles for unread tab */
   font-style: italic !important;
-/*  font-weight: bolder !important;*/
+  /*  font-weight: bolder !important;*/
 }
 
 /*
@@ -446,7 +446,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 
 .tabbrowser-tab:not([visuallyselected="true"]):not([multiselected]):not(:hover) .tab-icon-image {
   opacity: 0.7 !important;
- /* filter: grayscale(1), brightness(.7), contrast(20%) !important;*/
+  /* filter: grayscale(1), brightness(.7), contrast(20%) !important;*/
 }
 
 /***Rule to visualize better selecting several tabs****
@@ -468,7 +468,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 
 .tabbrowser-tab[selected="true"][class*="identity-color-"] .tab-label {
   color: var(--identity-tab-color) !important;
- /* font-weight: bold !important;*/
+  /* font-weight: bold !important;*/
 }
 
 /* fancy line for container tabs */
@@ -476,7 +476,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 #TabsToolbar #tabbrowser-tabs .tabbrowser-tab[class*="identity-color"] .tab-label {
   text-decoration: underline !important;
   text-decoration-color: var(--identity-icon-color) !important;
- /* font-weight: bold !important;*/
+  /* font-weight: bold !important;*/
   text-shadow: -1px -1px 1px rgba(34, 31, 31, 0.853),
     1px 1px 1px rgba(0, 0, 0, 0.901) !important;
 }
@@ -520,9 +520,9 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 
 .tabbrowser-tab:not([selected="true"])[pending] .tab-label,
 .tabbrowser-tab:not([selected="true"])[visited] .tab-label {
-  color: rgba(240, 240, 240, 0.899) !important;
+  color: rgba(163, 161, 161, 0.899) !important;
   font-style: italic !important;
- /* font-weight: thin !important;*/
+  /* font-weight: thin !important;*/
 }
 
 /* favicon gray on inactive Tab*
@@ -615,7 +615,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
  }*/
 /* 1/16/2022 Tone down the Fx96 tab border with add-on themes in certain fallback situations */
 .tab-background:is([selected], [multiselected]):-moz-lwtheme {
-/*  --lwt-tabs-border-color: rgba(51, 2, 82, 0.8) !important;*/
+  /*  --lwt-tabs-border-color: rgba(51, 2, 82, 0.8) !important;*/
   background-image: radial-gradient(circle at bottom center,
       #6600ff,
       #0e001b85) !important;
@@ -648,7 +648,7 @@ toolbar .toolbarbutton-1:not([disabled="true"]):is([open], [checked], :hover:act
 
 /* Fix white blink background on new tabs */
 #browser .browserStack {
- /* background-color: transparent !important;*/
+  /* background-color: transparent !important;*/
   background-color: rgba(0, 0, 0, 0.718) !important;
 }
 
@@ -1219,7 +1219,7 @@ See the above repository for updates as well as full license text. */
 .tabbrowser-tab[selected="true"] .tab-label {
   color: #ffffffd8 !important;
   font-style: normal !important;
- /* font-weight: bold !important;8*/
+  /* font-weight: bold !important;8*/
   text-shadow: 1px 1px 1px #000000cf !important;
 }
 
@@ -1233,7 +1233,7 @@ See the above repository for updates as well as full license text. */
 .tabbrowser-tab:not([selected="true"])[pending] .tab-label,
 .tabbrowser-tab:not([selected="true"])[visited] .tab-label {
   font-style: italic !important;
-  opacity: .7!important;
+  opacity: .7 !important;
 }
 
 /* hide private mode indicators / private masks */
@@ -1482,6 +1482,7 @@ window[privatebrowsingmode="temporary"] #tabbrowser-tabs {
   border-inline-start: revert !important;
   padding-inline-start: revert !important;
 }
+
 /*
 #TabsToolbar-customization-target> :is(toolbarbutton, toolbaritem, toolbarpaletteitem):first-child {
   margin-inline-start: 2px !important;
@@ -1579,14 +1580,15 @@ window[privatebrowsingmode="temporary"] #tabbrowser-tabs {
     --toolbarbutton-icon-fill-attention: var(--photon-accent-dark) !important;
   }
 */
-  #identity-icon-box {
-    --urlbar-box-focus-bgcolor: #474749 !important
-  }
+#identity-icon-box {
+  --urlbar-box-focus-bgcolor: #474749 !important
+}
 
-  :is(.urlbar-icon,
-    #identity-box) {
-    fill: #b1b1b3 !important
-  }
+:is(.urlbar-icon,
+  #identity-box) {
+  fill: #b1b1b3 !important
+}
+
 /*
   #star-button[starred] {
     fill: #45a1ff !important;
@@ -1620,7 +1622,7 @@ root:-moz-lwtheme {
   background-color: var(--toolbar-bgcolor) !important;
 }
 
-/* Color bolita de cargando página */
+/* Color bolita de cargando página *
 
 #tabbrowser-tabs {
   --tab-loading-fill: var(--button-primary-bgcolor) !important;
@@ -1750,6 +1752,7 @@ toolbar #firefox-view-button[aria-pressed="true"] .toolbarbutton-icon {
       #6c3ac3d6 15px,
       #110421b8) !important;
 }
+
 /*
 .tabbrowser-tab[selected="true"] .tab-label {
   color: #eee !important;
@@ -2067,6 +2070,7 @@ See the above repository for updates as well as full license text. */
 .tabbrowser-tab[fadein]:not([style^="max-width"]) {
   max-width: 100vw !important
 }
+
 /* center urlbar text */
 
 #urlbar:not([focused]) #urlbar-input,
@@ -2149,7 +2153,7 @@ See the above repository for updates as well as full license text. */
 :root #PersonalToolbar,
 :root #nav-bar,
 :root #tabbrowser-tabs {
-  -moz-default-appearance: none!important;
+  -moz-default-appearance: none !important;
   appearance: none !important;
   background-color: transparent !important;
 }
@@ -2167,7 +2171,7 @@ See the above repository for updates as well as full license text. */
 .tab-background:is([selected], [multiselected]):-moz-lwtheme {
   border: none !important;
 }
-
+*/
 #tabbrowser-tabs:not([noshadowfortests]) .tab-background:is([selected], [multiselected]) {
   box-shadow: 0 0 0 var(--tabs-navbar-shadow-size) rgba(0, 0, 0, .1), 0 1px 5px rgba(0, 0, 0, .1) !important;
 }
@@ -2237,9 +2241,9 @@ See the above repository for updates as well as full license text. */
 #unified-extensions-panel .toolbarbutton-icon,
 .unified-extensions-item-icon {
   --uei-icon-size: 16px;
-}*
+}
 
-.toolbaritem-combined-buttons {
+* .toolbaritem-combined-buttons {
   margin: 0 !important;
   margin-right: 3px !important;
 }
@@ -2342,6 +2346,7 @@ See the above repository for updates as well as full license text. */
     1px 1px 1px rgba(0, 0, 0, 0.5) !important;
 }
 
+/*
 #urlbar .urlbar-input-container #searchbar {
   outline: 2 solid transparent !important;
   outline-offset: -2 !important;
@@ -2364,7 +2369,7 @@ See the above repository for updates as well as full license text. */
 .urlbar-input-container {
   align-items: center;
 }
-*/
+
 #urlbar>.urlbar-input-container {
   border: 2px sold transparent !important;
 }
@@ -2403,6 +2408,7 @@ See the above repository for updates as well as full license text. */
 #urlbar[searchmode] #urlbar-search-mode-indicator:is(:hover, :focus-visible, :focus-within) #urlbar-search-mode-indicator-close:hover:active {
   background-color: var(--arrowpanel-dimmed-further) !important;
 }
+
 */
 #urlbar-search-mode-indicator-close:focus-visible {
   outline: 2px solid var(--attention-color) !important;
@@ -2493,7 +2499,7 @@ toolbarpaletteitem[place="palette"]>#search-container {
 
 .tabbrowser-tab[unread="true"] .tab-label {
   color: #f6b899ca !important;
-/*  font-weight: bold !important;*/
+  /*  font-weight: bold !important;*/
 }
 
 /* Optional: Add indicator dot *
